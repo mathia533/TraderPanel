@@ -4,6 +4,161 @@
    "type": "info",
    "info": "report",
    "kind": "adr",
+   "id": "report:2026-11-30",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-11-30",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "EDN",
+        9.52
+       ],
+       [
+        "BMA",
+        5.17
+       ],
+       [
+        "SUPV",
+        4.78
+       ]
+      ],
+      "down": [
+       [
+        "CRESY",
+        -1.16
+       ],
+       [
+        "GLOB",
+        -1.15
+       ],
+       [
+        "IRS",
+        -0.79
+       ]
+      ],
+      "breadth": [
+       13,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "COME",
+        20.17
+       ],
+       [
+        "EDN",
+        9.26
+       ],
+       [
+        "TRAN",
+        8.68
+       ]
+      ],
+      "down": [
+       [
+        "TXAR",
+        -2.2
+       ],
+       [
+        "CRES",
+        -1.32
+       ],
+       [
+        "TGSU2",
+        -0.2
+       ]
+      ],
+      "breadth": [
+       15,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "DOGE",
+        1.18
+       ],
+       [
+        "AVAX",
+        0.79
+       ]
+      ],
+      "down": [
+       [
+        "BTC",
+        -1.96
+       ],
+       [
+        "TRX",
+        -1.42
+       ],
+       [
+        "BNB",
+        -0.95
+       ]
+      ],
+      "breadth": [
+       2,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "CEPU",
+      "Doble piso",
+      "alcista"
+     ],
+     [
+      "TXAR",
+      "Doble piso",
+      "alcista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Consumo y agro",
+      17.848
+     ],
+     "worst": [
+      "Real estate",
+      -1.732
+     ]
+    }
+   },
+   "ts": "2026-11-30T21:38:53.776519+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 30/11\n<b>ADRs</b> (13/16 suben): ▲ EDN +9,5 %, BMA +5,2 % · ▼ CRESY −1,2 %, GLOB −1,1 %\n<b>BYMA</b> (15/20 suben): ▲ COME +20,2 %, EDN +9,3 % · ▼ TXAR −2,2 %, CRES −1,3 %\n<b>Cripto</b> (2/10 suben): ▲ DOGE +1,2 %, AVAX +0,8 % · ▼ BTC −2,0 %, TRX −1,4 %\nSectores BYMA: mejor Consumo y agro +17,8 %, peor Real estate −1,7 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: CEPU (doble piso), TXAR (doble piso)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
+   "info": "pattern",
+   "kind": "byma",
+   "id": "byma:TXAR:pattern:double_bottom:2026-09-15",
+   "label": "TXAR",
+   "why": "Dos mínimos en 648,00 y 650,00 con rebote a 687,50. Entrada si cierra arriba de 687,50.",
+   "ts": "2026-11-30T21:38:53.776519+00:00",
+   "text": "📐 <b>PATRÓN · TXAR</b> (BYMA)\nDoble piso rompió el gatillo 687,50. Stop 641,52 · objetivo 727,00 · R:R 0,9.\n<i>Dos mínimos en 648,00 y 650,00 con rebote a 687,50. Entrada si cierra arriba de 687,50.</i>\nMercado defensivo: el motor no abre compras nuevas.",
+   "asset": "byma:TXAR"
+  },
+  {
+   "type": "info",
+   "info": "report",
+   "kind": "adr",
    "id": "report:2026-11-27",
    "label": "Cierre",
    "why": "Informe del cierre",
