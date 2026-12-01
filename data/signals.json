@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:43:40.923557+00:00",
+ "generated_at": "2026-12-01T21:42:07.083214+00:00",
  "engine": {
   "version": "2.0",
   "skills": [
@@ -248,60 +248,58 @@
    "kind": "adr",
    "id": "YPF",
    "label": "YPF",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 34.68,
-   "day_ch": 4.74,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 34.49,
+   "day_ch": 4.17,
    "source": "yahoo",
    "degraded": false,
-   "score": 19,
+   "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 45.02,
-   "sma200": 46.29,
+   "sma50": 44.65,
+   "sma200": 46.27,
    "vcp": {
     "rating": "No VCP",
-    "score": 18.6,
+    "score": 15.1,
     "state": "Invalid",
     "pattern": "Damaged",
     "pivot": 53.02,
     "stop": 47.48,
-    "distance_pct": -37.55,
+    "distance_pct": -34.95,
     "contractions": 2,
-    "trend_score": 28.6,
+    "trend_score": 14.3,
     "rs_score": 0,
     "weakest": "Pivot Proximity",
     "error": null
    },
    "burst": {
-    "state": "REJECTED",
-    "rating": "Reject",
-    "score": 0,
-    "trigger": "none",
-    "tags": [],
-    "day_gain_pct": 3.96,
-    "volume_ratio_20d": 2.51,
+    "state": "WATCH_ONLY",
+    "rating": "Watch",
+    "score": 61,
+    "trigger": "4pct_breakout",
+    "tags": [
+     "4pct_breakout"
+    ],
+    "day_gain_pct": 4.17,
+    "volume_ratio_20d": 3.42,
     "error": null
    },
    "scanner": {
-    "tags": [
-     "oversold_bounce"
-    ],
-    "labels": [
-     "rebote de sobreventa"
-    ],
-    "rsi": 30.1
+    "tags": [],
+    "labels": [],
+    "rsi": 36.5
    },
    "news_ticker": "YPF",
    "pipeline": {
-    "setup": null,
-    "verdict": null,
+    "setup": "burst",
+    "verdict": "WATCH",
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "ok",
-      "text": "Rebote de sobreventa · RSI 30,1"
+      "status": "na",
+      "text": "Hoy no aparece ninguna señal técnica (RSI 36,5)"
      },
      {
       "key": "news",
@@ -322,6 +320,12 @@
         "tags": []
        }
       ]
+     },
+     {
+      "key": "plan",
+      "name": "Plan",
+      "status": "block",
+      "text": "el stop queda tan cerca que cualquier oscilación chica lo tocaría"
      }
     ]
    },
@@ -332,17 +336,17 @@
    "kind": "adr",
    "id": "GGAL",
    "label": "GGAL",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 27.32,
-   "day_ch": -6.44,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 27.25,
+   "day_ch": -6.68,
    "source": "yahoo",
    "degraded": false,
    "score": 4,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 33.59,
-   "sma200": 43.21,
+   "sma50": 33.3,
+   "sma200": 43.12,
    "vcp": {
     "rating": "No VCP",
     "score": 4.0,
@@ -350,7 +354,7 @@
     "pattern": "Damaged",
     "pivot": 58.14,
     "stop": 48.26,
-    "distance_pct": -49.78,
+    "distance_pct": -53.13,
     "contractions": 1,
     "trend_score": 0,
     "rs_score": 0,
@@ -363,18 +367,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": 3.99,
-    "volume_ratio_20d": 1.59,
+    "day_gain_pct": -6.68,
+    "volume_ratio_20d": 1.38,
     "error": null
    },
    "scanner": {
-    "tags": [
-     "reclaim_ma20"
-    ],
-    "labels": [
-     "recuperó la media de 20"
-    ],
-    "rsi": 46.2
+    "tags": [],
+    "labels": [],
+    "rsi": 39.8
    },
    "news_ticker": "GGAL",
    "pipeline": {
@@ -384,8 +384,8 @@
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "ok",
-      "text": "Recuperó la media de 20 · RSI 46,2"
+      "status": "na",
+      "text": "Hoy no aparece ninguna señal técnica (RSI 39,8)"
      },
      {
       "key": "news",
@@ -402,62 +402,56 @@
    "kind": "adr",
    "id": "PAM",
    "label": "PAM",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 63.83,
-   "day_ch": -1.72,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 63.54,
+   "day_ch": -2.17,
    "source": "yahoo",
    "degraded": false,
-   "score": 30,
+   "score": 2,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 72.65,
-   "sma200": 80.44,
+   "sma50": 72.29,
+   "sma200": 80.36,
    "vcp": {
     "rating": "No VCP",
-    "score": 9.5,
+    "score": 2.0,
     "state": "Invalid",
     "pattern": "Damaged",
-    "pivot": 88.83,
-    "stop": 74.25,
-    "distance_pct": -26.88,
-    "contractions": 2,
+    "pivot": 89.95,
+    "stop": 77.27,
+    "distance_pct": -29.36,
+    "contractions": 1,
     "trend_score": 0,
     "rs_score": 0,
     "weakest": "Trend Template (Stage 2)",
     "error": null
    },
    "burst": {
-    "state": "WATCH_ONLY",
-    "rating": "Watch",
-    "score": 63,
-    "trigger": "dollar_breakout",
-    "tags": [
-     "dollar_breakout"
-    ],
-    "day_gain_pct": 2.75,
-    "volume_ratio_20d": 0.68,
+    "state": "REJECTED",
+    "rating": "Reject",
+    "score": 0,
+    "trigger": "none",
+    "tags": [],
+    "day_gain_pct": -2.17,
+    "volume_ratio_20d": 0.87,
     "error": null
    },
    "scanner": {
-    "tags": [
-     "reclaim_ma20"
-    ],
-    "labels": [
-     "recuperó la media de 20"
-    ],
-    "rsi": 44.8
+    "tags": [],
+    "labels": [],
+    "rsi": 41.3
    },
    "news_ticker": "PAM",
    "pipeline": {
-    "setup": "burst",
-    "verdict": "WATCH",
+    "setup": null,
+    "verdict": null,
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "ok",
-      "text": "Recuperó la media de 20 · RSI 44,8"
+      "status": "na",
+      "text": "Hoy no aparece ninguna señal técnica (RSI 41,3)"
      },
      {
       "key": "news",
@@ -472,87 +466,6 @@
         "tags": []
        }
       ]
-     },
-     {
-      "key": "plan",
-      "name": "Plan",
-      "status": "ok",
-      "text": "Si el precio llega a US$ 64,95, compra. Después vende con pérdida si baja a US$ 63,52 (stop) o con ganancia si sube a US$ 67,81 (objetivo)",
-      "plan": {
-       "entry": 64.95,
-       "stop": 63.52,
-       "target": 67.81
-      }
-     },
-     {
-      "key": "timemachine",
-      "name": "Time Machine",
-      "status": "warn",
-      "text": "En contra: el precio llegó primero al objetivo en el 26,4 % de las simulaciones y al stop en el 67,2 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 28 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 16 veces en este activo: 3 llegaron al objetivo, 12 al stop y 1 a ninguno (resultado medio -0,34 veces lo arriesgado).",
-      "data": {
-       "ok": true,
-       "kind": "diario",
-       "mc": {
-        "replays": 5000,
-        "seed": 19,
-        "bars_left": 5,
-        "p_target": 0.2642,
-        "p_stop": 0.672,
-        "p_neither": 0.0638,
-        "p_green": 0.308,
-        "median_close": 64.48,
-        "p5_close": 59.94,
-        "p95_close": 69.69,
-        "avg_R": -0.119,
-        "r_at_target": 2.0,
-        "pool_sessions": 250,
-        "until": "5 ruedas",
-        "fan": [
-         [
-          64.95,
-          64.95,
-          64.95
-         ],
-         [
-          62.67,
-          64.8,
-          67.01
-         ],
-         [
-          61.85,
-          64.76,
-          68.05
-         ],
-         [
-          61.07,
-          64.66,
-          68.67
-         ],
-         [
-          60.66,
-          64.64,
-          69.12
-         ],
-         [
-          60.13,
-          64.53,
-          69.8
-         ]
-        ]
-       },
-       "lean": "stop",
-       "verdict": "En contra: el precio llegó primero al objetivo en el 26,4 % de las simulaciones y al stop en el 67,2 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 28 de cada 100 (contando solo las que tocaron uno de los dos).",
-       "history": {
-        "tag": "breakout_20d",
-        "label": "ruptura del máximo de 20 días",
-        "fired": 16,
-        "target": 3,
-        "stop": 12,
-        "neither": 1,
-        "avg_R": -0.34
-       },
-       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
-      }
      }
     ]
    },
@@ -563,25 +476,25 @@
    "kind": "adr",
    "id": "BMA",
    "label": "BMA",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 52.29,
-   "day_ch": -5.08,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 52.34,
+   "day_ch": -4.99,
    "source": "yahoo",
    "degraded": false,
-   "score": 30,
+   "score": 8,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 61.53,
-   "sma200": 76.57,
+   "sma50": 61.08,
+   "sma200": 76.4,
    "vcp": {
     "rating": "No VCP",
-    "score": 10.8,
+    "score": 8.5,
     "state": "Invalid",
     "pattern": "Damaged",
     "pivot": 60.58000183105469,
     "stop": null,
-    "distance_pct": -9.06,
+    "distance_pct": -13.6,
     "contractions": 0,
     "trend_score": 0,
     "rs_score": 0,
@@ -589,33 +502,30 @@
     "error": null
    },
    "burst": {
-    "state": "WATCH_ONLY",
-    "rating": "Watch",
-    "score": 56,
-    "trigger": "4pct_breakout",
-    "tags": [
-     "4pct_breakout",
-     "dollar_breakout"
-    ],
-    "day_gain_pct": 5.17,
-    "volume_ratio_20d": 1.23,
+    "state": "REJECTED",
+    "rating": "Reject",
+    "score": 0,
+    "trigger": "none",
+    "tags": [],
+    "day_gain_pct": -4.99,
+    "volume_ratio_20d": 1.11,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 45.8
+    "rsi": 40.0
    },
    "news_ticker": "BMA",
    "pipeline": {
-    "setup": "burst",
-    "verdict": "WATCH",
+    "setup": null,
+    "verdict": null,
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 45,8)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 40)"
      },
      {
       "key": "news",
@@ -648,87 +558,6 @@
         ]
        }
       ]
-     },
-     {
-      "key": "plan",
-      "name": "Plan",
-      "status": "ok",
-      "text": "Si el precio llega a US$ 55,09, compra. Después vende con pérdida si baja a US$ 52,26 (stop) o con ganancia si sube a US$ 60,75 (objetivo)",
-      "plan": {
-       "entry": 55.09,
-       "stop": 52.26,
-       "target": 60.750000000000014
-      }
-     },
-     {
-      "key": "timemachine",
-      "name": "Time Machine",
-      "status": "warn",
-      "text": "En contra: el precio llegó primero al objetivo en el 14,3 % de las simulaciones y al stop en el 52,1 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 21 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 26 veces en este activo: 2 llegaron al objetivo, 14 al stop y 10 a ninguno (resultado medio -0,29 veces lo arriesgado).",
-      "data": {
-       "ok": true,
-       "kind": "diario",
-       "mc": {
-        "replays": 5000,
-        "seed": 19,
-        "bars_left": 5,
-        "p_target": 0.1426,
-        "p_stop": 0.5208,
-        "p_neither": 0.3366,
-        "p_green": 0.3634,
-        "median_close": 54.34,
-        "p5_close": 48.86,
-        "p95_close": 61.68,
-        "avg_R": -0.127,
-        "r_at_target": 2.0,
-        "pool_sessions": 250,
-        "until": "5 ruedas",
-        "fan": [
-         [
-          55.09,
-          55.09,
-          55.09
-         ],
-         [
-          52.65,
-          54.85,
-          58.26
-         ],
-         [
-          51.34,
-          54.72,
-          59.27
-         ],
-         [
-          50.26,
-          54.67,
-          60.33
-         ],
-         [
-          49.53,
-          54.38,
-          60.94
-         ],
-         [
-          48.94,
-          54.4,
-          61.81
-         ]
-        ]
-       },
-       "lean": "stop",
-       "verdict": "En contra: el precio llegó primero al objetivo en el 14,3 % de las simulaciones y al stop en el 52,1 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 21 de cada 100 (contando solo las que tocaron uno de los dos).",
-       "history": {
-        "tag": "breakout_20d",
-        "label": "ruptura del máximo de 20 días",
-        "fired": 26,
-        "target": 2,
-        "stop": 14,
-        "neither": 10,
-        "avg_R": -0.29
-       },
-       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
-      }
      }
     ]
    },
@@ -739,28 +568,28 @@
    "kind": "adr",
    "id": "VIST",
    "label": "VIST",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 52.96,
-   "day_ch": 1.98,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 52.86,
+   "day_ch": 1.79,
    "source": "yahoo",
    "degraded": false,
-   "score": 14,
+   "score": 11,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 63.57,
-   "sma200": 67.13,
+   "sma50": 63.22,
+   "sma200": 67.12,
    "vcp": {
     "rating": "No VCP",
-    "score": 14.2,
+    "score": 11.2,
     "state": "Invalid",
     "pattern": "Damaged",
     "pivot": 79.51,
     "stop": 62.56,
-    "distance_pct": -34.69,
+    "distance_pct": -33.52,
     "contractions": 1,
     "trend_score": 28.6,
-    "rs_score": 20,
+    "rs_score": 0,
     "weakest": "Contraction Quality",
     "error": null
    },
@@ -770,14 +599,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": 0.35,
-    "volume_ratio_20d": 1.02,
+    "day_gain_pct": 1.79,
+    "volume_ratio_20d": 1.05,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 33.9
+    "rsi": 37.3
    },
    "news_ticker": "VIST",
    "pipeline": {
@@ -788,7 +617,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 33,9)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 37,3)"
      },
      {
       "key": "news",
@@ -805,17 +634,17 @@
    "kind": "adr",
    "id": "MELI",
    "label": "MELI",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 1553.0,
-   "day_ch": 0.68,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 1551.0,
+   "day_ch": 0.59,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 1674.0,
-   "sma200": 1753.0,
+   "sma50": 1669.0,
+   "sma200": 1751.0,
    "vcp": {
     "rating": "No VCP",
     "score": 16.5,
@@ -823,7 +652,7 @@
     "pattern": "Damaged",
     "pivot": 2011.2,
     "stop": 1881.0,
-    "distance_pct": -23.33,
+    "distance_pct": -22.88,
     "contractions": 2,
     "trend_score": 0,
     "rs_score": 20,
@@ -833,19 +662,19 @@
    "burst": {
     "state": "WATCH_ONLY",
     "rating": "Watch",
-    "score": 62,
+    "score": 56,
     "trigger": "dollar_breakout",
     "tags": [
      "dollar_breakout"
     ],
     "day_gain_pct": 0.59,
-    "volume_ratio_20d": 0.87,
+    "volume_ratio_20d": 0.86,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 49.0
+    "rsi": 50.0
    },
    "news_ticker": "MELI",
    "pipeline": {
@@ -856,7 +685,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 49)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 50)"
      },
      {
       "key": "news",
@@ -896,18 +725,18 @@
       "key": "plan",
       "name": "Plan",
       "status": "ok",
-      "text": "Si el precio llega a US$ 1.542, compra. Después vende con pérdida si baja a US$ 1.520 (stop) o con ganancia si sube a US$ 1.585 (objetivo)",
+      "text": "Si el precio llega a US$ 1.551, compra. Después vende con pérdida si baja a US$ 1.526 (stop) o con ganancia si sube a US$ 1.602 (objetivo)",
       "plan": {
-       "entry": 1542.0,
-       "stop": 1520.28,
-       "target": 1585.44
+       "entry": 1551.04,
+       "stop": 1525.56,
+       "target": 1602.0
       }
      },
      {
       "key": "timemachine",
       "name": "Time Machine",
       "status": "ok",
-      "text": "Parejo: el precio llegó primero al objetivo en el 32,9 % de las simulaciones y al stop en el 66,8 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 33 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 23 veces en este activo: 7 llegaron al objetivo, 16 al stop y 0 a ninguno (resultado medio -0,09 veces lo arriesgado).",
+      "text": "Parejo: el precio llegó primero al objetivo en el 32,9 % de las simulaciones y al stop en el 66,2 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 33 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 23 veces en este activo: 4 llegaron al objetivo, 18 al stop y 1 a ninguno (resultado medio -0,38 veces lo arriesgado).",
       "data": {
        "ok": true,
        "kind": "diario",
@@ -915,60 +744,60 @@
         "replays": 5000,
         "seed": 19,
         "bars_left": 5,
-        "p_target": 0.3292,
-        "p_stop": 0.6676,
-        "p_neither": 0.0032,
-        "p_green": 0.3318,
-        "median_close": 1537.62,
-        "p5_close": 1386.32,
-        "p95_close": 1679.96,
-        "avg_R": -0.007,
+        "p_target": 0.3294,
+        "p_stop": 0.6616,
+        "p_neither": 0.009,
+        "p_green": 0.337,
+        "median_close": 1544.75,
+        "p5_close": 1400.72,
+        "p95_close": 1695.33,
+        "avg_R": 0.002,
         "r_at_target": 2.0,
         "pool_sessions": 250,
         "until": "5 ruedas",
         "fan": [
          [
-          1542.0,
-          1542.0,
-          1542.0
+          1551.04,
+          1551.04,
+          1551.04
          ],
          [
-          1484.14,
-          1541.59,
-          1597.06
+          1492.84,
+          1551.15,
+          1620.4
          ],
          [
-          1453.71,
-          1539.39,
-          1623.31
+          1455.09,
+          1551.84,
+          1644.23
          ],
          [
-          1428.28,
-          1540.78,
-          1652.81
+          1439.56,
+          1548.55,
+          1666.74
          ],
          [
-          1405.48,
-          1540.39,
-          1668.68
+          1414.46,
+          1548.53,
+          1687.75
          ],
          [
-          1386.54,
-          1538.8,
-          1680.21
+          1400.65,
+          1544.84,
+          1703.71
          ]
         ]
        },
        "lean": "even",
-       "verdict": "Parejo: el precio llegó primero al objetivo en el 32,9 % de las simulaciones y al stop en el 66,8 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 33 de cada 100 (contando solo las que tocaron uno de los dos).",
+       "verdict": "Parejo: el precio llegó primero al objetivo en el 32,9 % de las simulaciones y al stop en el 66,2 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 33 de cada 100 (contando solo las que tocaron uno de los dos).",
        "history": {
         "tag": "breakout_20d",
         "label": "ruptura del máximo de 20 días",
         "fired": 23,
-        "target": 7,
-        "stop": 16,
-        "neither": 0,
-        "avg_R": -0.09
+        "target": 4,
+        "stop": 18,
+        "neither": 1,
+        "avg_R": -0.38
        },
        "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
       }
@@ -982,17 +811,17 @@
    "kind": "adr",
    "id": "TGS",
    "label": "TGS",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 21.01,
-   "day_ch": 0.24,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 21.0,
+   "day_ch": 0.19,
    "source": "yahoo",
    "degraded": false,
    "score": 4,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 24.09,
-   "sma200": 28.83,
+   "sma50": 23.95,
+   "sma200": 28.79,
    "vcp": {
     "rating": "No VCP",
     "score": 4.0,
@@ -1000,7 +829,7 @@
     "pattern": "Damaged",
     "pivot": 33.6,
     "stop": 28.73,
-    "distance_pct": -37.62,
+    "distance_pct": -37.5,
     "contractions": 1,
     "trend_score": 0,
     "rs_score": 0,
@@ -1013,14 +842,18 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": 2.64,
-    "volume_ratio_20d": 0.91,
+    "day_gain_pct": 0.19,
+    "volume_ratio_20d": 0.69,
     "error": null
    },
    "scanner": {
-    "tags": [],
-    "labels": [],
-    "rsi": 42.8
+    "tags": [
+     "reclaim_ma20"
+    ],
+    "labels": [
+     "recuperó la media de 20"
+    ],
+    "rsi": 43.2
    },
    "news_ticker": "TGS",
    "pipeline": {
@@ -1030,8 +863,8 @@
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 42,8)"
+      "status": "ok",
+      "text": "Recuperó la media de 20 · RSI 43,2"
      },
      {
       "key": "news",
@@ -1048,17 +881,17 @@
    "kind": "adr",
    "id": "CEPU",
    "label": "CEPU",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 10.9,
-   "day_ch": -2.68,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 10.93,
+   "day_ch": -2.41,
    "source": "yahoo",
    "degraded": false,
    "score": 12,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 11.55,
-   "sma200": 14.0,
+   "sma50": 11.5,
+   "sma200": 13.98,
    "vcp": {
     "rating": "No VCP",
     "score": 11.5,
@@ -1066,7 +899,7 @@
     "pattern": "Damaged",
     "pivot": 16.0,
     "stop": 12.59,
-    "distance_pct": -30.0,
+    "distance_pct": -31.69,
     "contractions": 2,
     "trend_score": 0,
     "rs_score": 0,
@@ -1079,18 +912,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": 2.28,
-    "volume_ratio_20d": 1.19,
+    "day_gain_pct": -2.41,
+    "volume_ratio_20d": 1.08,
     "error": null
    },
    "scanner": {
-    "tags": [
-     "breakout_20d"
-    ],
-    "labels": [
-     "ruptura del máximo de 20 días"
-    ],
-    "rsi": 55.3
+    "tags": [],
+    "labels": [],
+    "rsi": 51.4
    },
    "news_ticker": "CEPU",
    "pipeline": {
@@ -1100,8 +929,8 @@
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "ok",
-      "text": "Ruptura del máximo de 20 días · RSI 55,3"
+      "status": "na",
+      "text": "Hoy no aparece ninguna señal técnica (RSI 51,4)"
      },
      {
       "key": "news",
@@ -1147,8 +976,8 @@
        9.7
       ],
       [
-       "2026-11-30",
-       11.2
+       "2026-12-01",
+       10.93
       ]
      ],
      "why": "Dos mínimos en 9,61 y 9,70 con rebote a 10,92. Entrada si cierra arriba de 10,92."
@@ -1159,17 +988,17 @@
    "kind": "adr",
    "id": "SUPV",
    "label": "SUPV",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 4.91,
-   "day_ch": -6.75,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 4.89,
+   "day_ch": -7.03,
    "source": "yahoo",
    "degraded": false,
-   "score": 30,
+   "score": 4,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 6.47,
-   "sma200": 8.46,
+   "sma50": 6.41,
+   "sma200": 8.43,
    "vcp": {
     "rating": "No VCP",
     "score": 4.0,
@@ -1177,7 +1006,7 @@
     "pattern": "Damaged",
     "pivot": 11.8,
     "stop": 9.09,
-    "distance_pct": -55.42,
+    "distance_pct": -58.56,
     "contractions": 1,
     "trend_score": 0,
     "rs_score": 0,
@@ -1187,19 +1016,17 @@
    "burst": {
     "state": "REJECTED",
     "rating": "Reject",
-    "score": 46,
-    "trigger": "4pct_breakout",
-    "tags": [
-     "4pct_breakout"
-    ],
-    "day_gain_pct": 4.78,
-    "volume_ratio_20d": 0.99,
+    "score": 0,
+    "trigger": "none",
+    "tags": [],
+    "day_gain_pct": -7.03,
+    "volume_ratio_20d": 0.87,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 42.0
+    "rsi": 36.9
    },
    "news_ticker": "SUPV",
    "pipeline": {
@@ -1210,7 +1037,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 42)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 36,9)"
      },
      {
       "key": "news",
@@ -1227,28 +1054,28 @@
    "kind": "adr",
    "id": "LOMA",
    "label": "LOMA",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 8.73,
-   "day_ch": -1.24,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 8.72,
+   "day_ch": -1.36,
    "source": "yahoo",
    "degraded": false,
-   "score": 12,
+   "score": 8,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 9.17,
-   "sma200": 10.46,
+   "sma50": 9.15,
+   "sma200": 10.44,
    "vcp": {
     "rating": "No VCP",
-    "score": 11.5,
+    "score": 8.5,
     "state": "Invalid",
     "pattern": "Damaged",
     "pivot": 9.84000015258789,
     "stop": null,
-    "distance_pct": -10.16,
+    "distance_pct": -11.38,
     "contractions": 0,
     "trend_score": 0,
-    "rs_score": 20,
+    "rs_score": 0,
     "weakest": "Trend Template (Stage 2)",
     "error": null
    },
@@ -1258,14 +1085,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": 0.8,
-    "volume_ratio_20d": 1.19,
+    "day_gain_pct": -1.36,
+    "volume_ratio_20d": 0.73,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 51.8
+    "rsi": 49.2
    },
    "news_ticker": "LOMA",
    "pipeline": {
@@ -1276,7 +1103,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 51,8)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 49,2)"
      },
      {
       "key": "news",
@@ -1293,17 +1120,17 @@
    "kind": "adr",
    "id": "BBAR",
    "label": "BBAR",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 8.89,
-   "day_ch": -7.2,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 8.88,
+   "day_ch": -7.31,
    "source": "yahoo",
    "degraded": false,
    "score": 6,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 11.71,
-   "sma200": 15.3,
+   "sma50": 11.61,
+   "sma200": 15.26,
    "vcp": {
     "rating": "No VCP",
     "score": 5.6,
@@ -1311,7 +1138,7 @@
     "pattern": "Damaged",
     "pivot": 22.47,
     "stop": 18.4,
-    "distance_pct": -57.37,
+    "distance_pct": -60.48,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 0,
@@ -1324,14 +1151,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": 3.68,
-    "volume_ratio_20d": 0.78,
+    "day_gain_pct": -7.31,
+    "volume_ratio_20d": 0.84,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 38.3
+    "rsi": 32.4
    },
    "news_ticker": "BBAR",
    "pipeline": {
@@ -1342,7 +1169,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 38,3)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 32,4)"
      },
      {
       "key": "news",
@@ -1359,17 +1186,17 @@
    "kind": "adr",
    "id": "CRESY",
    "label": "CRESY",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 8.36,
-   "day_ch": -1.65,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 8.34,
+   "day_ch": -1.88,
    "source": "yahoo",
    "degraded": false,
    "score": 12,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 10.48,
-   "sma200": 11.2,
+   "sma50": 10.4,
+   "sma200": 11.18,
    "vcp": {
     "rating": "No VCP",
     "score": 11.5,
@@ -1377,7 +1204,7 @@
     "pattern": "Damaged",
     "pivot": 12.3,
     "stop": 10.25,
-    "distance_pct": -30.89,
+    "distance_pct": -32.2,
     "contractions": 2,
     "trend_score": 0,
     "rs_score": 0,
@@ -1390,14 +1217,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -1.16,
-    "volume_ratio_20d": 1.2,
+    "day_gain_pct": -1.88,
+    "volume_ratio_20d": 0.72,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 40.4
+    "rsi": 38.8
    },
    "news_ticker": "CRESY",
    "pipeline": {
@@ -1408,7 +1235,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 40,4)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 38,8)"
      },
      {
       "key": "news",
@@ -1425,17 +1252,17 @@
    "kind": "adr",
    "id": "EDN",
    "label": "EDN",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 12.79,
-   "day_ch": -5.75,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 12.7,
+   "day_ch": -6.41,
    "source": "yahoo",
    "degraded": false,
-   "score": 30,
+   "score": 8,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 17.35,
-   "sma200": 23.73,
+   "sma50": 17.14,
+   "sma200": 23.66,
    "vcp": {
     "rating": "No VCP",
     "score": 8.0,
@@ -1443,7 +1270,7 @@
     "pattern": "Damaged",
     "pivot": 29.1,
     "stop": 23.5,
-    "distance_pct": -53.37,
+    "distance_pct": -56.36,
     "contractions": 1,
     "trend_score": 0,
     "rs_score": 0,
@@ -1453,26 +1280,17 @@
    "burst": {
     "state": "REJECTED",
     "rating": "Reject",
-    "score": 47,
-    "trigger": "4pct_breakout",
-    "tags": [
-     "4pct_breakout",
-     "dollar_breakout"
-    ],
-    "day_gain_pct": 9.52,
-    "volume_ratio_20d": 1.31,
+    "score": 0,
+    "trigger": "none",
+    "tags": [],
+    "day_gain_pct": -6.41,
+    "volume_ratio_20d": 1.45,
     "error": null
    },
    "scanner": {
-    "tags": [
-     "reclaim_ma20",
-     "oversold_bounce"
-    ],
-    "labels": [
-     "recuperó la media de 20",
-     "rebote de sobreventa"
-    ],
-    "rsi": 41.7
+    "tags": [],
+    "labels": [],
+    "rsi": 36.1
    },
    "news_ticker": "EDN",
    "pipeline": {
@@ -1482,8 +1300,8 @@
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "ok",
-      "text": "Recuperó la media de 20, rebote de sobreventa · RSI 41,7"
+      "status": "na",
+      "text": "Hoy no aparece ninguna señal técnica (RSI 36,1)"
      },
      {
       "key": "news",
@@ -1500,16 +1318,16 @@
    "kind": "adr",
    "id": "TEO",
    "label": "TEO",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 10.62,
-   "day_ch": -0.05,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 10.72,
+   "day_ch": 0.85,
    "source": "yahoo",
    "degraded": false,
    "score": 11,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 11.57,
+   "sma50": 11.5,
    "sma200": 12.38,
    "vcp": {
     "rating": "No VCP",
@@ -1518,7 +1336,7 @@
     "pattern": "Damaged",
     "pivot": 15.15,
     "stop": 12.29,
-    "distance_pct": -29.83,
+    "distance_pct": -29.24,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 20,
@@ -1531,8 +1349,8 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": 1.33,
-    "volume_ratio_20d": 0.67,
+    "day_gain_pct": 0.85,
+    "volume_ratio_20d": 0.75,
     "error": null
    },
    "scanner": {
@@ -1542,7 +1360,7 @@
     "labels": [
      "ruptura del máximo de 20 días"
     ],
-    "rsi": 48.9
+    "rsi": 50.3
    },
    "news_ticker": "TEO",
    "pipeline": {
@@ -1553,7 +1371,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "ok",
-      "text": "Ruptura del máximo de 20 días · RSI 48,9"
+      "text": "Ruptura del máximo de 20 días · RSI 50,3"
      },
      {
       "key": "news",
@@ -1570,26 +1388,26 @@
    "kind": "adr",
    "id": "IRS",
    "label": "IRS",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 10.99,
-   "day_ch": -3.09,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 11.09,
+   "day_ch": -2.2,
    "source": "yahoo",
    "degraded": false,
-   "score": 12,
+   "score": 10,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 13.31,
-   "sma200": 14.72,
+   "sma50": 13.22,
+   "sma200": 14.7,
    "vcp": {
     "rating": "No VCP",
-    "score": 12.0,
+    "score": 9.5,
     "state": "Invalid",
     "pattern": "Damaged",
-    "pivot": 16.4,
-    "stop": 12.98,
-    "distance_pct": -30.85,
-    "contractions": 3,
+    "pivot": 15.86,
+    "stop": 14.01,
+    "distance_pct": -30.08,
+    "contractions": 2,
     "trend_score": 0,
     "rs_score": 0,
     "weakest": "Trend Template (Stage 2)",
@@ -1601,14 +1419,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -0.79,
-    "volume_ratio_20d": 0.85,
+    "day_gain_pct": -2.2,
+    "volume_ratio_20d": 0.7,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 39.0
+    "rsi": 36.8
    },
    "news_ticker": "IRS",
    "pipeline": {
@@ -1619,7 +1437,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 39)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 36,8)"
      },
      {
       "key": "news",
@@ -1636,28 +1454,28 @@
    "kind": "adr",
    "id": "GLOB",
    "label": "GLOB",
-   "date": "2026-11-30",
-   "live_date": "2026-12-01",
-   "last": 47.71,
-   "day_ch": -6.1,
+   "date": "2026-12-01",
+   "live_date": null,
+   "last": 47.27,
+   "day_ch": -6.97,
    "source": "yahoo",
    "degraded": false,
-   "score": 35,
+   "score": 30,
    "signal": "NEUTRAL",
    "stage4": false,
-   "sma50": 41.75,
-   "sma200": 40.42,
+   "sma50": 41.98,
+   "sma200": 40.41,
    "vcp": {
     "rating": "No VCP",
-    "score": 35.0,
-    "state": "Early-post-breakout",
+    "score": 30.2,
+    "state": "Pre-breakout",
     "pattern": "VCP-adjacent",
     "pivot": 50.19,
     "stop": 38.73,
-    "distance_pct": 1.24,
+    "distance_pct": -5.82,
     "contractions": 1,
-    "trend_score": 27.9,
-    "rs_score": 70,
+    "trend_score": 32.9,
+    "rs_score": 60,
     "weakest": "Contraction Quality",
     "error": null
    },
@@ -1667,14 +1485,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -1.15,
-    "volume_ratio_20d": 0.97,
+    "day_gain_pct": -6.97,
+    "volume_ratio_20d": 0.94,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 64.2
+    "rsi": 54.1
    },
    "news_ticker": "GLOB",
    "pipeline": {
@@ -1685,7 +1503,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 64,2)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 54,1)"
      },
      {
       "key": "news",
@@ -1704,8 +1522,8 @@
    "label": "GGAL",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 4775.0,
-   "day_ch": -7.01,
+   "last": 4782.0,
+   "day_ch": -6.86,
    "source": "yahoo",
    "degraded": false,
    "score": 7,
@@ -1720,7 +1538,7 @@
     "pattern": "Damaged",
     "pivot": 8725.0,
     "stop": 7474.5,
-    "distance_pct": -45.27,
+    "distance_pct": -45.19,
     "contractions": 1,
     "trend_score": 0,
     "rs_score": 20,
@@ -1733,14 +1551,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -7.01,
-    "volume_ratio_20d": 1.63,
+    "day_gain_pct": -6.86,
+    "volume_ratio_20d": 1.82,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 40.4
+    "rsi": 40.6
    },
    "news_ticker": "GGAL",
    "pipeline": {
@@ -1751,7 +1569,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 40,4)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 40,6)"
      },
      {
       "key": "news",
@@ -1770,15 +1588,15 @@
    "label": "YPFD",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 6135.0,
-   "day_ch": 4.87,
+   "last": 6075.0,
+   "day_ch": 3.85,
    "source": "yahoo",
    "degraded": false,
-   "score": 65,
+   "score": 48,
    "signal": "NEUTRAL",
    "stage4": false,
-   "sma50": 7445.0,
-   "sma200": 7178.0,
+   "sma50": 7444.0,
+   "sma200": 7177.0,
    "vcp": {
     "rating": "No VCP",
     "score": 36.6,
@@ -1786,7 +1604,7 @@
     "pattern": "Damaged",
     "pivot": 8440.0,
     "stop": 7558.65,
-    "distance_pct": -27.31,
+    "distance_pct": -28.02,
     "contractions": 2,
     "trend_score": 28.6,
     "rs_score": 70,
@@ -1794,33 +1612,32 @@
     "error": null
    },
    "burst": {
-    "state": "WATCH_ONLY",
-    "rating": "Watch",
-    "score": 65,
-    "trigger": "4pct_breakout",
+    "state": "REJECTED",
+    "rating": "Reject",
+    "score": 48,
+    "trigger": "dollar_breakout",
     "tags": [
-     "4pct_breakout",
      "dollar_breakout"
     ],
-    "day_gain_pct": 4.87,
-    "volume_ratio_20d": 2.93,
+    "day_gain_pct": 3.85,
+    "volume_ratio_20d": 2.98,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 40.2
+    "rsi": 38.7
    },
    "news_ticker": "YPF",
    "pipeline": {
-    "setup": "burst",
-    "verdict": "WATCH",
+    "setup": null,
+    "verdict": null,
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 40,2)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 38,7)"
      },
      {
       "key": "news",
@@ -1841,87 +1658,6 @@
         "tags": []
        }
       ]
-     },
-     {
-      "key": "plan",
-      "name": "Plan",
-      "status": "ok",
-      "text": "Si el precio llega a $ 6.135, compra. Después vende con pérdida si baja a $ 5.990 (stop) o con ganancia si sube a $ 6.425 (objetivo)",
-      "plan": {
-       "entry": 6135.0,
-       "stop": 5990.0,
-       "target": 6425.0
-      }
-     },
-     {
-      "key": "timemachine",
-      "name": "Time Machine",
-      "status": "ok",
-      "text": "A favor: el precio llegó primero al objetivo en el 36,4 % de las simulaciones y al stop en el 57,8 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 39 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 31 veces en este activo: 13 llegaron al objetivo, 17 al stop y 1 a ninguno (resultado medio 0,32 veces lo arriesgado).",
-      "data": {
-       "ok": true,
-       "kind": "diario",
-       "mc": {
-        "replays": 5000,
-        "seed": 19,
-        "bars_left": 5,
-        "p_target": 0.3638,
-        "p_stop": 0.578,
-        "p_neither": 0.0582,
-        "p_green": 0.4066,
-        "median_close": 6148.82,
-        "p5_close": 5606.28,
-        "p95_close": 6716.18,
-        "avg_R": 0.176,
-        "r_at_target": 2.0,
-        "pool_sessions": 250,
-        "until": "5 ruedas",
-        "fan": [
-         [
-          6135.0,
-          6135.0,
-          6135.0
-         ],
-         [
-          5906.9,
-          6149.69,
-          6406.93
-         ],
-         [
-          5789.59,
-          6142.39,
-          6491.85
-         ],
-         [
-          5703.65,
-          6148.18,
-          6575.04
-         ],
-         [
-          5663.21,
-          6153.59,
-          6635.43
-         ],
-         [
-          5622.83,
-          6152.06,
-          6707.62
-         ]
-        ]
-       },
-       "lean": "target",
-       "verdict": "A favor: el precio llegó primero al objetivo en el 36,4 % de las simulaciones y al stop en el 57,8 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 39 de cada 100 (contando solo las que tocaron uno de los dos).",
-       "history": {
-        "tag": "breakout_20d",
-        "label": "ruptura del máximo de 20 días",
-        "fired": 31,
-        "target": 13,
-        "stop": 17,
-        "neither": 1,
-        "avg_R": 0.32
-       },
-       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
-      }
      }
     ]
    },
@@ -1934,15 +1670,15 @@
    "label": "PAMP",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 4475.0,
-   "day_ch": -1.54,
+   "last": 4468.0,
+   "day_ch": -1.71,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 4813.0,
-   "sma200": 4995.0,
+   "sma50": 4812.0,
+   "sma200": 4994.0,
    "vcp": {
     "rating": "No VCP",
     "score": 33.6,
@@ -1950,7 +1686,7 @@
     "pattern": "Damaged",
     "pivot": 5665.0,
     "stop": 4811.4,
-    "distance_pct": -21.01,
+    "distance_pct": -21.14,
     "contractions": 3,
     "trend_score": 28.6,
     "rs_score": 70,
@@ -1963,14 +1699,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -1.54,
-    "volume_ratio_20d": 1.69,
+    "day_gain_pct": -1.71,
+    "volume_ratio_20d": 1.7,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 46.0
+    "rsi": 45.7
    },
    "news_ticker": "PAM",
    "pipeline": {
@@ -1981,7 +1717,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 46)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 45,7)"
      },
      {
       "key": "news",
@@ -2008,14 +1744,14 @@
    "label": "BMA",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 9155.0,
-   "day_ch": -5.52,
+   "last": 9210.0,
+   "day_ch": -4.95,
    "source": "yahoo",
    "degraded": false,
    "score": 12,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 10207.0,
+   "sma50": 10208.0,
    "sma200": 11930.0,
    "vcp": {
     "rating": "No VCP",
@@ -2024,7 +1760,7 @@
     "pattern": "Damaged",
     "pivot": 15610.0,
     "stop": 13464.0,
-    "distance_pct": -41.35,
+    "distance_pct": -41.0,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 40,
@@ -2037,14 +1773,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -5.52,
-    "volume_ratio_20d": 1.07,
+    "day_gain_pct": -4.95,
+    "volume_ratio_20d": 1.23,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 41.6
+    "rsi": 42.3
    },
    "news_ticker": "BMA",
    "pipeline": {
@@ -2055,7 +1791,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 41,6)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 42,3)"
      },
      {
       "key": "news",
@@ -2100,15 +1836,15 @@
    "label": "ALUA",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 840.5,
-   "day_ch": -1.52,
+   "last": 843.0,
+   "day_ch": -1.23,
    "source": "yahoo",
    "degraded": false,
    "score": 49,
    "signal": "NEUTRAL",
    "stage4": false,
-   "sma50": 825.82,
-   "sma200": 901.11,
+   "sma50": 825.87,
+   "sma200": 901.12,
    "vcp": {
     "rating": "No VCP",
     "score": 49.3,
@@ -2116,7 +1852,7 @@
     "pattern": "VCP-adjacent",
     "pivot": 910.0,
     "stop": 731.12,
-    "distance_pct": -7.64,
+    "distance_pct": -7.36,
     "contractions": 3,
     "trend_score": 57.2,
     "rs_score": 80,
@@ -2131,14 +1867,14 @@
     "tags": [
      "dollar_breakout"
     ],
-    "day_gain_pct": -1.52,
-    "volume_ratio_20d": 1.04,
+    "day_gain_pct": -1.23,
+    "volume_ratio_20d": 1.05,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 54.3
+    "rsi": 55.1
    },
    "news_ticker": null,
    "pipeline": {
@@ -2149,7 +1885,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 54,3)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 55,1)"
      },
      {
       "key": "news",
@@ -2185,7 +1921,7 @@
       ],
       [
        "2026-12-01",
-       840.5
+       843.0
       ]
      ],
      "why": "Dos mínimos en 802,00 y 788,00 con rebote a 910,00. Entrada si cierra arriba de 910,00."
@@ -2222,7 +1958,7 @@
       ],
       [
        "2026-12-01",
-       840.5
+       843.0
       ]
      ],
      "why": "Cabeza en 738,50 entre hombros en 802,00 y 788,00; cuello en 888,50. Entrada si cierra arriba del cuello."
@@ -2235,14 +1971,14 @@
    "label": "TXAR",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 699.5,
-   "day_ch": 1.38,
+   "last": 699.0,
+   "day_ch": 1.3,
    "source": "yahoo",
    "degraded": false,
    "score": 54,
    "signal": "NEUTRAL",
    "stage4": false,
-   "sma50": 698.94,
+   "sma50": 698.93,
    "sma200": 679.51,
    "vcp": {
     "rating": "No VCP",
@@ -2251,7 +1987,7 @@
     "pattern": "VCP-adjacent",
     "pivot": 798.5,
     "stop": 654.88,
-    "distance_pct": -12.4,
+    "distance_pct": -12.46,
     "contractions": 2,
     "trend_score": 71.5,
     "rs_score": 90,
@@ -2266,14 +2002,14 @@
     "tags": [
      "dollar_breakout"
     ],
-    "day_gain_pct": 1.38,
+    "day_gain_pct": 1.3,
     "volume_ratio_20d": 1.1,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 48.5
+    "rsi": 48.4
    },
    "news_ticker": null,
    "pipeline": {
@@ -2284,7 +2020,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 48,5)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 48,4)"
      },
      {
       "key": "news",
@@ -2320,7 +2056,7 @@
       ],
       [
        "2026-12-01",
-       699.5
+       699.0
       ]
      ],
      "why": "Dos mínimos en 648,00 y 650,00 con rebote a 687,50. Entrada si cierra arriba de 687,50."
@@ -2357,7 +2093,7 @@
       ],
       [
        "2026-12-01",
-       699.5
+       699.0
       ]
      ],
      "why": "Cabeza en 798,50 entre hombros en 729,00 y 750,00; cuello en 668,25. Si cierra abajo del cuello, aviso de salida para el que está comprado."
@@ -2370,14 +2106,14 @@
    "label": "CEPU",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 1908.0,
-   "day_ch": -2.35,
+   "last": 1901.0,
+   "day_ch": -2.71,
    "source": "yahoo",
    "degraded": false,
    "score": 18,
    "signal": "NEUTRAL",
    "stage4": false,
-   "sma50": 1900.0,
+   "sma50": 1899.0,
    "sma200": 2170.0,
    "vcp": {
     "rating": "No VCP",
@@ -2386,7 +2122,7 @@
     "pattern": "Damaged",
     "pivot": 2491.0,
     "stop": 1980.0,
-    "distance_pct": -23.4,
+    "distance_pct": -23.69,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 70,
@@ -2399,14 +2135,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -2.35,
+    "day_gain_pct": -2.71,
     "volume_ratio_20d": 0.98,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 55.3
+    "rsi": 54.7
    },
    "news_ticker": "CEPU",
    "pipeline": {
@@ -2417,7 +2153,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 55,3)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 54,7)"
      },
      {
       "key": "news",
@@ -2447,8 +2183,8 @@
    "label": "TGSU2",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 7350.0,
-   "day_ch": -0.27,
+   "last": 7360.0,
+   "day_ch": -0.14,
    "source": "yahoo",
    "degraded": false,
    "score": 20,
@@ -2463,7 +2199,7 @@
     "pattern": "Damaged",
     "pivot": 9880.0,
     "stop": 7929.9,
-    "distance_pct": -25.61,
+    "distance_pct": -25.51,
     "contractions": 2,
     "trend_score": 0,
     "rs_score": 60,
@@ -2476,14 +2212,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -0.27,
+    "day_gain_pct": -0.14,
     "volume_ratio_20d": 1.15,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 45.2
+    "rsi": 45.4
    },
    "news_ticker": "TGS",
    "pipeline": {
@@ -2494,7 +2230,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 45,2)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 45,4)"
      },
      {
       "key": "news",
@@ -2513,8 +2249,8 @@
    "label": "SUPV",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 1737.0,
-   "day_ch": -6.81,
+   "last": 1732.0,
+   "day_ch": -7.08,
    "source": "yahoo",
    "degraded": false,
    "score": 4,
@@ -2529,7 +2265,7 @@
     "pattern": "Damaged",
     "pivot": 3535.0,
     "stop": 2826.45,
-    "distance_pct": -50.86,
+    "distance_pct": -51.0,
     "contractions": 1,
     "trend_score": 0,
     "rs_score": 0,
@@ -2542,14 +2278,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -6.81,
-    "volume_ratio_20d": 1.75,
+    "day_gain_pct": -7.08,
+    "volume_ratio_20d": 1.86,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 38.0
+    "rsi": 37.8
    },
    "news_ticker": "SUPV",
    "pipeline": {
@@ -2560,7 +2296,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 38)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 37,8)"
      },
      {
       "key": "news",
@@ -2579,8 +2315,8 @@
    "label": "BBAR",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 5205.0,
-   "day_ch": -7.47,
+   "last": 5200.0,
+   "day_ch": -7.56,
    "source": "yahoo",
    "degraded": false,
    "score": 15,
@@ -2595,7 +2331,7 @@
     "pattern": "Damaged",
     "pivot": 5775.0,
     "stop": null,
-    "distance_pct": -9.87,
+    "distance_pct": -9.96,
     "contractions": 0,
     "trend_score": 14.3,
     "rs_score": 20,
@@ -2608,14 +2344,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -7.47,
-    "volume_ratio_20d": 1.21,
+    "day_gain_pct": -7.56,
+    "volume_ratio_20d": 1.25,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 34.0
+    "rsi": 33.9
    },
    "news_ticker": "BBAR",
    "pipeline": {
@@ -2626,7 +2362,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 34)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 33,9)"
      },
      {
       "key": "news",
@@ -2645,15 +2381,15 @@
    "label": "LOMA",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 3060.0,
-   "day_ch": -0.97,
+   "last": 3035.0,
+   "day_ch": -1.78,
    "source": "yahoo",
    "degraded": false,
    "score": 38,
    "signal": "NEUTRAL",
    "stage4": false,
    "sma50": 3032.0,
-   "sma200": 3252.0,
+   "sma200": 3251.0,
    "vcp": {
     "rating": "No VCP",
     "score": 38.2,
@@ -2661,7 +2397,7 @@
     "pattern": "VCP-adjacent",
     "pivot": 3890.0,
     "stop": 2838.82,
-    "distance_pct": -21.34,
+    "distance_pct": -21.98,
     "contractions": 3,
     "trend_score": 42.9,
     "rs_score": 80,
@@ -2674,14 +2410,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -0.97,
-    "volume_ratio_20d": 0.98,
+    "day_gain_pct": -1.78,
+    "volume_ratio_20d": 1.12,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 54.7
+    "rsi": 53.0
    },
    "news_ticker": "LOMA",
    "pipeline": {
@@ -2692,7 +2428,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 54,7)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 53)"
      },
      {
       "key": "news",
@@ -2711,8 +2447,8 @@
    "label": "COME",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 38.0,
-   "day_ch": 3.88,
+   "last": 38.03,
+   "day_ch": 3.96,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -2727,7 +2463,7 @@
     "pattern": "VCP-adjacent",
     "pivot": 47.5,
     "stop": 25.94,
-    "distance_pct": -20.0,
+    "distance_pct": -19.94,
     "contractions": 2,
     "trend_score": 23.6,
     "rs_score": 60,
@@ -2743,8 +2479,8 @@
      "dollar_breakout",
      "9m_volume"
     ],
-    "day_gain_pct": 3.88,
-    "volume_ratio_20d": 2.14,
+    "day_gain_pct": 3.96,
+    "volume_ratio_20d": 2.22,
     "error": null
    },
    "scanner": {
@@ -2754,7 +2490,7 @@
     "labels": [
      "ruptura del máximo de 20 días"
     ],
-    "rsi": 68.1
+    "rsi": 68.2
    },
    "news_ticker": null,
    "pipeline": {
@@ -2765,7 +2501,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "ok",
-      "text": "Ruptura del máximo de 20 días · RSI 68,1"
+      "text": "Ruptura del máximo de 20 días · RSI 68,2"
      },
      {
       "key": "news",
@@ -2784,8 +2520,8 @@
    "label": "TECO2",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 3720.0,
-   "day_ch": -0.4,
+   "last": 3738.0,
+   "day_ch": 0.07,
    "source": "yahoo",
    "degraded": false,
    "score": 52,
@@ -2800,7 +2536,7 @@
     "pattern": "Damaged",
     "pivot": 4650.0,
     "stop": 3989.7,
-    "distance_pct": -20.0,
+    "distance_pct": -19.62,
     "contractions": 2,
     "trend_score": 42.9,
     "rs_score": 80,
@@ -2813,14 +2549,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -0.4,
-    "volume_ratio_20d": 0.84,
+    "day_gain_pct": 0.07,
+    "volume_ratio_20d": 1.11,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 52.3
+    "rsi": 53.1
    },
    "news_ticker": "TEO",
    "pipeline": {
@@ -2831,7 +2567,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 52,3)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 53,1)"
      },
      {
       "key": "news",
@@ -2850,8 +2586,8 @@
    "label": "EDN",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 1131.0,
-   "day_ch": -6.06,
+   "last": 1123.0,
+   "day_ch": -6.73,
    "source": "yahoo",
    "degraded": false,
    "score": 4,
@@ -2866,7 +2602,7 @@
     "pattern": "Damaged",
     "pivot": 2167.0,
     "stop": 1831.5,
-    "distance_pct": -47.81,
+    "distance_pct": -48.18,
     "contractions": 1,
     "trend_score": 0,
     "rs_score": 0,
@@ -2879,14 +2615,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -6.06,
-    "volume_ratio_20d": 2.54,
+    "day_gain_pct": -6.73,
+    "volume_ratio_20d": 2.65,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 38.8
+    "rsi": 38.2
    },
    "news_ticker": "EDN",
    "pipeline": {
@@ -2897,7 +2633,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 38,8)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 38,2)"
      },
      {
       "key": "news",
@@ -2916,8 +2652,8 @@
    "label": "CRES",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 1470.0,
-   "day_ch": -1.8,
+   "last": 1471.0,
+   "day_ch": -1.74,
    "source": "yahoo",
    "degraded": false,
    "score": 22,
@@ -2932,7 +2668,7 @@
     "pattern": "Damaged",
     "pivot": 1970.0,
     "stop": 1442.43,
-    "distance_pct": -25.38,
+    "distance_pct": -25.33,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 60,
@@ -2945,14 +2681,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -1.8,
+    "day_gain_pct": -1.74,
     "volume_ratio_20d": 1.12,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 40.4
+    "rsi": 40.5
    },
    "news_ticker": "CRESY",
    "pipeline": {
@@ -2963,7 +2699,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 40,4)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 40,5)"
      },
      {
       "key": "news",
@@ -2982,14 +2718,14 @@
    "label": "TRAN",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 2600.0,
-   "day_ch": -2.99,
+   "last": 2552.0,
+   "day_ch": -4.76,
    "source": "yahoo",
    "degraded": false,
    "score": 23,
    "signal": "NEUTRAL",
    "stage4": false,
-   "sma50": 2477.0,
+   "sma50": 2476.0,
    "sma200": 3442.0,
    "vcp": {
     "rating": "No VCP",
@@ -2998,7 +2734,7 @@
     "pattern": "VCP-adjacent",
     "pivot": 3190.0,
     "stop": 1806.75,
-    "distance_pct": -18.5,
+    "distance_pct": -19.98,
     "contractions": 2,
     "trend_score": 28.6,
     "rs_score": 20,
@@ -3011,14 +2747,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -2.99,
-    "volume_ratio_20d": 2.18,
+    "day_gain_pct": -4.76,
+    "volume_ratio_20d": 2.19,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 66.0
+    "rsi": 63.2
    },
    "news_ticker": null,
    "pipeline": {
@@ -3029,7 +2765,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 66)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 63,2)"
      },
      {
       "key": "news",
@@ -3048,14 +2784,14 @@
    "label": "BYMA",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 207.0,
-   "day_ch": 2.35,
+   "last": 207.25,
+   "day_ch": 2.47,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 228.01,
+   "sma50": 228.02,
    "sma200": 281.0,
    "vcp": {
     "rating": "No VCP",
@@ -3064,7 +2800,7 @@
     "pattern": "Damaged",
     "pivot": 265.0,
     "stop": 183.4,
-    "distance_pct": -21.89,
+    "distance_pct": -21.79,
     "contractions": 2,
     "trend_score": 0,
     "rs_score": 40,
@@ -3074,19 +2810,19 @@
    "burst": {
     "state": "REJECTED",
     "rating": "Reject",
-    "score": 30,
+    "score": 32,
     "trigger": "dollar_breakout",
     "tags": [
      "dollar_breakout"
     ],
-    "day_gain_pct": 2.35,
-    "volume_ratio_20d": 0.73,
+    "day_gain_pct": 2.47,
+    "volume_ratio_20d": 0.74,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 48.3
+    "rsi": 48.5
    },
    "news_ticker": null,
    "pipeline": {
@@ -3097,7 +2833,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 48,3)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 48,5)"
      },
      {
       "key": "news",
@@ -3116,8 +2852,8 @@
    "label": "METR",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 1877.0,
-   "day_ch": -1.83,
+   "last": 1878.0,
+   "day_ch": -1.78,
    "source": "yahoo",
    "degraded": false,
    "score": 27,
@@ -3132,7 +2868,7 @@
     "pattern": "Damaged",
     "pivot": 2410.0,
     "stop": 1519.65,
-    "distance_pct": -22.12,
+    "distance_pct": -22.07,
     "contractions": 2,
     "trend_score": 14.3,
     "rs_score": 70,
@@ -3145,14 +2881,14 @@
     "score": 0,
     "trigger": "none",
     "tags": [],
-    "day_gain_pct": -1.83,
-    "volume_ratio_20d": 0.64,
+    "day_gain_pct": -1.78,
+    "volume_ratio_20d": 0.65,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 35.0
+    "rsi": 35.1
    },
    "news_ticker": null,
    "pipeline": {
@@ -3163,7 +2899,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 35)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 35,1)"
      },
      {
       "key": "news",
@@ -3215,7 +2951,7 @@
      "range_expansion"
     ],
     "day_gain_pct": 2.88,
-    "volume_ratio_20d": 1.08,
+    "volume_ratio_20d": 1.09,
     "error": null
    },
    "scanner": {
@@ -3362,46 +3098,46 @@
    "label": "MIRG",
    "date": "2026-12-01",
    "live_date": null,
-   "last": 1740.0,
-   "day_ch": -1.42,
+   "last": 1745.0,
+   "day_ch": -1.13,
    "source": "yahoo",
    "degraded": false,
-   "score": 30,
-   "signal": "VENTA",
-   "stage4": true,
+   "score": 65,
+   "signal": "NEUTRAL",
+   "stage4": false,
    "sma50": 1744.0,
    "sma200": 11219.0,
    "vcp": {
     "rating": "No VCP",
-    "score": 12.0,
-    "state": "Invalid",
+    "score": 15.6,
+    "state": "Damaged",
     "pattern": "Damaged",
     "pivot": 17600.0,
     "stop": 15864.75,
-    "distance_pct": -90.11,
+    "distance_pct": -90.09,
     "contractions": 1,
-    "trend_score": 0,
+    "trend_score": 14.3,
     "rs_score": 0,
-    "weakest": "Trend Template (Stage 2)",
+    "weakest": "Contraction Quality",
     "error": null
    },
    "burst": {
     "state": "WATCH_ONLY",
     "rating": "Watch",
-    "score": 62,
+    "score": 65,
     "trigger": "range_expansion",
     "tags": [
      "dollar_breakout",
      "range_expansion"
     ],
-    "day_gain_pct": -1.42,
-    "volume_ratio_20d": 1.47,
+    "day_gain_pct": -1.13,
+    "volume_ratio_20d": 1.6,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 46.0
+    "rsi": 46.6
    },
    "news_ticker": null,
    "pipeline": {
@@ -3412,7 +3148,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 46)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 46,6)"
      },
      {
       "key": "news",
@@ -3424,18 +3160,18 @@
       "key": "plan",
       "name": "Plan",
       "status": "ok",
-      "text": "Si el precio llega a $ 1.740, compra. Después vende con pérdida si baja a $ 1.670 (stop) o con ganancia si sube a $ 1.880 (objetivo)",
+      "text": "Si el precio llega a $ 1.745, compra. Después vende con pérdida si baja a $ 1.670 (stop) o con ganancia si sube a $ 1.895 (objetivo)",
       "plan": {
-       "entry": 1740.0,
+       "entry": 1745.0,
        "stop": 1670.0,
-       "target": 1880.0
+       "target": 1895.0
       }
      },
      {
       "key": "timemachine",
       "name": "Time Machine",
       "status": "block",
-      "text": "Muy en contra: el precio llegó primero al objetivo en el 8,1 % de las simulaciones y al stop en el 63,9 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 11 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 21 veces en este activo: 3 llegaron al objetivo, 7 al stop y 11 a ninguno (resultado medio 0 veces lo arriesgado).",
+      "text": "Muy en contra: el precio llegó primero al objetivo en el 6,6 % de las simulaciones y al stop en el 59,0 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 10 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 21 veces en este activo: 2 llegaron al objetivo, 6 al stop y 13 a ninguno (resultado medio 0 veces lo arriesgado).",
       "data": {
        "ok": true,
        "kind": "diario",
@@ -3443,59 +3179,59 @@
         "replays": 5000,
         "seed": 19,
         "bars_left": 5,
-        "p_target": 0.081,
-        "p_stop": 0.6386,
-        "p_neither": 0.2804,
-        "p_green": 0.2834,
-        "median_close": 1726.86,
-        "p5_close": 1600.71,
-        "p95_close": 1846.32,
-        "avg_R": -0.369,
+        "p_target": 0.0664,
+        "p_stop": 0.5904,
+        "p_neither": 0.3432,
+        "p_green": 0.3092,
+        "median_close": 1732.0,
+        "p5_close": 1605.6,
+        "p95_close": 1851.63,
+        "avg_R": -0.336,
         "r_at_target": 2.0,
         "pool_sessions": 250,
         "until": "5 ruedas",
         "fan": [
          [
-          1740.0,
-          1740.0,
-          1740.0
+          1745.0,
+          1745.0,
+          1745.0
          ],
          [
-          1683.79,
-          1737.42,
-          1792.24
+          1688.63,
+          1742.41,
+          1797.39
          ],
          [
-          1660.82,
-          1734.66,
-          1812.01
+          1665.59,
+          1739.65,
+          1817.21
          ],
          [
-          1635.96,
-          1729.97,
-          1825.47
+          1640.66,
+          1734.95,
+          1830.72
          ],
          [
-          1622.21,
-          1728.2,
-          1831.88
+          1626.87,
+          1733.52,
+          1837.15
          ],
          [
-          1599.15,
-          1726.16,
-          1846.04
+          1603.75,
+          1731.12,
+          1851.35
          ]
         ]
        },
        "lean": "stop_strong",
-       "verdict": "Muy en contra: el precio llegó primero al objetivo en el 8,1 % de las simulaciones y al stop en el 63,9 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 11 de cada 100 (contando solo las que tocaron uno de los dos).",
+       "verdict": "Muy en contra: el precio llegó primero al objetivo en el 6,6 % de las simulaciones y al stop en el 59,0 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 10 de cada 100 (contando solo las que tocaron uno de los dos).",
        "history": {
         "tag": "breakout_20d",
         "label": "ruptura del máximo de 20 días",
         "fired": 21,
-        "target": 3,
-        "stop": 7,
-        "neither": 11,
+        "target": 2,
+        "stop": 6,
+        "neither": 13,
         "avg_R": 0.0
        },
        "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
@@ -3529,7 +3265,7 @@
       ],
       [
        "2026-12-01",
-       1740.0
+       1745.0
       ]
      ],
      "why": "Dos mínimos en 1.630 y 1.590 con rebote a 1.895. Entrada si cierra arriba de 1.895."
@@ -3566,7 +3302,7 @@
       ],
       [
        "2026-12-01",
-       1740.0
+       1745.0
       ]
      ],
      "why": "Cabeza en 2.010 entre hombros en 1.880 y 1.895; cuello en 1.622. Si cierra abajo del cuello, aviso de salida para el que está comprado."
@@ -3579,8 +3315,8 @@
    "label": "BTC",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 60487.0,
-   "day_ch": 1.6,
+   "last": 60235.0,
+   "day_ch": 1.18,
    "source": "yahoo",
    "degraded": false,
    "score": 26,
@@ -3638,33 +3374,33 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "17 noticias recientes de BTC-USD (temas: operación corporativa). La última: «What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000?»",
+      "text": "16 noticias recientes de BTC-USD (temas: macro, operación corporativa). La última: «BlackRock sees resilient demand despite billions exiting its ETF»",
       "items": [
+       {
+        "title": "BlackRock sees resilient demand despite billions exiting its ETF",
+        "link": "https://www.thestreet.com/crypto/markets/blackrock-sees-resilient-demand-despite-billions-exiting-its-etf?.tsrc=rss",
+        "time": "2026-12-01T21:11:27+00:00",
+        "tags": []
+       },
+       {
+        "title": "Sector Update: Financial Stocks Mixed Tuesday",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html?.tsrc=rss",
+        "time": "2026-12-01T21:05:16+00:00",
+        "tags": []
+       },
+       {
+        "title": "Gold vs Bitcoin: which asset offers better value after the selloff",
+        "link": "https://finance.yahoo.com/markets/commodities/articles/gold-vs-bitcoin-asset-offers-205448071.html?.tsrc=rss",
+        "time": "2026-12-01T20:54:48+00:00",
+        "tags": [
+         "macro"
+        ]
+       },
        {
         "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000?",
         "link": "https://www.fool.com/investing/2026/12/01/what-s-more-likely-for-bitcoin-in-2027-falling-to-20-000-or-rising-back-up-to-100-000/?.tsrc=rss",
         "time": "2026-12-01T20:23:01+00:00",
         "tags": []
-       },
-       {
-        "title": "What Bitcoin Did the Month After Each of Its 5 Worst Months",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/01/what-bitcoin-did-the-month-after-each-of-its-5-worst-months/?.tsrc=rss",
-        "time": "2026-12-01T20:13:44+00:00",
-        "tags": []
-       },
-       {
-        "title": "Bitcoin Miners Are Chasing AI Money. They Are Also Keeping Their Mining Gear.",
-        "link": "https://www.fool.com/investing/2026/12/01/bitcoin-miners-are-chasing-ai-money-they-are-also-keeping-their-mining-gear/?.tsrc=rss",
-        "time": "2026-12-01T19:47:01+00:00",
-        "tags": []
-       },
-       {
-        "title": "American Bitcoin Shares Jump on Deal Worth Up to $460 Million With Hut 8",
-        "link": "https://finance.yahoo.com/markets/crypto/articles/american-bitcoin-shares-jump-deal-194151274.html?.tsrc=rss",
-        "time": "2026-12-01T19:41:51+00:00",
-        "tags": [
-         "deal"
-        ]
        }
       ]
      }
@@ -3679,8 +3415,8 @@
    "label": "ETH",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 1684.0,
-   "day_ch": 1.29,
+   "last": 1676.0,
+   "day_ch": 0.79,
    "source": "yahoo",
    "degraded": false,
    "score": 57,
@@ -3864,8 +3600,8 @@
    "label": "SOL",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 73.6,
-   "day_ch": 1.56,
+   "last": 73.07,
+   "day_ch": 0.83,
    "source": "yahoo",
    "degraded": false,
    "score": 58,
@@ -4045,8 +3781,8 @@
    "label": "BNB",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 568.83,
-   "day_ch": 2.68,
+   "last": 568.28,
+   "day_ch": 2.58,
    "source": "yahoo",
    "degraded": false,
    "score": 28,
@@ -4113,8 +3849,8 @@
    "label": "XRP",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 0.9593,
-   "day_ch": 1.82,
+   "last": 0.9555,
+   "day_ch": 1.42,
    "source": "yahoo",
    "degraded": false,
    "score": 18,
@@ -4168,8 +3904,14 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "17 noticias recientes de XRP-USD (temas: macro). La última: «What Would It Take for XRP to Reach $500?»",
+      "text": "17 noticias recientes de XRP-USD (temas: macro). La última: «Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch»",
       "items": [
+       {
+        "title": "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
+        "link": "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/?.tsrc=rss",
+        "time": "2026-12-01T20:36:54+00:00",
+        "tags": []
+       },
        {
         "title": "What Would It Take for XRP to Reach $500?",
         "link": "https://247wallst.com/investing/cryptocurrency/2026/12/01/what-would-it-take-for-xrp-to-reach-500/?.tsrc=rss",
@@ -4189,14 +3931,6 @@
         "link": "https://beincrypto.com/tether-institutional-stablecoin-issuer-index-ranking/?.tsrc=rss",
         "time": "2026-12-01T16:06:08+00:00",
         "tags": []
-       },
-       {
-        "title": "Could XRP Ledger Lending Lift XRP Above $1 by Year-End?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/01/could-xrp-ledger-lending-lift-xrp-above-1-by-year-end/?.tsrc=rss",
-        "time": "2026-12-01T16:03:25+00:00",
-        "tags": [
-         "macro"
-        ]
        }
       ]
      }
@@ -4211,8 +3945,8 @@
    "label": "ADA",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 0.15077,
-   "day_ch": 2.39,
+   "last": 0.14954,
+   "day_ch": 1.55,
    "source": "yahoo",
    "degraded": false,
    "score": 26,
@@ -4287,8 +4021,8 @@
    "label": "DOGE",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 0.05932,
-   "day_ch": 0.09,
+   "last": 0.05889,
+   "day_ch": -0.64,
    "source": "yahoo",
    "degraded": false,
    "score": 24,
@@ -4369,8 +4103,8 @@
    "label": "LINK",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 9.11,
-   "day_ch": -1.21,
+   "last": 9.03,
+   "day_ch": -2.03,
    "source": "yahoo",
    "degraded": false,
    "score": 26,
@@ -4441,8 +4175,8 @@
    "label": "AVAX",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 6.6,
-   "day_ch": 0.25,
+   "last": 6.56,
+   "day_ch": -0.31,
    "source": "yahoo",
    "degraded": false,
    "score": 24,
@@ -4509,8 +4243,8 @@
    "label": "TRX",
    "date": "2026-11-30",
    "live_date": "2026-12-01",
-   "last": 0.289356,
-   "day_ch": -1.13,
+   "last": 0.290044,
+   "day_ch": -0.89,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4588,17 +4322,6 @@
  "watch": [
   {
    "kind": "byma",
-   "id": "YPFD",
-   "label": "YPFD",
-   "setup": "burst",
-   "score": 65,
-   "rating": "Watch",
-   "trigger": 6135.0,
-   "stop": 5990.0,
-   "why": "Momentum Burst Watch (watch only): revisar gráfico."
-  },
-  {
-   "kind": "byma",
    "id": "VALO",
    "label": "VALO",
    "setup": "burst",
@@ -4609,36 +4332,25 @@
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   },
   {
-   "kind": "adr",
-   "id": "PAM",
-   "label": "PAM",
-   "setup": "burst",
-   "score": 63,
-   "rating": "Watch",
-   "trigger": 64.95,
-   "stop": 63.52,
-   "why": "Momentum Burst Watch (watch only): revisar gráfico."
-  },
-  {
-   "kind": "adr",
-   "id": "MELI",
-   "label": "MELI",
-   "setup": "burst",
-   "score": 62,
-   "rating": "Watch",
-   "trigger": 1542.0,
-   "stop": 1520.28,
-   "why": "Momentum Burst Watch (watch only): revisar gráfico."
-  },
-  {
    "kind": "byma",
    "id": "MIRG",
    "label": "MIRG",
    "setup": "burst",
-   "score": 62,
+   "score": 65,
    "rating": "Watch",
-   "trigger": 1740.0,
+   "trigger": 1745.0,
    "stop": 1670.0,
+   "why": "Momentum Burst Watch (watch only): revisar gráfico."
+  },
+  {
+   "kind": "adr",
+   "id": "YPF",
+   "label": "YPF",
+   "setup": "burst",
+   "score": 61,
+   "rating": "Watch",
+   "trigger": 34.49,
+   "stop": 34.46,
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   },
   {
@@ -4665,13 +4377,13 @@
   },
   {
    "kind": "adr",
-   "id": "BMA",
-   "label": "BMA",
+   "id": "MELI",
+   "label": "MELI",
    "setup": "burst",
    "score": 56,
    "rating": "Watch",
-   "trigger": 55.09,
-   "stop": 52.26,
+   "trigger": 1551.04,
+   "stop": 1525.56,
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   }
  ],
@@ -5474,14 +5186,93 @@
    "touches": [
     "BTC-USD"
    ],
+   "title": "BlackRock sees resilient demand despite billions exiting its ETF",
+   "link": "https://www.thestreet.com/crypto/markets/blackrock-sees-resilient-demand-despite-billions-exiting-its-etf?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-01T21:11:27+00:00",
+   "tags": [],
+   "new": true,
+   "id": "3642819a3e0ddcd6",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Sector Update: Financial Stocks Mixed Tuesday",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-mixed-tuesday-210516658.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-01T21:05:16+00:00",
+   "tags": [],
+   "new": true,
+   "id": "190d1835ef843500",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Gold vs Bitcoin: which asset offers better value after the selloff",
+   "link": "https://finance.yahoo.com/markets/commodities/articles/gold-vs-bitcoin-asset-offers-205448071.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-01T20:54:48+00:00",
+   "tags": [
+    "macro"
+   ],
+   "new": true,
+   "id": "604c2c38e45d7d6a",
+   "form": null
+  },
+  {
+   "ticker": "XRP-USD",
+   "touches": [
+    "XRP-USD"
+   ],
+   "title": "Ripple and validators pull XRP Ledger lending votes, scrapping Dec. 11 launch",
+   "link": "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-01T20:36:54+00:00",
+   "tags": [],
+   "new": true,
+   "id": "7d088e3fad6e907a",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
    "title": "What's More Likely for Bitcoin in 2027: Falling to $20,000 or Rising Back Up to $100,000?",
    "link": "https://www.fool.com/investing/2026/12/01/what-s-more-likely-for-bitcoin-in-2027-falling-to-20-000-or-rising-back-up-to-100-000/?.tsrc=rss",
    "source": "Yahoo Finance",
    "kind": "headline",
    "time": "2026-12-01T20:23:01+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "9c3ca43d593b19a5",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Hut 8 new $7.2B, 20-year deal AI deal is its most lucrative yet",
+   "link": "https://blockspace.media/short/hut-8-new-7-2b-20-year-deal-ai-deal-is-its-most-lucrative-yet/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-01T20:22:39+00:00",
+   "tags": [
+    "deal"
+   ],
+   "new": true,
+   "id": "320b2872256691f6",
    "form": null
   },
   {
@@ -5495,7 +5286,7 @@
    "kind": "headline",
    "time": "2026-12-01T20:13:44+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "d600215c2399873e",
    "form": null
   },
@@ -5510,7 +5301,7 @@
    "kind": "headline",
    "time": "2026-12-01T19:53:34+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "be98f438ed9509ad",
    "form": null
   },
@@ -5525,7 +5316,7 @@
    "kind": "headline",
    "time": "2026-12-01T19:47:01+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "81804022a3e5de9a",
    "form": null
   },
@@ -5542,7 +5333,7 @@
    "tags": [
     "deal"
    ],
-   "new": true,
+   "new": false,
    "id": "ce74eb1fa4c9dfde",
    "form": null
   },
@@ -5557,7 +5348,7 @@
    "kind": "headline",
    "time": "2026-12-01T19:34:59+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "5d8cc7f880b08091",
    "form": null
   },
@@ -5685,56 +5476,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin Rises From the Ashes on the Back of AI",
-   "link": "https://app.moby.co/home/news/news-bitcoin-rises-from-the-ashes-on-the-back-of-ai?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-01T18:37:12+00:00",
-   "tags": [],
-   "new": false,
-   "id": "a7fed58d2fc02114",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Trump Dumps Bitcoin to Save Trump Media Merger",
-   "link": "https://app.moby.co/home/news/news-trump-dumps-bitcoin-to-save-trump-media-merger?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-01T18:28:28+00:00",
-   "tags": [
-    "deal"
-   ],
-   "new": false,
-   "id": "0eeb9c554125ca32",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Why Bitcoin Is Bouncing Back Today",
-   "link": "https://www.fool.com/investing/2026/12/01/why-bitcoin-is-bouncing-back-today/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-01T18:25:02+00:00",
-   "tags": [],
-   "new": false,
-   "id": "f1153ecd0f8755e8",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD",
     "ETH-USD"
    ],
    "title": "Coinbase Drops Blunt Verdict on Anthropic Quantum Threat to Bitcoin",
@@ -5763,21 +5506,6 @@
    ],
    "new": false,
    "id": "da0f82477dcc5b62",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Hut 8 Stocks Surge 14.41% on $7.2 Billion AI Data Center Lease",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/hut-8-stocks-surge-14-181530946.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-01T18:15:30+00:00",
-   "tags": [],
-   "new": false,
-   "id": "399740d7ea39f8a9",
    "form": null
   },
   {
@@ -6395,21 +6123,6 @@
    "new": false,
    "id": "48d3d27314dadf25",
    "form": null
-  },
-  {
-   "ticker": "XRP-USD",
-   "touches": [
-    "XRP-USD"
-   ],
-   "title": "Before the bell: Bitcoin is having its worst month since 2022",
-   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-is-having-its-worst-month-since-2022?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-11-30T16:37:48+00:00",
-   "tags": [],
-   "new": false,
-   "id": "0da220dcd7174975",
-   "form": null
   }
  ],
  "weekly": {
@@ -6435,6 +6148,154 @@
   "congress": true
  },
  "events": [
+  {
+   "type": "info",
+   "info": "report",
+   "kind": "adr",
+   "id": "report:2026-12-01",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-01",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "YPF",
+        4.17
+       ],
+       [
+        "VIST",
+        1.79
+       ],
+       [
+        "TEO",
+        0.85
+       ]
+      ],
+      "down": [
+       [
+        "BBAR",
+        -7.31
+       ],
+       [
+        "SUPV",
+        -7.03
+       ],
+       [
+        "GLOB",
+        -6.97
+       ]
+      ],
+      "breadth": [
+       5,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "COME",
+        3.96
+       ],
+       [
+        "YPFD",
+        3.85
+       ],
+       [
+        "VALO",
+        2.88
+       ]
+      ],
+      "down": [
+       [
+        "BBAR",
+        -7.56
+       ],
+       [
+        "SUPV",
+        -7.08
+       ],
+       [
+        "GGAL",
+        -6.86
+       ]
+      ],
+      "breadth": [
+       6,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "BNB",
+        2.58
+       ],
+       [
+        "ADA",
+        1.55
+       ],
+       [
+        "XRP",
+        1.42
+       ]
+      ],
+      "down": [
+       [
+        "LINK",
+        -2.03
+       ],
+       [
+        "TRX",
+        -0.89
+       ],
+       [
+        "DOGE",
+        -0.64
+       ]
+      ],
+      "breadth": [
+       6,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "CEPU",
+      "Doble piso",
+      "alcista"
+     ],
+     [
+      "TXAR",
+      "Doble piso",
+      "alcista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Consumo y agro",
+      4.101
+     ],
+     "worst": [
+      "Bancos",
+      -6.205
+     ]
+    }
+   },
+   "ts": "2026-12-01T21:42:07.083214+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 01/12\n<b>ADRs</b> (5/16 suben): ▲ YPF +4,2 %, VIST +1,8 % · ▼ BBAR −7,3 %, SUPV −7,0 %\n<b>BYMA</b> (6/20 suben): ▲ COME +4,0 %, YPFD +3,9 % · ▼ BBAR −7,6 %, SUPV −7,1 %\n<b>Cripto</b> (6/10 suben): ▲ BNB +2,6 %, ADA +1,6 % · ▼ LINK −2,0 %, TRX −0,9 %\nSectores BYMA: mejor Consumo y agro +4,1 %, peor Bancos −6,2 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: CEPU (doble piso), TXAR (doble piso)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
   {
    "type": "info",
    "info": "report",
@@ -7040,8 +6901,8 @@
      9.7
     ],
     [
-     "2026-11-30",
-     11.2
+     "2026-12-01",
+     10.93
     ]
    ],
    "why": "Dos mínimos en 9,61 y 9,70 con rebote a 10,92. Entrada si cierra arriba de 10,92."
@@ -7074,7 +6935,7 @@
     ],
     [
      "2026-12-01",
-     699.5
+     699.0
     ]
    ],
    "why": "Dos mínimos en 648,00 y 650,00 con rebote a 687,50. Entrada si cierra arriba de 687,50."
@@ -7107,7 +6968,7 @@
     ],
     [
      "2026-12-01",
-     840.5
+     843.0
     ]
    ],
    "why": "Dos mínimos en 802,00 y 788,00 con rebote a 910,00. Entrada si cierra arriba de 910,00."
@@ -7148,7 +7009,7 @@
     ],
     [
      "2026-12-01",
-     840.5
+     843.0
     ]
    ],
    "why": "Cabeza en 738,50 entre hombros en 802,00 y 788,00; cuello en 888,50. Entrada si cierra arriba del cuello."
@@ -7181,7 +7042,7 @@
     ],
     [
      "2026-12-01",
-     1740.0
+     1745.0
     ]
    ],
    "why": "Dos mínimos en 1.630 y 1.590 con rebote a 1.895. Entrada si cierra arriba de 1.895."
@@ -7255,7 +7116,7 @@
     ],
     [
      "2026-12-01",
-     1740.0
+     1745.0
     ]
    ],
    "why": "Cabeza en 2.010 entre hombros en 1.880 y 1.895; cuello en 1.622. Si cierra abajo del cuello, aviso de salida para el que está comprado."
@@ -7296,7 +7157,7 @@
     ],
     [
      "2026-12-01",
-     699.5
+     699.0
     ]
    ],
    "why": "Cabeza en 798,50 entre hombros en 729,00 y 750,00; cuello en 668,25. Si cierra abajo del cuello, aviso de salida para el que está comprado."
@@ -7319,6 +7180,5 @@
  },
  "errors": {
   "news": "no SEC CIK for ADA-USD; no SEC CIK for AVAX-USD; SEC 8-K for BBAR: HTTP 400 for https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000913059&type=8-K&dateb=&owner=include&count=8&output=atom"
- },
- "intraday_at": "2026-12-01T20:55:16.504732+00:00"
+ }
 }
