@@ -2,6 +2,146 @@
  "events": [
   {
    "type": "info",
+   "info": "report",
+   "kind": "adr",
+   "id": "report:2026-12-02",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-02",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "LOMA",
+        2.98
+       ],
+       [
+        "TEO",
+        2.61
+       ],
+       [
+        "EDN",
+        1.81
+       ]
+      ],
+      "down": [
+       [
+        "BBAR",
+        -2.82
+       ],
+       [
+        "BMA",
+        -2.52
+       ],
+       [
+        "GGAL",
+        -2.24
+       ]
+      ],
+      "breadth": [
+       5,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "TRAN",
+        11.66
+       ],
+       [
+        "BYMA",
+        3.5
+       ],
+       [
+        "TECO2",
+        3.41
+       ]
+      ],
+      "down": [
+       [
+        "BBAR",
+        -2.98
+       ],
+       [
+        "BMA",
+        -2.06
+       ],
+       [
+        "GGAL",
+        -2.04
+       ]
+      ],
+      "breadth": [
+       8,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "TRX",
+        0.98
+       ]
+      ],
+      "down": [
+       [
+        "ADA",
+        -1.89
+       ],
+       [
+        "XRP",
+        -1.43
+       ],
+       [
+        "SOL",
+        -1.0
+       ]
+      ],
+      "breadth": [
+       1,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "TXAR",
+      "Doble piso",
+      "alcista"
+     ],
+     [
+      "TECO2",
+      "Hombro-cabeza-hombro",
+      "bajista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Electricidad y gas",
+      7.118
+     ],
+     "worst": [
+      "Consumo y agro",
+      -2.742
+     ]
+    }
+   },
+   "ts": "2026-12-02T21:42:43.824972+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 02/12\n<b>ADRs</b> (5/16 suben): ▲ LOMA +3,0 %, TEO +2,6 % · ▼ BBAR −2,8 %, BMA −2,5 %\n<b>BYMA</b> (8/20 suben): ▲ TRAN +11,7 %, BYMA +3,5 % · ▼ BBAR −3,0 %, BMA −2,1 %\n<b>Cripto</b> (1/10 suben): ▲ TRX +1,0 % · ▼ ADA −1,9 %, XRP −1,4 %\nSectores BYMA: mejor Electricidad y gas +7,1 %, peor Consumo y agro −2,7 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: TXAR (doble piso), TECO2 (hombro-cabeza-hombro)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
    "info": "pattern",
    "kind": "byma",
    "id": "byma:TECO2:pattern:head_shoulders:2026-09-03",
