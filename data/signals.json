@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:42:29.170759+00:00",
+ "generated_at": "2026-12-03T22:41:19.316336+00:00",
  "engine": {
   "version": "2.0",
   "skills": [
@@ -544,7 +544,7 @@
     "trigger": "none",
     "tags": [],
     "day_gain_pct": -4.3,
-    "volume_ratio_20d": 1.07,
+    "volume_ratio_20d": 1.09,
     "error": null
    },
    "scanner": {
@@ -604,15 +604,15 @@
     "error": null
    },
    "burst": {
-    "state": "REJECTED",
-    "rating": "Reject",
-    "score": 49,
+    "state": "WATCH_ONLY",
+    "rating": "Watch",
+    "score": 55,
     "trigger": "dollar_breakout",
     "tags": [
      "dollar_breakout"
     ],
     "day_gain_pct": -1.81,
-    "volume_ratio_20d": 0.55,
+    "volume_ratio_20d": 0.56,
     "error": null
    },
    "scanner": {
@@ -622,8 +622,8 @@
    },
    "news_ticker": "MELI",
    "pipeline": {
-    "setup": null,
-    "verdict": null,
+    "setup": "burst",
+    "verdict": "WATCH",
     "stages": [
      {
       "key": "scanner",
@@ -662,6 +662,87 @@
         "tags": []
        }
       ]
+     },
+     {
+      "key": "plan",
+      "name": "Plan",
+      "status": "ok",
+      "text": "Si el precio llega a US$ 1.496, compra. Después vende con pérdida si baja a US$ 1.483 (stop) o con ganancia si sube a US$ 1.524 (objetivo)",
+      "plan": {
+       "entry": 1496.49,
+       "stop": 1482.81,
+       "target": 1523.8500000000001
+      }
+     },
+     {
+      "key": "timemachine",
+      "name": "Time Machine",
+      "status": "ok",
+      "text": "Parejo: el precio llegó primero al objetivo en el 32,2 % de las simulaciones y al stop en el 67,8 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 32 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 23 veces en este activo: 7 llegaron al objetivo, 16 al stop y 0 a ninguno (resultado medio -0,09 veces lo arriesgado).",
+      "data": {
+       "ok": true,
+       "kind": "diario",
+       "mc": {
+        "replays": 5000,
+        "seed": 19,
+        "bars_left": 5,
+        "p_target": 0.3224,
+        "p_stop": 0.6776,
+        "p_neither": 0.0,
+        "p_green": 0.3224,
+        "median_close": 1491.34,
+        "p5_close": 1343.42,
+        "p95_close": 1630.17,
+        "avg_R": -0.033,
+        "r_at_target": 2.0,
+        "pool_sessions": 250,
+        "until": "5 ruedas",
+        "fan": [
+         [
+          1496.49,
+          1496.49,
+          1496.49
+         ],
+         [
+          1443.44,
+          1497.09,
+          1552.21
+         ],
+         [
+          1412.17,
+          1494.82,
+          1579.83
+         ],
+         [
+          1386.71,
+          1495.41,
+          1602.78
+         ],
+         [
+          1367.67,
+          1493.52,
+          1620.07
+         ],
+         [
+          1345.1,
+          1491.51,
+          1628.44
+         ]
+        ]
+       },
+       "lean": "even",
+       "verdict": "Parejo: el precio llegó primero al objetivo en el 32,2 % de las simulaciones y al stop en el 67,8 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 32 de cada 100 (contando solo las que tocaron uno de los dos).",
+       "history": {
+        "tag": "breakout_20d",
+        "label": "ruptura del máximo de 20 días",
+        "fired": 23,
+        "target": 7,
+        "stop": 16,
+        "neither": 0,
+        "avg_R": -0.09
+       },
+       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
+      }
      }
     ]
    },
@@ -1082,7 +1163,7 @@
     "trigger": "none",
     "tags": [],
     "day_gain_pct": 0.0,
-    "volume_ratio_20d": 0.73,
+    "volume_ratio_20d": 0.74,
     "error": null
    },
    "scanner": {
@@ -1429,7 +1510,7 @@
     "trigger": "none",
     "tags": [],
     "day_gain_pct": -3.0,
-    "volume_ratio_20d": 0.91,
+    "volume_ratio_20d": 0.92,
     "error": null
    },
    "scanner": {
@@ -3165,8 +3246,8 @@
    "label": "BTC",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 53692.0,
-   "day_ch": -8.79,
+   "last": 53735.0,
+   "day_ch": -8.72,
    "source": "yahoo",
    "degraded": false,
    "score": 32,
@@ -3224,37 +3305,36 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "15 noticias recientes de BTC-USD (temas: directivos). La última: «How major US stock indexes fared Thursday 12/3/2026»",
+      "text": "18 noticias recientes de BTC-USD (temas: analistas, directivos). La última: «Update: US Equity Indexes Close Mixed After Nvidia CEO's Senate Hearing; Bitcoin Plunges Amid Cryptography Warning»",
       "items": [
        {
-        "title": "How major US stock indexes fared Thursday 12/3/2026",
-        "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html?.tsrc=rss",
-        "time": "2026-12-03T21:20:14+00:00",
+        "title": "Update: US Equity Indexes Close Mixed After Nvidia CEO's Senate Hearing; Bitcoin Plunges Amid Cryptography Warning",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-close-mixed-222246087.html?.tsrc=rss",
+        "time": "2026-12-03T22:22:46+00:00",
         "tags": [
          "people"
         ]
        },
        {
-        "title": "Bitcoin Crashes After U.S. Government and Tech Companies Issue Urgent Encryption Warning. Here's What Crypto Investors Need to Know.",
-        "link": "https://www.fool.com/investing/2026/12/03/bitcoin-crashes-after-u-s-government-and-tech-companies-issue-urgent-encryption-warning-here-s-what-crypto-investors-need-to-know/?.tsrc=rss",
-        "time": "2026-12-03T21:20:02+00:00",
+        "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+        "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
+        "time": "2026-12-03T22:20:47+00:00",
+        "tags": [
+         "analyst",
+         "people"
+        ]
+       },
+       {
+        "title": "Why bitcoin investors shouldn't panic over NSA warnings",
+        "link": "https://finance.yahoo.com/video/why-bitcoin-investors-shouldnt-panic-222000785.html?.tsrc=rss",
+        "time": "2026-12-03T22:20:00+00:00",
         "tags": []
        },
        {
-        "title": "StarkWare’s Ben-Sasson Says Bitcoin Goes ‘the Way of the Dinosaurs’ if Its Cryptography Breaks",
-        "link": "https://unchainedcrypto.com/starkwares-ben-sasson-says-bitcoin-goes-the-way-of-the-dinosaurs-if-its-cryptography-breaks/?.tsrc=rss",
-        "time": "2026-12-03T21:20:00+00:00",
-        "tags": [
-         "people"
-        ]
-       },
-       {
-        "title": "US Equity Markets Mixed After Nvidia CEO's Testimony, Crypto Concerns",
-        "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-nvidia-211828019.html?.tsrc=rss",
-        "time": "2026-12-03T21:18:28+00:00",
-        "tags": [
-         "people"
-        ]
+        "title": "Trump Signs Data Center Energy Bill: Why It Matters",
+        "link": "https://finance.yahoo.com/m/64279bb8-1510-3f2e-a37a-2967a390ec4d/trump-signs-data-center.html?.tsrc=rss",
+        "time": "2026-12-03T22:18:22+00:00",
+        "tags": []
        }
       ]
      }
@@ -3269,8 +3349,8 @@
    "label": "ETH",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 1636.0,
-   "day_ch": -0.52,
+   "last": 1637.0,
+   "day_ch": -0.47,
    "source": "yahoo",
    "degraded": false,
    "score": 18,
@@ -3328,8 +3408,14 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "15 noticias recientes de ETH-USD (temas: directivos, suspensión). La última: «StarkWare’s Ben-Sasson Says Bitcoin Goes ‘the Way of the Dinosaurs’ if Its Cryptography Breaks»",
+      "text": "15 noticias recientes de ETH-USD (temas: directivos, suspensión). La última: «Bitcoin's $38,000 risk comes with a terrifying AI warning»",
       "items": [
+       {
+        "title": "Bitcoin's $38,000 risk comes with a terrifying AI warning",
+        "link": "https://www.thestreet.com/crypto/markets/bitcoins-38000-risk-comes-with-a-terrifying-ai-warning?.tsrc=rss",
+        "time": "2026-12-03T22:00:00+00:00",
+        "tags": []
+       },
        {
         "title": "StarkWare’s Ben-Sasson Says Bitcoin Goes ‘the Way of the Dinosaurs’ if Its Cryptography Breaks",
         "link": "https://unchainedcrypto.com/starkwares-ben-sasson-says-bitcoin-goes-the-way-of-the-dinosaurs-if-its-cryptography-breaks/?.tsrc=rss",
@@ -3351,12 +3437,6 @@
         "tags": [
          "halt"
         ]
-       },
-       {
-        "title": "Bitcoin Nears ‘Death Cross.’ Crypto’s Existential Threat Could Come Faster Than Anyone Imagined.",
-        "link": "https://finance.yahoo.com/m/5a4e1c6f-b3c6-3b29-8cb5-5d65b9150956/bitcoin-nears-%E2%80%98death-cross.%E2%80%99.html?.tsrc=rss",
-        "time": "2026-12-03T19:10:00+00:00",
-        "tags": []
        }
       ]
      }
@@ -3371,8 +3451,8 @@
    "label": "SOL",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 69.29,
-   "day_ch": -1.64,
+   "last": 70.05,
+   "day_ch": -0.56,
    "source": "yahoo",
    "degraded": false,
    "score": 19,
@@ -3467,8 +3547,8 @@
    "label": "BNB",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 521.48,
-   "day_ch": -6.59,
+   "last": 524.2,
+   "day_ch": -6.1,
    "source": "yahoo",
    "degraded": false,
    "score": 32,
@@ -3543,8 +3623,8 @@
    "label": "XRP",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 0.8677,
-   "day_ch": -6.31,
+   "last": 0.8693,
+   "day_ch": -6.13,
    "source": "yahoo",
    "degraded": false,
    "score": 24,
@@ -3637,8 +3717,8 @@
    "label": "ADA",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 0.14204,
-   "day_ch": -1.1,
+   "last": 0.14253,
+   "day_ch": -0.75,
    "source": "yahoo",
    "degraded": false,
    "score": 24,
@@ -3705,8 +3785,8 @@
    "label": "DOGE",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 0.0569,
-   "day_ch": -1.38,
+   "last": 0.05718,
+   "day_ch": -0.89,
    "source": "yahoo",
    "degraded": false,
    "score": 22,
@@ -3793,8 +3873,8 @@
    "label": "LINK",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 8.67,
-   "day_ch": -1.91,
+   "last": 8.71,
+   "day_ch": -1.44,
    "source": "yahoo",
    "degraded": false,
    "score": 26,
@@ -3848,7 +3928,15 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "No hubo noticias de LINK-USD en las últimas horas: nada en contra"
+      "text": "1 noticias recientes de LINK-USD. La última: «Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030?»",
+      "items": [
+       {
+        "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030?",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/chainlink-down-83-record-high-213008670.html?.tsrc=rss",
+        "time": "2026-12-03T21:30:08+00:00",
+        "tags": []
+       }
+      ]
      }
     ]
    },
@@ -3861,8 +3949,8 @@
    "label": "AVAX",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 6.29,
-   "day_ch": -1.29,
+   "last": 6.33,
+   "day_ch": -0.63,
    "source": "yahoo",
    "degraded": false,
    "score": 27,
@@ -3929,8 +4017,8 @@
    "label": "TRX",
    "date": "2026-12-02",
    "live_date": "2026-12-03",
-   "last": 0.282338,
-   "day_ch": -2.98,
+   "last": 0.283549,
+   "day_ch": -2.57,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4035,6 +4123,17 @@
    "rating": "Watch",
    "trigger": 11.24,
    "stop": 10.5,
+   "why": "Momentum Burst Watch (watch only): revisar gráfico."
+  },
+  {
+   "kind": "adr",
+   "id": "MELI",
+   "label": "MELI",
+   "setup": "burst",
+   "score": 55,
+   "rating": "Watch",
+   "trigger": 1496.49,
+   "stop": 1482.81,
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   }
  ],
@@ -4844,6 +4943,262 @@
    "touches": [
     "BTC-USD"
    ],
+   "title": "Update: US Equity Indexes Close Mixed After Nvidia CEO's Senate Hearing; Bitcoin Plunges Amid Cryptography Warning",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-close-mixed-222246087.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T22:22:46+00:00",
+   "tags": [
+    "people"
+   ],
+   "new": true,
+   "id": "2eba424ad2d144e6",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin slides after encryption alert, Nvidia dips as CEO grilled",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-tech-firms-lead-markets-024110827.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T22:20:47+00:00",
+   "tags": [
+    "analyst",
+    "people"
+   ],
+   "new": false,
+   "id": "3041adf70dae6562",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Why bitcoin investors shouldn't panic over NSA warnings",
+   "link": "https://finance.yahoo.com/video/why-bitcoin-investors-shouldnt-panic-222000785.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T22:20:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "45ccc87d1bcb0d54",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Trump Signs Data Center Energy Bill: Why It Matters",
+   "link": "https://finance.yahoo.com/m/64279bb8-1510-3f2e-a37a-2967a390ec4d/trump-signs-data-center.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T22:18:22+00:00",
+   "tags": [],
+   "new": true,
+   "id": "95c072c08144ef4e",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Stock Market Today, Dec. 3: Strategy Stock Crashes 15% as Bitcoin Tumbles and New Risks Emerge",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-strategy-stock-crashes-15-as-bitcoin-tumbles-and-new-risks-emerge/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T22:16:41+00:00",
+   "tags": [],
+   "new": true,
+   "id": "cd059f41ac51d765",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Strategy (MSTR) Hit By Crypto And Index Pressure, Is It Now A Bargain?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-mstr-hit-crypto-index-221342499.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T22:13:42+00:00",
+   "tags": [],
+   "new": true,
+   "id": "ae7084be2a6ef5cb",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Dow Jones Futures: Stocks Resilient As Nvidia's Jensen Huang Grilled; CrowdStrike, Palo Alto, Anthropic Flash Buy Signals",
+   "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures%3A-stocks.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T22:12:39+00:00",
+   "tags": [
+    "people",
+    "macro"
+   ],
+   "new": true,
+   "id": "e4643e46ca99d333",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "title": "Bitcoin's $38,000 risk comes with a terrifying AI warning",
+   "link": "https://www.thestreet.com/crypto/markets/bitcoins-38000-risk-comes-with-a-terrifying-ai-warning?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T22:00:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "07d0d1a98c78832f",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
+   "link": "https://www.fool.com/investing/2026/12/03/one-government-warning-sent-cybersecurity-stocks-surging-and-bitcoin-plunging-more-than-10-here-s-what-investors-should-do/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T21:59:41+00:00",
+   "tags": [],
+   "new": true,
+   "id": "5adeff91450ac97e",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
+   "link": "https://finance.yahoo.com/m/ea109eda-3478-35c6-8ecb-faa3d818d9d2/crypto-leaders-call-for.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T21:58:56+00:00",
+   "tags": [
+    "people"
+   ],
+   "new": false,
+   "id": "04964a0f2b071228",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Concern Over AI and Quantum Computers Cratered Bitcoin's Price by 12%. Is It Time to Sell BTC?",
+   "link": "https://www.fool.com/investing/2026/12/03/fears-over-ai-and-quantum-computers-cratered-bitcoin-s-price-by-12-is-it-time-to-sell-btc/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T21:50:02+00:00",
+   "tags": [],
+   "new": true,
+   "id": "c868dc2e3a3794dd",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Are encryption concerns a real threat or premature fear-mongering?",
+   "link": "https://finance.yahoo.com/video/are-encryption-concerns-a-real-threat-or-premature-fear-mongering-214237015.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T21:42:37+00:00",
+   "tags": [],
+   "new": true,
+   "id": "d94fd1ec73d4d162",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Stock Market Today: Dow Slips, Nasdaq Holds Its Winnings; Encryption Fears Spread To Big Banks (Live Coverage)",
+   "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T21:42:24+00:00",
+   "tags": [
+    "people",
+    "macro"
+   ],
+   "new": false,
+   "id": "85366207ad52e11e",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Investors Are Betting AI Will Make Cybersecurity Obsolete—and Overpaying for the Fix",
+   "link": "https://finance.yahoo.com/m/b37210cf-9ac2-3daa-be1a-e80ded167d4e/investors-are-betting-ai-will.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T21:37:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "375b1295f48f4767",
+   "form": null
+  },
+  {
+   "ticker": "LINK-USD",
+   "touches": [
+    "LINK-USD"
+   ],
+   "title": "Chainlink Is Down 83% From Its Record High. Could LINK Still Reach $100 by 2030?",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/chainlink-down-83-record-high-213008670.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T21:30:08+00:00",
+   "tags": [],
+   "new": true,
+   "id": "c8e88b42917e2b1e",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "CrowdStrike CEO Sold Stock—but Just Missed the Quantum-Triggered Cybersecurity Rally",
+   "link": "https://finance.yahoo.com/m/0bfc5b4a-b54b-33c6-b042-ae051b3224c5/crowdstrike-ceo-sold.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-03T21:30:00+00:00",
+   "tags": [
+    "people"
+   ],
+   "new": true,
+   "id": "87842fbe951146be",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
    "title": "How major US stock indexes fared Thursday 12/3/2026",
    "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212014343.html?.tsrc=rss",
    "source": "Yahoo Finance",
@@ -4852,7 +5207,7 @@
    "tags": [
     "people"
    ],
-   "new": true,
+   "new": false,
    "id": "30336becb19abf90",
    "form": null
   },
@@ -4867,14 +5222,13 @@
    "kind": "headline",
    "time": "2026-12-03T21:20:02+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "cff24ffeea59c61c",
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD",
     "ETH-USD"
    ],
    "title": "StarkWare’s Ben-Sasson Says Bitcoin Goes ‘the Way of the Dinosaurs’ if Its Cryptography Breaks",
@@ -4885,171 +5239,13 @@
    "tags": [
     "people"
    ],
-   "new": true,
+   "new": false,
    "id": "9f5673544970c7b8",
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD"
-   ],
-   "title": "US Equity Markets Mixed After Nvidia CEO's Testimony, Crypto Concerns",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-mixed-nvidia-211828019.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T21:18:28+00:00",
-   "tags": [
-    "people"
-   ],
-   "new": true,
-   "id": "094e9f9da36f8ac9",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Sector Update: Financial Stocks Retreat Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-retreat-afternoon-210022298.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T21:00:22+00:00",
-   "tags": [],
-   "new": true,
-   "id": "1ce1eb2f2225ec10",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Owners of Satoshi-Era Bitcoin Rewards Move $69 Million Out of Old Public-Key Format",
-   "link": "https://unchainedcrypto.com/owners-of-satoshi-era-bitcoin-rewards-move-69-million-out-of-old-public-key-format/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T21:00:00+00:00",
-   "tags": [],
-   "new": true,
-   "id": "392e6a401f75614b",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T20:52:57+00:00",
-   "tags": [],
-   "new": true,
-   "id": "2b3222cae028c8ae",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Zcash Pumps as Bitcoin Crashes, With a Quantum-Safe Upgrade Due in Weeks",
-   "link": "https://decrypt.co/384534/zcash-pumps-bitcoin-crashes-quantum-safe-upgrade?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T20:36:28+00:00",
-   "tags": [
-    "analyst"
-   ],
-   "new": true,
-   "id": "38cbbe433df3ec60",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
-   "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T20:23:42+00:00",
-   "tags": [
-    "people",
-    "macro"
-   ],
-   "new": false,
-   "id": "85366207ad52e11e",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin Hits Two-Year Low on AI, Quantum Concerns",
-   "link": "https://finance.yahoo.com/video/bitcoin-hits-two-low-ai-201652556.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T20:16:52+00:00",
-   "tags": [],
-   "new": false,
-   "id": "4fee3c2c78d6248f",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Elon Musk Calls the Encryption Push ‘Very Important’ as Strategy Plunges 17%, Rigetti Jumps 15%; D-Wave Rallies 13%",
-   "link": "https://247wallst.com/investing/2026/12/03/elon-musk-calls-the-encryption-push-very-important-as-strategy-plunges-17-rigetti-jumps-15-d-wave-rallies-13/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T20:13:25+00:00",
-   "tags": [],
-   "new": false,
-   "id": "b05ee1fd3add169a",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Which Cryptocurrencies are Safe from the Quantum AI Breakthrough?",
-   "link": "https://beincrypto.com/cryptocurrencies-safe-quantum-ai-breakthrough/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T20:08:22+00:00",
-   "tags": [],
-   "new": false,
-   "id": "bb958d6b34ef7526",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin tumbles as AI breakthroughs intensify fears about security of crypto",
-   "link": "https://www.cnn.com/2026/12/03/investing/bitcoin-crypto-ai-cryptography?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T20:00:32+00:00",
-   "tags": [],
-   "new": false,
-   "id": "e0cc2c88689b7135",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD",
     "ETH-USD",
     "SOL-USD"
    ],
@@ -5263,7 +5459,7 @@
    "kind": "headline",
    "time": "2026-12-03T16:24:24+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "7d5a0e0e9e667881",
    "form": null
   },
@@ -5378,24 +5574,6 @@
    "tags": [],
    "new": false,
    "id": "49066293552fdbf4",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD"
-   ],
-   "title": "Anthropic’s cryptography scare: 'nothing breaks', but Bitcoin and Ethereum can’t wait",
-   "link": "http://videos.coindesk.com/previews/3oHs9aNZ?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T14:37:44+00:00",
-   "tags": [
-    "legal",
-    "macro"
-   ],
-   "new": false,
-   "id": "134cd13d23c6a5a7",
    "form": null
   },
   {
@@ -5713,58 +5891,6 @@
    "tags": [],
    "new": false,
    "id": "7315a2f1fe035b2f",
-   "form": null
-  },
-  {
-   "ticker": "XRP-USD",
-   "touches": [
-    "XRP-USD"
-   ],
-   "title": "Ripple CEO Brad Garlinghouse Predicts Crypto Could Rally After the Anthropic IPO. Here's Why He's Right.",
-   "link": "https://www.fool.com/investing/2026/12/02/ripple-ceo-brad-garlinghouse-predicts-crypto-could-rally-after-the-anthropic-ipo-here-s-why-he-s-right-wrong/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-02T16:40:01+00:00",
-   "tags": [
-    "people"
-   ],
-   "new": false,
-   "id": "2675d871a746ee17",
-   "form": null
-  },
-  {
-   "ticker": "TRX-USD",
-   "touches": [
-    "TRX-USD"
-   ],
-   "title": "Trump-Backed WLFI Uses Same Power Justin Sun Sued Over on Binance Hacker",
-   "link": "https://beincrypto.com/wlfi-usd1-recovers-binance-hacker-funds/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-02T14:00:00+00:00",
-   "tags": [
-    "legal",
-    "risk"
-   ],
-   "new": false,
-   "id": "417b4d1d76b0c4d5",
-   "form": null
-  },
-  {
-   "ticker": "CEPU",
-   "touches": [
-    "CEPU"
-   ],
-   "title": "Should Value Investors Buy Central Puerto (CEPU) Stock?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/value-investors-buy-central-puerto-134005059.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-02T13:40:05+00:00",
-   "tags": [
-    "earnings"
-   ],
-   "new": false,
-   "id": "9e3a0f111256ca50",
    "form": null
   }
  ],
