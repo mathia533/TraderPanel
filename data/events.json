@@ -2,6 +2,126 @@
  "events": [
   {
    "type": "info",
+   "info": "report",
+   "kind": "adr",
+   "id": "report:2026-12-03",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-03",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "IRS",
+        2.74
+       ],
+       [
+        "LOMA",
+        0.89
+       ]
+      ],
+      "down": [
+       [
+        "TEO",
+        -5.55
+       ],
+       [
+        "YPF",
+        -4.81
+       ],
+       [
+        "SUPV",
+        -4.38
+       ]
+      ],
+      "breadth": [
+       2,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "METR",
+        1.25
+       ],
+       [
+        "LOMA",
+        0.8
+       ],
+       [
+        "TRAN",
+        0.26
+       ]
+      ],
+      "down": [
+       [
+        "TECO2",
+        -5.82
+       ],
+       [
+        "YPFD",
+        -5.32
+       ],
+       [
+        "SUPV",
+        -4.47
+       ]
+      ],
+      "breadth": [
+       3,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [],
+      "down": [
+       [
+        "BTC",
+        -8.79
+       ],
+       [
+        "BNB",
+        -6.59
+       ],
+       [
+        "XRP",
+        -6.31
+       ]
+      ],
+      "breadth": [
+       0,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [],
+    "sectors": {
+     "best": [
+      "Consumo y agro",
+      0.016
+     ],
+     "worst": [
+      "Petróleo y gas",
+      -4.449
+     ]
+    }
+   },
+   "ts": "2026-12-03T21:42:29.170759+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 03/12\n<b>ADRs</b> (2/16 suben): ▲ IRS +2,7 %, LOMA +0,9 % · ▼ TEO −5,5 %, YPF −4,8 %\n<b>BYMA</b> (3/20 suben): ▲ METR +1,2 %, LOMA +0,8 % · ▼ TECO2 −5,8 %, YPFD −5,3 %\n<b>Cripto</b> (0/10 suben): ▲ — · ▼ BTC −8,8 %, BNB −6,6 %\nSectores BYMA: mejor Consumo y agro +0,0 %, peor Petróleo y gas −4,4 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
    "info": "congress",
    "kind": "adr",
    "id": "ptr:20034906:MELI:2026-06-10:purchase",
