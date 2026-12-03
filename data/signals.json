@@ -4250,14 +4250,14 @@
  "intraday": {
   "enabled": true,
   "date": "2026-12-03",
-  "time_ny": "15:18",
+  "time_ny": "15:35",
   "symbols": {
    "YPF": {
     "symbol": "YPF",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 33.59,
      "low": 33.1,
@@ -4269,12 +4269,12 @@
     },
     "level": 33.59,
     "last": {
-     "bar_start": "15:10",
-     "close": 32.58,
-     "vs_level_pct": -3.02
+     "bar_start": "15:30",
+     "close": 32.49,
+     "vs_level_pct": -3.3
     },
     "trigger": null,
-    "reason": "last close $32.58 (15:10 bar), $1.01 under the range high $33.59 (-3.02%)"
+    "reason": "no close above the range high $33.59 by 15:30, the last time for a new entry"
    },
    "GGAL": {
     "symbol": "GGAL",
@@ -4293,9 +4293,9 @@
     },
     "level": 26.43,
     "last": {
-     "bar_start": "15:10",
-     "close": 26.3,
-     "vs_level_pct": -0.5
+     "bar_start": "15:30",
+     "close": 26.21,
+     "vs_level_pct": -0.83
     },
     "trigger": {
      "time": "12:45 PM",
@@ -4550,7 +4550,8 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 153 minutos (máximo 30)",
+      "horario: entradas sólo de 09:45 a 15:30 (hora de NY)",
+      "la ruptura fue hace 170 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 9 %, priorizar liquidez)"
      ],
      "units": 94.0,
@@ -4573,9 +4574,9 @@
    "PAM": {
     "symbol": "PAM",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 62.77,
      "low": 62.47,
@@ -4587,19 +4588,19 @@
     },
     "level": 62.77,
     "last": {
-     "bar_start": "15:10",
-     "close": 61.51,
-     "vs_level_pct": -2.01
+     "bar_start": "15:25",
+     "close": 61.26,
+     "vs_level_pct": -2.41
     },
     "trigger": null,
-    "reason": "last close $61.51 (15:10 bar), $1.26 under the range high $62.77 (-2.01%)"
+    "reason": "no close above the range high $62.77 by 15:30, the last time for a new entry"
    },
    "BMA": {
     "symbol": "BMA",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 50.79,
      "low": 50.0,
@@ -4611,19 +4612,19 @@
     },
     "level": 50.79,
     "last": {
-     "bar_start": "15:10",
-     "close": 49.72,
-     "vs_level_pct": -2.11
+     "bar_start": "15:25",
+     "close": 49.69,
+     "vs_level_pct": -2.18
     },
     "trigger": null,
-    "reason": "last close $49.72 (15:10 bar), $1.07 under the range high $50.79 (-2.11%)"
+    "reason": "no close above the range high $50.79 by 15:30, the last time for a new entry"
    },
    "VIST": {
     "symbol": "VIST",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 52.4,
      "low": 51.61,
@@ -4635,19 +4636,19 @@
     },
     "level": 52.4,
     "last": {
-     "bar_start": "15:10",
-     "close": 51.04,
-     "vs_level_pct": -2.6
+     "bar_start": "15:30",
+     "close": 50.92,
+     "vs_level_pct": -2.82
     },
     "trigger": null,
-    "reason": "last close $51.04 (15:10 bar), $1.36 under the range high $52.40 (-2.60%)"
+    "reason": "no close above the range high $52.40 by 15:30, the last time for a new entry"
    },
    "MELI": {
     "symbol": "MELI",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 1515.32,
      "low": 1488.9,
@@ -4659,19 +4660,19 @@
     },
     "level": 1515.32,
     "last": {
-     "bar_start": "15:10",
-     "close": 1488.45,
-     "vs_level_pct": -1.77
+     "bar_start": "15:30",
+     "close": 1490.83,
+     "vs_level_pct": -1.62
     },
     "trigger": null,
-    "reason": "last close $1488.45 (15:10 bar), $26.87 under the range high $1515.32 (-1.77%)"
+    "reason": "no close above the range high $1515.32 by 15:30, the last time for a new entry"
    },
    "TGS": {
     "symbol": "TGS",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 20.55,
      "low": 20.32,
@@ -4683,19 +4684,19 @@
     },
     "level": 20.55,
     "last": {
-     "bar_start": "15:10",
-     "close": 20.32,
-     "vs_level_pct": -1.12
+     "bar_start": "15:25",
+     "close": 20.31,
+     "vs_level_pct": -1.17
     },
     "trigger": null,
-    "reason": "last close $20.32 (15:10 bar), $0.23 under the range high $20.55 (-1.12%)"
+    "reason": "no close above the range high $20.55 by 15:30, the last time for a new entry"
    },
    "CEPU": {
     "symbol": "CEPU",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 10.83,
      "low": 10.69,
@@ -4707,19 +4708,19 @@
     },
     "level": 10.83,
     "last": {
-     "bar_start": "15:10",
-     "close": 10.45,
-     "vs_level_pct": -3.42
+     "bar_start": "15:15",
+     "close": 10.46,
+     "vs_level_pct": -3.38
     },
     "trigger": null,
-    "reason": "last close $10.45 (15:10 bar), $0.37 under the range high $10.83 (-3.42%)"
+    "reason": "no close above the range high $10.83 by 15:30, the last time for a new entry"
    },
    "SUPV": {
     "symbol": "SUPV",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 4.75,
      "low": 4.56,
@@ -4731,12 +4732,12 @@
     },
     "level": 4.75,
     "last": {
-     "bar_start": "15:10",
-     "close": 4.59,
-     "vs_level_pct": -3.47
+     "bar_start": "15:25",
+     "close": 4.57,
+     "vs_level_pct": -3.68
     },
     "trigger": null,
-    "reason": "last close $4.59 (15:10 bar), $0.16 under the range high $4.75 (-3.47%)"
+    "reason": "no close above the range high $4.75 by 15:30, the last time for a new entry"
    },
    "LOMA": {
     "symbol": "LOMA",
@@ -4755,9 +4756,9 @@
     },
     "level": 8.92,
     "last": {
-     "bar_start": "15:05",
-     "close": 9.07,
-     "vs_level_pct": 1.68
+     "bar_start": "15:25",
+     "close": 9.04,
+     "vs_level_pct": 1.35
     },
     "trigger": {
      "time": "10:20 AM",
@@ -4787,7 +4788,8 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 298 minutos (máximo 30)",
+      "horario: entradas sólo de 09:45 a 15:30 (hora de NY)",
+      "la ruptura fue hace 315 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 9 %, priorizar liquidez)"
      ],
      "units": 279.0,
@@ -4810,9 +4812,9 @@
    "BBAR": {
     "symbol": "BBAR",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 8.53,
      "low": 8.43,
@@ -4824,12 +4826,12 @@
     },
     "level": 8.53,
     "last": {
-     "bar_start": "15:10",
-     "close": 8.35,
-     "vs_level_pct": -2.15
+     "bar_start": "15:30",
+     "close": 8.32,
+     "vs_level_pct": -2.39
     },
     "trigger": null,
-    "reason": "last close $8.35 (15:10 bar), $0.18 under the range high $8.53 (-2.15%)"
+    "reason": "no close above the range high $8.53 by 15:30, the last time for a new entry"
    },
    "CRESY": {
     "symbol": "CRESY",
@@ -4848,9 +4850,9 @@
     },
     "level": 8.32,
     "last": {
-     "bar_start": "15:10",
-     "close": 8.16,
-     "vs_level_pct": -1.98
+     "bar_start": "15:25",
+     "close": 8.14,
+     "vs_level_pct": -2.22
     },
     "trigger": {
      "time": "10:15 AM",
@@ -4880,7 +4882,8 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 303 minutos (máximo 30)",
+      "horario: entradas sólo de 09:45 a 15:30 (hora de NY)",
+      "la ruptura fue hace 320 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 9 %, priorizar liquidez)"
      ],
      "units": 299.0,
@@ -4917,9 +4920,9 @@
     },
     "level": 12.99,
     "last": {
-     "bar_start": "15:00",
-     "close": 12.57,
-     "vs_level_pct": -3.19
+     "bar_start": "15:25",
+     "close": 12.64,
+     "vs_level_pct": -2.69
     },
     "trigger": {
      "time": "10:10 AM",
@@ -4949,7 +4952,8 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 308 minutos (máximo 30)",
+      "horario: entradas sólo de 09:45 a 15:30 (hora de NY)",
+      "la ruptura fue hace 325 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 9 %, priorizar liquidez)"
      ],
      "units": 191.0,
@@ -4972,9 +4976,9 @@
    "TEO": {
     "symbol": "TEO",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 10.89,
      "low": 10.72,
@@ -4986,19 +4990,19 @@
     },
     "level": 10.89,
     "last": {
-     "bar_start": "15:10",
-     "close": 10.39,
-     "vs_level_pct": -4.64
+     "bar_start": "15:25",
+     "close": 10.32,
+     "vs_level_pct": -5.19
     },
     "trigger": null,
-    "reason": "last close $10.39 (15:10 bar), $0.51 under the range high $10.89 (-4.64%)"
+    "reason": "no close above the range high $10.89 by 15:30, the last time for a new entry"
    },
    "IRS": {
     "symbol": "IRS",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 11.33,
      "low": 10.85,
@@ -5010,19 +5014,19 @@
     },
     "level": 11.33,
     "last": {
-     "bar_start": "15:10",
-     "close": 10.83,
-     "vs_level_pct": -4.43
+     "bar_start": "15:25",
+     "close": 10.84,
+     "vs_level_pct": -4.39
     },
     "trigger": null,
-    "reason": "last close $10.83 (15:10 bar), $0.50 under the range high $11.33 (-4.43%)"
+    "reason": "no close above the range high $11.33 by 15:30, the last time for a new entry"
    },
    "GLOB": {
     "symbol": "GLOB",
     "date": "2026-12-03",
-    "status": "waiting",
-    "status_es": "esperando",
-    "phase": "rueda abierta",
+    "status": "expired",
+    "status_es": "venció",
+    "phase": "pasó el horario de entradas",
     "opening_range": {
      "high": 46.61,
      "low": 45.26,
@@ -5034,12 +5038,12 @@
     },
     "level": 46.61,
     "last": {
-     "bar_start": "15:10",
-     "close": 45.65,
-     "vs_level_pct": -2.06
+     "bar_start": "15:30",
+     "close": 45.42,
+     "vs_level_pct": -2.55
     },
     "trigger": null,
-    "reason": "last close $45.65 (15:10 bar), $0.96 under the range high $46.61 (-2.06%)"
+    "reason": "no close above the range high $46.61 by 15:30, the last time for a new entry"
    }
   }
  },
@@ -7254,5 +7258,5 @@
  "errors": {
   "news": "no SEC CIK for ADA-USD; no SEC CIK for AVAX-USD; SEC 8-K for BBAR: HTTP 400 for https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000913059&type=8-K&dateb=&owner=include&count=8&output=atom"
  },
- "intraday_at": "2026-12-03T20:18:35.140522+00:00"
+ "intraday_at": "2026-12-03T20:35:04.418938+00:00"
 }
