@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:38:20.531720+00:00",
+ "generated_at": "2026-12-05T00:36:08.734773+00:00",
  "engine": {
   "version": "2.0",
   "skills": [
@@ -34,21 +34,21 @@
  "markets": {
   "adr": {
    "gate": "restrictive",
-   "why": "exposure-coach: techo 12 %, priorizar liquidez",
+   "why": "exposure-coach: techo 18 %, priorizar liquidez",
    "benchmark": "SPY",
    "exposure": {
-    "ceiling_pct": 12,
+    "ceiling_pct": 18,
     "recommendation": "CASH_PRIORITY",
     "recommendation_es": "priorizar liquidez",
     "bias": "NEUTRAL",
-    "participation": "NARROW",
+    "participation": "MODERATE",
     "confidence": "LOW",
     "inputs": [
      "breadth",
      "uptrend",
      "sector"
     ],
-    "rationale": "Narrow participation suggests fragile market structure. Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
+    "rationale": "Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
    },
    "breaker": {
     "recommendation": "TRADING_ALLOWED",
@@ -82,10 +82,10 @@
   },
   "cripto": {
    "gate": "restrictive",
-   "why": "régimen cripto 15/100 (RISK_OFF)",
+   "why": "régimen cripto 12/100 (RISK_OFF)",
    "benchmark": "BTC-USD",
    "regime": {
-    "score": 15.0,
+    "score": 11.8,
     "zone": "RISK_OFF",
     "guidance": "Defensive market conditions observed; review existing risk controls",
     "effective_weights": {
@@ -116,7 +116,7 @@
      "data_available": false
     },
     "drawdown_vol": {
-     "score": 25,
+     "score": 10,
      "data_available": true
     },
     "momentum_thrust": {
@@ -139,17 +139,17 @@
   }
  },
  "us_market": {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T13:38:17.778983+00:00",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T00:36:08.734773+00:00",
   "errors": {},
   "breadth": {
-   "score": 45.0,
+   "score": 49.0,
    "zone": "Neutral",
    "guidance": "60-75%",
    "as_of": null
   },
   "uptrend": {
-   "score": 44.8,
+   "score": 50.9,
    "zone": "Neutral",
    "guidance": "Reduced Exposure (60-80%)",
    "warnings": [
@@ -166,81 +166,81 @@
     "Communication Services"
    ],
    "laggards": [
+    "Basic Materials",
     "Financial",
-    "Energy",
     "Utilities"
    ],
    "rows": [
     {
      "sector": "Healthcare",
-     "pct": 28.4,
+     "pct": 30.9,
      "trend": "Up"
     },
     {
      "sector": "Technology",
-     "pct": 28.2,
+     "pct": 27.5,
      "trend": "Up"
     },
     {
      "sector": "Communication Services",
-     "pct": 27.2,
+     "pct": 21.4,
      "trend": "Up"
     },
     {
      "sector": "Consumer Defensive",
-     "pct": 21.5,
+     "pct": 20.8,
      "trend": "Up"
     },
     {
      "sector": "Industrials",
-     "pct": 19.7,
+     "pct": 19.4,
      "trend": "Up"
     },
     {
      "sector": "Consumer Cyclical",
-     "pct": 18.2,
-     "trend": "Down"
-    },
-    {
-     "sector": "Real Estate",
-     "pct": 16.3,
-     "trend": "Down"
-    },
-    {
-     "sector": "Basic Materials",
-     "pct": 10.1,
+     "pct": 16.7,
      "trend": "Up"
     },
     {
-     "sector": "Financial",
-     "pct": 8.1,
-     "trend": "Down"
+     "sector": "Real Estate",
+     "pct": 16.0,
+     "trend": "Up"
     },
     {
      "sector": "Energy",
+     "pct": 12.4,
+     "trend": "Up"
+    },
+    {
+     "sector": "Basic Materials",
      "pct": 7.2,
      "trend": "Up"
     },
     {
-     "sector": "Utilities",
-     "pct": 1.3,
+     "sector": "Financial",
+     "pct": 5.8,
      "trend": "Down"
+    },
+    {
+     "sector": "Utilities",
+     "pct": 3.9,
+     "trend": "Up"
     }
    ]
   },
   "exposure": {
-   "ceiling_pct": 12,
+   "ceiling_pct": 18,
    "recommendation": "CASH_PRIORITY",
    "recommendation_es": "priorizar liquidez",
    "bias": "NEUTRAL",
-   "participation": "NARROW",
+   "participation": "MODERATE",
    "confidence": "LOW",
    "inputs": [
     "breadth",
     "uptrend",
     "sector"
    ],
-   "rationale": "Narrow participation suggests fragile market structure. Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
+   "rationale": "Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
   }
  },
  "assets": {
@@ -455,7 +455,15 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "No hubo noticias de GGAL en las últimas horas: nada en contra"
+      "text": "1 noticias recientes de GGAL. La última: «Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound»",
+      "items": [
+       {
+        "title": "Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound",
+        "link": "https://www.barchart.com/story/news/9145528/unusual-options-activity-big-january-2028-bull-call-spreads-target-argentine-bank-rebound?.tsrc=rss",
+        "time": "2026-12-04T18:30:03+00:00",
+        "tags": []
+       }
+      ]
      }
     ]
    },
@@ -681,7 +689,15 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "No hubo noticias de BMA en las últimas horas: nada en contra"
+      "text": "1 noticias recientes de BMA. La última: «Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound»",
+      "items": [
+       {
+        "title": "Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound",
+        "link": "https://www.barchart.com/story/news/9145528/unusual-options-activity-big-january-2028-bull-call-spreads-target-argentine-bank-rebound?.tsrc=rss",
+        "time": "2026-12-04T18:30:03+00:00",
+        "tags": []
+       }
+      ]
      },
      {
       "key": "plan",
@@ -2043,7 +2059,15 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "No hubo noticias de GGAL en las últimas horas: nada en contra"
+      "text": "1 noticias recientes de GGAL. La última: «Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound»",
+      "items": [
+       {
+        "title": "Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound",
+        "link": "https://www.barchart.com/story/news/9145528/unusual-options-activity-big-january-2028-bull-call-spreads-target-argentine-bank-rebound?.tsrc=rss",
+        "time": "2026-12-04T18:30:03+00:00",
+        "tags": []
+       }
+      ]
      }
     ]
    },
@@ -2341,7 +2365,15 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "No hubo noticias de BMA en las últimas horas: nada en contra"
+      "text": "1 noticias recientes de BMA. La última: «Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound»",
+      "items": [
+       {
+        "title": "Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound",
+        "link": "https://www.barchart.com/story/news/9145528/unusual-options-activity-big-january-2028-bull-call-spreads-target-argentine-bank-rebound?.tsrc=rss",
+        "time": "2026-12-04T18:30:03+00:00",
+        "tags": []
+       }
+      ]
      }
     ]
    },
@@ -4235,9 +4267,9 @@
    "id": "bitcoin",
    "label": "BTC",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 47836.0,
-   "day_ch": -9.33,
+   "live_date": "2026-12-05",
+   "last": 44827.0,
+   "day_ch": -15.04,
    "source": "yahoo",
    "degraded": false,
    "score": 67,
@@ -4295,31 +4327,33 @@
      {
       "key": "news",
       "name": "Noticias",
-      "status": "ok",
-      "text": "19 noticias recientes de BTC-USD. La última: «Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness»",
+      "status": "warn",
+      "text": "19 noticias recientes de BTC-USD (temas: analistas). La última: «Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
       "items": [
        {
-        "title": "Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness",
-        "link": "https://finance.yahoo.com/m/dac71a59-a73d-335e-927a-b61ddce5508f/bitcoin-on-pace-for.html?.tsrc=rss",
-        "time": "2026-12-04T22:22:19+00:00",
+        "title": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy",
+        "link": "https://finance.yahoo.com/m/0681b5e3-216d-3a88-92fd-dc2ad4529bdb/bitcoin%27s-perfect-storm-jolts.html?.tsrc=rss",
+        "time": "2026-12-05T00:16:24+00:00",
         "tags": []
        },
        {
-        "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
-        "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation?.tsrc=rss",
-        "time": "2026-12-04T22:06:02+00:00",
+        "title": "Standard Chartered revises Bitcoin price targets on AI threats",
+        "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
+        "time": "2026-12-05T00:06:51+00:00",
+        "tags": [
+         "analyst"
+        ]
+       },
+       {
+        "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
+        "link": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html?.tsrc=rss",
+        "time": "2026-12-05T00:00:00+00:00",
         "tags": []
        },
        {
-        "title": "Charles Hoskinson says Satoshi's Bitcoin will be stolen",
-        "link": "https://www.thestreet.com/crypto/markets/charles-hoskinson-says-satoshis-bitcoin-will-be-stolen?.tsrc=rss",
-        "time": "2026-12-04T22:00:00+00:00",
-        "tags": []
-       },
-       {
-        "title": "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen",
-        "link": "https://finance.yahoo.com/markets/crypto/articles/most-asian-stocks-build-gains-024809051.html?.tsrc=rss",
-        "time": "2026-12-04T21:37:00+00:00",
+        "title": "Bitcoin Crashes to $42K, Lowest Since February 2024, as Leveraged Dip Buyers Get Wiped Out",
+        "link": "https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/?.tsrc=rss",
+        "time": "2026-12-04T23:27:22+00:00",
         "tags": []
        }
       ]
@@ -4415,9 +4449,9 @@
    "id": "ethereum",
    "label": "ETH",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 1495.0,
-   "day_ch": -7.2,
+   "live_date": "2026-12-05",
+   "last": 1411.0,
+   "day_ch": -12.4,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4476,8 +4510,14 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "19 noticias recientes de ETH-USD. La última: «Bitcoin Selloff Worsens. Even Elon Musk Can’t Stop It.»",
+      "text": "18 noticias recientes de ETH-USD. La última: «Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter»",
       "items": [
+       {
+        "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/crypto-market-today-dec-4-bitcoin-crashes-below-usd50-000-for-the-first-time-since-2024-as-quantum-fears-deepen-crypto-winter/?.tsrc=rss",
+        "time": "2026-12-04T22:34:09+00:00",
+        "tags": []
+       },
        {
         "title": "Bitcoin Selloff Worsens. Even Elon Musk Can’t Stop It.",
         "link": "https://finance.yahoo.com/m/abd4dab2-e372-332c-8065-acdf0cd049bf/bitcoin-selloff-worsens.-even.html?.tsrc=rss",
@@ -4495,12 +4535,6 @@
         "link": "https://www.fool.com/coverage/better-buy/2026/12/04/coinbase-global-vs-robinhood-markets-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
         "time": "2026-12-04T20:40:02+00:00",
         "tags": []
-       },
-       {
-        "title": "Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify",
-        "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-plunges-as-security-concerns-intensify-8239?.tsrc=rss",
-        "time": "2026-12-04T20:28:00+00:00",
-        "tags": []
        }
       ]
      }
@@ -4514,9 +4548,9 @@
    "id": "solana",
    "label": "SOL",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 60.5,
-   "day_ch": -12.06,
+   "live_date": "2026-12-05",
+   "last": 56.69,
+   "day_ch": -17.6,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4571,8 +4605,14 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "16 noticias recientes de SOL-USD (temas: directivos). La última: «Sphere Labs CEO says AI might be the last invention»",
+      "text": "17 noticias recientes de SOL-USD (temas: directivos). La última: «Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter»",
       "items": [
+       {
+        "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/crypto-market-today-dec-4-bitcoin-crashes-below-usd50-000-for-the-first-time-since-2024-as-quantum-fears-deepen-crypto-winter/?.tsrc=rss",
+        "time": "2026-12-04T22:34:09+00:00",
+        "tags": []
+       },
        {
         "title": "Sphere Labs CEO says AI might be the last invention",
         "link": "https://www.thestreet.com/crypto/innovation/sphere-labs-ceo-says-ai-might-be-the-last-invention?.tsrc=rss",
@@ -4592,14 +4632,6 @@
         "link": "https://247wallst.com/investing/cryptocurrency/2026/12/04/how-far-are-bitcoin-xrp-ethereum-and-solana-from-being-quantum-ready-by-2028/?.tsrc=rss",
         "time": "2026-12-04T19:57:33+00:00",
         "tags": []
-       },
-       {
-        "title": "Solana Policy Institute CEO says issuer objections should not overshadow the SEC Innovation Exemption",
-        "link": "https://www.thestreet.com/crypto/policy/solana-policy-institute-ceo-says-issuer-objections-should-not-overshadow-the-sec-innovation-exemption-?.tsrc=rss",
-        "time": "2026-12-04T19:09:59+00:00",
-        "tags": [
-         "people"
-        ]
        }
       ]
      }
@@ -4613,9 +4645,9 @@
    "id": "binancecoin",
    "label": "BNB",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 470.19,
-   "day_ch": -9.5,
+   "live_date": "2026-12-05",
+   "last": 431.11,
+   "day_ch": -17.02,
    "source": "yahoo",
    "degraded": false,
    "score": 62,
@@ -4694,9 +4726,9 @@
    "id": "ripple",
    "label": "XRP",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 0.7639,
-   "day_ch": -10.21,
+   "live_date": "2026-12-05",
+   "last": 0.7239,
+   "day_ch": -14.91,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4795,9 +4827,9 @@
    "id": "cardano",
    "label": "ADA",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 0.13142,
-   "day_ch": -6.82,
+   "live_date": "2026-12-05",
+   "last": 0.11827,
+   "day_ch": -16.14,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4890,9 +4922,9 @@
    "id": "dogecoin",
    "label": "DOGE",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 0.05202,
-   "day_ch": -7.85,
+   "live_date": "2026-12-05",
+   "last": 0.04597,
+   "day_ch": -18.57,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4967,9 +4999,9 @@
    "id": "chainlink",
    "label": "LINK",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 7.93,
-   "day_ch": -7.84,
+   "live_date": "2026-12-05",
+   "last": 7.47,
+   "day_ch": -13.13,
    "source": "yahoo",
    "degraded": false,
    "score": 63,
@@ -5044,9 +5076,9 @@
    "id": "avalanche-2",
    "label": "AVAX",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 5.82,
-   "day_ch": -6.91,
+   "live_date": "2026-12-05",
+   "last": 5.36,
+   "day_ch": -14.18,
    "source": "yahoo",
    "degraded": false,
    "score": 59,
@@ -5113,9 +5145,9 @@
    "id": "tron",
    "label": "TRX",
    "date": "2026-12-03",
-   "live_date": "2026-12-04",
-   "last": 0.270736,
-   "day_ch": -4.22,
+   "live_date": "2026-12-05",
+   "last": 0.265392,
+   "day_ch": -6.11,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -7238,13 +7270,218 @@
    "touches": [
     "BTC-USD"
    ],
+   "title": "Bitcoin's Perfect Storm Jolts Strategy Out Of Digital Credit Fantasy",
+   "link": "https://finance.yahoo.com/m/0681b5e3-216d-3a88-92fd-dc2ad4529bdb/bitcoin%27s-perfect-storm-jolts.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-05T00:16:24+00:00",
+   "tags": [],
+   "new": true,
+   "id": "7a80505a6ff18c6f",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Standard Chartered revises Bitcoin price targets on AI threats",
+   "link": "https://www.thestreet.com/crypto/markets/standard-chartered-revises-bitcoin-price-targets-on-ai-threats?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-05T00:06:51+00:00",
+   "tags": [
+    "analyst"
+   ],
+   "new": true,
+   "id": "e1492510cb3da5e2",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Michael Saylor brushes off bitcoin quantum panic as Strategy's 852,500-token portfolio sinks $23 billion underwater",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/michael-saylor-brushes-off-bitcoin-000000669.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-05T00:00:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "51f21a5989a1bc75",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin Crashes to $42K, Lowest Since February 2024, as Leveraged Dip Buyers Get Wiped Out",
+   "link": "https://cryptonews.com/exclusives/bitcoin-crashes-42000-leveraged-dip-buyers-liquidated/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T23:27:22+00:00",
+   "tags": [],
+   "new": true,
+   "id": "d45a831bf6b9483d",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Why Bitcoin Keeps Falling",
+   "link": "https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T23:05:02+00:00",
+   "tags": [],
+   "new": true,
+   "id": "9156da290ee342eb",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:58:08+00:00",
+   "tags": [
+    "analyst"
+   ],
+   "new": true,
+   "id": "4b53c39d6000eae1",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Strategy Sinks 9% as Bitcoin Hits 28-Month Low on Quantum Fears: Saylor Says There’s “No Credible Quantum Computer”",
+   "link": "https://www.tikr.com/blog/strategy-sinks-9-as-bitcoin-hits-28-month-low-on-quantum-fears-saylor-says-theres-no-credible-quantum-computer?ref=yahoofinance&tlnk=yf-261204-9gp2mqp9&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:50:44+00:00",
+   "tags": [],
+   "new": true,
+   "id": "f1d20f3a2e0a2962",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Morgan Stanley sends sharp warning on Circle, Coinbase",
+   "link": "https://www.thestreet.com/crypto/investing/morgan-stanley-sends-sharp-warning-on-circle-coinbase?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:45:00+00:00",
+   "tags": [
+    "earnings"
+   ],
+   "new": true,
+   "id": "d608de03e3012617",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin Has Lost 62% of Its Value. Warren Buffett's $25 Offer Looks Smarter Than Ever.",
+   "link": "https://www.fool.com/investing/2026/12/04/bitcoin-has-lost-58-of-its-value-warren-buffett-s-usd25-offer-looks-smarter-than-ever/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:42:21+00:00",
+   "tags": [],
+   "new": true,
+   "id": "be1f14002ae49885",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Quantum stocks' big week runs into an OpenAI rumor — which is still bad for bitcoin",
+   "link": "https://finance.yahoo.com/technology/article/quantum-stocks-big-week-runs-into-an-openai-rumor--which-is-still-bad-for-bitcoin-224206123.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:42:06+00:00",
+   "tags": [],
+   "new": true,
+   "id": "5d177d786936cd25",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD"
+   ],
+   "title": "Crypto Market Today, Dec. 4: Bitcoin Crashes Below $50,000 for the First Time Since 2024 as Quantum Fears Deepen Crypto Winter",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/crypto-market-today-dec-4-bitcoin-crashes-below-usd50-000-for-the-first-time-since-2024-as-quantum-fears-deepen-crypto-winter/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:34:09+00:00",
+   "tags": [],
+   "new": true,
+   "id": "44a6157c8bb0e8c2",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin Is Now 62% Below Its Record High. History Says This Is What Happens Next.",
+   "link": "https://www.fool.com/investing/2026/12/04/bitcoin-is-now-62-below-its-record-high-history-says-this-is-what-happens-next/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:31:16+00:00",
+   "tags": [],
+   "new": true,
+   "id": "3f10cd1857024c99",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Elon Musk Jokes Bitcoin Is Safe ‘For Now’ as NSA’s Post-Quantum Guidelines Trigger Industry Unease",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/elon-musk-jokes-bitcoin-safe-223008520.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:30:08+00:00",
+   "tags": [
+    "earnings"
+   ],
+   "new": true,
+   "id": "4f9037b3c83a18a2",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
    "title": "Bitcoin On Pace For Historically Bad Month Amid Quantum Threats, AI Softness",
    "link": "https://finance.yahoo.com/m/dac71a59-a73d-335e-927a-b61ddce5508f/bitcoin-on-pace-for.html?.tsrc=rss",
    "source": "Yahoo Finance",
    "kind": "headline",
    "time": "2026-12-04T22:22:19+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "46867662b9f868d5",
    "form": null
   },
@@ -7259,8 +7496,25 @@
    "kind": "headline",
    "time": "2026-12-04T22:06:02+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "577e13ae8f2b8a22",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin's Rout Rattles Crypto's Pioneers, Wall Street Buyers",
+   "link": "https://finance.yahoo.com/video/bitcoins-rout-rattles-cryptos-pioneers-220406980.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T22:04:06+00:00",
+   "tags": [
+    "analyst"
+   ],
+   "new": true,
+   "id": "ecd279dccae7edf8",
    "form": null
   },
   {
@@ -7275,7 +7529,7 @@
    "kind": "headline",
    "time": "2026-12-04T22:00:00+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "4f8ae4f7c813b93d",
    "form": null
   },
@@ -7292,7 +7546,7 @@
    "tags": [
     "people"
    ],
-   "new": true,
+   "new": false,
    "id": "ecd91c7a8d873596",
    "form": null
   },
@@ -7312,101 +7566,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin crashes below $50K for first time in 34 months",
-   "link": "https://www.thestreet.com/crypto/markets/bitcoin-crashes-below-50k-for-first-time-in-34-months?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T21:32:05+00:00",
-   "tags": [],
-   "new": false,
-   "id": "d1c741faad94c27c",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "AI and Quantum Are on a Collision Course. That’s Not Necessarily a Bad Thing.",
-   "link": "https://finance.yahoo.com/m/b8830a11-2dae-3393-9fc8-073fbe70b948/ai-and-quantum-are-on-a.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T21:12:00+00:00",
-   "tags": [],
-   "new": true,
-   "id": "0b3ca1c190fc1ba9",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin Fell Below $50,000. I Still Think It Tops $100,000 by 2031",
-   "link": "https://www.fool.com/investing/2026/12/04/bitcoin-fell-below-usd50-000-i-still-think-it-tops-usd100-000-by-2031/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T21:07:38+00:00",
-   "tags": [],
-   "new": false,
-   "id": "214970c0dd1063b0",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards",
-   "link": "https://nypost.com/2026/12/04/business/bitcoin-dives-below-50k-for-first-time-in-two-years-on-fears-ai-could-hack-safeguards/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T21:06:21+00:00",
-   "tags": [
-    "risk"
-   ],
-   "new": true,
-   "id": "7fd96f268f9c7eaf",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Sector Update: Financial Stocks Decline Friday",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-decline-friday-210256402.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T21:02:56+00:00",
-   "tags": [],
-   "new": false,
-   "id": "c2e763e7c8e0f582",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin Just Hit $50,000. Don't Let Fear Determine Your Next Investing Move.",
-   "link": "https://www.fool.com/investing/2026/12/04/bitcoin-just-hit-usd50-000-don-t-let-fear-determine-your-next-investing-move/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T21:01:19+00:00",
-   "tags": [],
-   "new": false,
-   "id": "1aeddfa6f110e98a",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD",
     "ETH-USD",
     "XRP-USD"
    ],
@@ -7421,24 +7582,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD"
-   ],
-   "title": "Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/why-cybersecurity-scare-sent-bitcoin-205856529.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T20:58:56+00:00",
-   "tags": [],
-   "new": false,
-   "id": "9929214c9f943f9b",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD",
     "ETH-USD",
     "SOL-USD",
     "XRP-USD"
@@ -7469,9 +7614,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD",
     "ETH-USD"
    ],
    "title": "Coinbase Global vs. Robinhood Markets: Which Stock Is a Better Buy for 2027?",
@@ -7485,24 +7629,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD"
-   ],
-   "title": "Young New Yorker charged in Coinbase impersonation scam",
-   "link": "https://www.thestreet.com/crypto/markets/young-new-yorker-charged-in-coinbase-impersonation-scam?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T20:30:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "f790e921e723c13c",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD",
     "ETH-USD"
    ],
    "title": "Weekly Wrap: Bitcoin Plunges As Security Concerns Intensify",
@@ -7513,36 +7641,6 @@
    "tags": [],
    "new": false,
    "id": "4df4c3bc95b8ab2d",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Strategy Stock Flashes Signal That Preceded a 68% Crash",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/strategy-stock-flashes-signal-preceded-201301192.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T20:13:01+00:00",
-   "tags": [],
-   "new": false,
-   "id": "89fbc6a3fbd953e9",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Quantum Computing Stocks Investors Are Watching As Post Quantum Security Takes Center Stage",
-   "link": "https://finance.yahoo.com/technology/ai/articles/quantum-computing-stocks-investors-watching-201226203.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T20:12:26+00:00",
-   "tags": [],
-   "new": false,
-   "id": "d6644ad90adb9939",
    "form": null
   },
   {
@@ -7596,6 +7694,21 @@
    "form": null
   },
   {
+   "ticker": "XRP-USD",
+   "touches": [
+    "XRP-USD"
+   ],
+   "title": "XRP Price Prediction: Extended Downtrend to $0.60 Likely Amid Long Path to Post-Quantum Security",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-extended-downtrend-192901663.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T19:29:01+00:00",
+   "tags": [],
+   "new": true,
+   "id": "5e3324047bc6d759",
+   "form": null
+  },
+  {
    "ticker": "MELI",
    "touches": [
     "MELI"
@@ -7640,6 +7753,22 @@
    "tags": [],
    "new": false,
    "id": "13181dfddbc6c092",
+   "form": null
+  },
+  {
+   "ticker": "BMA",
+   "touches": [
+    "BMA",
+    "GGAL"
+   ],
+   "title": "Unusual Options Activity: Big January 2028 Bull Call Spreads Target Argentine Bank Rebound",
+   "link": "https://www.barchart.com/story/news/9145528/unusual-options-activity-big-january-2028-bull-call-spreads-target-argentine-bank-rebound?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-04T18:30:03+00:00",
+   "tags": [],
+   "new": true,
+   "id": "1ee83f2b8a70263a",
    "form": null
   },
   {
@@ -7839,36 +7968,6 @@
    "tags": [],
    "new": false,
    "id": "5cc3ed4adccb83a6",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD"
-   ],
-   "title": "Why 8 tech rivals just issued the same encryption warning",
-   "link": "https://finance.yahoo.com/video/why-8-tech-rivals-just-120000800.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T12:00:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "e79a64e922743f5c",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD"
-   ],
-   "title": "Cryptocurrency Market Value Falls Below $2 Trillion as Encryption Security Warnings Trigger Bitcoin Sell-Off",
-   "link": "https://investorshub.advfn.com/market-news/article/41261/cryptocurrency-market-value-falls-below-2-trillion-as-encryption-security-warnings-trigger-bitcoin-sell-off?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-04T10:55:22+00:00",
-   "tags": [],
-   "new": false,
-   "id": "b0c583c4540f9708",
    "form": null
   },
   {
@@ -8117,66 +8216,6 @@
    "new": false,
    "id": "a2e09b7ef038151a",
    "form": null
-  },
-  {
-   "ticker": "SOL-USD",
-   "touches": [
-    "SOL-USD"
-   ],
-   "title": "Why fears over quantum computing are tanking crypto token prices",
-   "link": "https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T17:40:59+00:00",
-   "tags": [],
-   "new": false,
-   "id": "9079eda05a54c099",
-   "form": null
-  },
-  {
-   "ticker": "MELI",
-   "touches": [
-    "MELI"
-   ],
-   "title": "Dick's Sporting Goods vs. MercadoLibre: Which Stock Is a Better Buy for 2027?",
-   "link": "https://www.fool.com/coverage/better-buy/2026/12/03/dick-s-sporting-goods-vs-mercadolibre-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T17:22:12+00:00",
-   "tags": [],
-   "new": false,
-   "id": "e28f21dfbf7bdbb9",
-   "form": null
-  },
-  {
-   "ticker": "MELI",
-   "touches": [
-    "MELI"
-   ],
-   "title": "My Top Growth Stock to Buy for 2027 Just Got 32% Cheaper",
-   "link": "https://www.fool.com/investing/2026/12/03/my-top-growth-stock-to-buy-for-2027-just-got-24-cheaper/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T16:49:33+00:00",
-   "tags": [],
-   "new": false,
-   "id": "4bc0abeeefd84a98",
-   "form": null
-  },
-  {
-   "ticker": "MELI",
-   "touches": [
-    "MELI"
-   ],
-   "title": "MercadoLibre Is Sacrificing Profits for Growth. Should You Buy the Dip?",
-   "link": "https://www.fool.com/investing/2026/12/03/mercadolibre-is-sacrificing-profits-for-growth-should-you-buy-the-dip/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-03T16:27:02+00:00",
-   "tags": [],
-   "new": false,
-   "id": "53f13cfebe134add",
-   "form": null
   }
  ],
  "weekly": {
@@ -8202,6 +8241,17 @@
   "congress": true
  },
  "events": [
+  {
+   "type": "info",
+   "info": "congress",
+   "kind": "adr",
+   "id": "ptr:20034713:MELI:2026-05-14:sale",
+   "label": "MELI",
+   "why": "Hon. Gilbert Cisneros: venta MELI",
+   "ts": "2026-12-05T00:36:08.734773+00:00",
+   "text": "🏛 <b>CONGRESO EE. UU. · MELI</b>\nHon. Gilbert Cisneros (CA31): venta MercadoLibre, Inc. - Common Stock, $1,001 - $15,000, operó el 2026-05-14, informó el 2026-06-08.\n<a href=\"https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034713.pdf\">PTR</a>",
+   "asset": "adr:MELI"
+  },
   {
    "type": "info",
    "info": "report",
