@@ -2,6 +2,132 @@
  "events": [
   {
    "type": "info",
+   "info": "report",
+   "kind": "adr",
+   "id": "report:2026-12-09",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-09",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "EDN",
+        3.87
+       ],
+       [
+        "TGS",
+        3.39
+       ],
+       [
+        "VIST",
+        2.86
+       ]
+      ],
+      "down": [
+       [
+        "GLOB",
+        -4.06
+       ],
+       [
+        "MELI",
+        -1.16
+       ]
+      ],
+      "breadth": [
+       14,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "METR",
+        3.82
+       ],
+       [
+        "BMA",
+        3.17
+       ],
+       [
+        "TGSU2",
+        3.06
+       ]
+      ],
+      "down": [
+       [
+        "COME",
+        -3.52
+       ],
+       [
+        "TXAR",
+        -0.79
+       ],
+       [
+        "VALO",
+        -0.19
+       ]
+      ],
+      "breadth": [
+       17,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "BTC",
+        6.11
+       ],
+       [
+        "ETH",
+        5.61
+       ],
+       [
+        "SOL",
+        4.19
+       ]
+      ],
+      "down": [],
+      "breadth": [
+       10,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "TXAR",
+      "Doble piso",
+      "alcista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Petróleo y gas",
+      2.031
+     ],
+     "worst": [
+      "Consumo y agro",
+      -2.627
+     ]
+    }
+   },
+   "ts": "2026-12-09T21:39:41.848339+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 09/12\n<b>ADRs</b> (14/16 suben): ▲ EDN +3,9 %, TGS +3,4 % · ▼ GLOB −4,1 %, MELI −1,2 %\n<b>BYMA</b> (17/20 suben): ▲ METR +3,8 %, BMA +3,2 % · ▼ COME −3,5 %, TXAR −0,8 %\n<b>Cripto</b> (10/10 suben): ▲ BTC +6,1 %, ETH +5,6 % · ▼ —\nSectores BYMA: mejor Petróleo y gas +2,0 %, peor Consumo y agro −2,6 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: TXAR (doble piso)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
    "info": "congress",
    "kind": "adr",
    "id": "ptr:20034285:MELI:2026-03-25:partial sale",
