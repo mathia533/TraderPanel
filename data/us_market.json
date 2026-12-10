@@ -1,15 +1,15 @@
 {
- "date": "2026-12-09",
- "generated_at": "2026-12-09T13:40:49.346847+00:00",
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T13:41:38.828353+00:00",
  "errors": {},
  "breadth": {
-  "score": 49.0,
+  "score": 45.5,
   "zone": "Neutral",
   "guidance": "60-75%",
   "as_of": null
  },
  "uptrend": {
-  "score": 56.7,
+  "score": 49.3,
   "zone": "Neutral",
   "guidance": "Reduced Exposure (60-80%)",
   "warnings": [
@@ -21,85 +21,85 @@
   "phase_es": "mitad de ciclo",
   "confidence": "low",
   "leaders": [
-   "Technology",
    "Communication Services",
+   "Technology",
    "Healthcare"
   ],
   "laggards": [
-   "Financial",
    "Basic Materials",
+   "Financial",
    "Utilities"
   ],
   "rows": [
    {
-    "sector": "Technology",
-    "pct": 32.5,
+    "sector": "Communication Services",
+    "pct": 31.1,
     "trend": "Up"
    },
    {
-    "sector": "Communication Services",
-    "pct": 32.1,
+    "sector": "Technology",
+    "pct": 29.4,
     "trend": "Up"
    },
    {
     "sector": "Healthcare",
-    "pct": 28.0,
+    "pct": 22.4,
+    "trend": "Down"
+   },
+   {
+    "sector": "Energy",
+    "pct": 22.1,
     "trend": "Up"
    },
    {
     "sector": "Consumer Defensive",
-    "pct": 21.2,
-    "trend": "Up"
-   },
-   {
-    "sector": "Energy",
-    "pct": 20.3,
-    "trend": "Up"
+    "pct": 19.7,
+    "trend": "Down"
    },
    {
     "sector": "Industrials",
-    "pct": 16.8,
+    "pct": 18.5,
     "trend": "Up"
    },
    {
     "sector": "Real Estate",
-    "pct": 15.4,
+    "pct": 13.0,
     "trend": "Up"
    },
    {
     "sector": "Consumer Cyclical",
-    "pct": 15.1,
+    "pct": 12.0,
+    "trend": "Down"
+   },
+   {
+    "sector": "Basic Materials",
+    "pct": 7.2,
     "trend": "Up"
    },
    {
     "sector": "Financial",
-    "pct": 7.8,
-    "trend": "Up"
-   },
-   {
-    "sector": "Basic Materials",
-    "pct": 5.9,
-    "trend": "Up"
+    "pct": 7.1,
+    "trend": "Down"
    },
    {
     "sector": "Utilities",
-    "pct": 2.7,
+    "pct": 5.3,
     "trend": "Up"
    }
   ]
  },
  "exposure": {
-  "ceiling_pct": 22,
+  "ceiling_pct": 15,
   "recommendation": "CASH_PRIORITY",
   "recommendation_es": "priorizar liquidez",
   "bias": "NEUTRAL",
-  "participation": "MODERATE",
+  "participation": "NARROW",
   "confidence": "LOW",
   "inputs": [
    "breadth",
    "uptrend",
    "sector"
   ],
-  "rationale": "Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
+  "rationale": "Narrow participation suggests fragile market structure. Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
  }
 }
