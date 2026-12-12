@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:38:35.046939+00:00",
+ "generated_at": "2026-12-12T00:42:32.406998+00:00",
  "engine": {
   "version": "2.0",
   "skills": [
@@ -34,10 +34,10 @@
  "markets": {
   "adr": {
    "gate": "restrictive",
-   "why": "exposure-coach: techo 5 %, priorizar liquidez",
+   "why": "exposure-coach: techo 3 %, priorizar liquidez",
    "benchmark": "SPY",
    "exposure": {
-    "ceiling_pct": 5,
+    "ceiling_pct": 3,
     "recommendation": "CASH_PRIORITY",
     "recommendation_es": "priorizar liquidez",
     "bias": "NEUTRAL",
@@ -82,10 +82,10 @@
   },
   "cripto": {
    "gate": "restrictive",
-   "why": "régimen cripto 12/100 (RISK_OFF)",
+   "why": "régimen cripto 10/100 (RISK_OFF)",
    "benchmark": "BTC-USD",
    "regime": {
-    "score": 11.8,
+    "score": 9.6,
     "zone": "RISK_OFF",
     "guidance": "Defensive market conditions observed; review existing risk controls",
     "effective_weights": {
@@ -120,7 +120,7 @@
      "data_available": true
     },
     "momentum_thrust": {
-     "score": 35,
+     "score": 20,
      "data_available": true
     }
    },
@@ -139,17 +139,17 @@
   }
  },
  "us_market": {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T13:40:49.561485+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T00:42:32.406998+00:00",
   "errors": {},
   "breadth": {
-   "score": 33.0,
+   "score": 31.8,
    "zone": "Weakening",
    "guidance": "40-60%",
    "as_of": null
   },
   "uptrend": {
-   "score": 36.0,
+   "score": 30.8,
    "zone": "Cautious",
    "guidance": "Defensive (30-60%)",
    "warnings": [
@@ -159,14 +159,14 @@
   "sector": {
    "phase": "recession",
    "phase_es": "recesión",
-   "confidence": "low",
+   "confidence": "moderate",
    "leaders": [
     "Communication Services",
     "Technology",
     "Healthcare"
    ],
    "laggards": [
-    "Utilities",
+    "Energy",
     "Financial",
     "Basic Materials"
    ],
@@ -178,37 +178,32 @@
     },
     {
      "sector": "Technology",
-     "pct": 19.3,
-     "trend": "Up"
+     "pct": 17.8,
+     "trend": "Down"
     },
     {
      "sector": "Healthcare",
-     "pct": 17.6,
+     "pct": 17.7,
      "trend": "Down"
-    },
-    {
-     "sector": "Energy",
-     "pct": 14.9,
-     "trend": "Up"
     },
     {
      "sector": "Consumer Defensive",
-     "pct": 8.6,
-     "trend": "Down"
-    },
-    {
-     "sector": "Industrials",
-     "pct": 8.5,
-     "trend": "Down"
-    },
-    {
-     "sector": "Consumer Cyclical",
-     "pct": 8.1,
+     "pct": 11.2,
      "trend": "Down"
     },
     {
      "sector": "Real Estate",
-     "pct": 6.9,
+     "pct": 9.9,
+     "trend": "Down"
+    },
+    {
+     "sector": "Consumer Cyclical",
+     "pct": 9.5,
+     "trend": "Down"
+    },
+    {
+     "sector": "Industrials",
+     "pct": 9.2,
      "trend": "Down"
     },
     {
@@ -217,8 +212,13 @@
      "trend": "Up"
     },
     {
+     "sector": "Energy",
+     "pct": 3.4,
+     "trend": "Up"
+    },
+    {
      "sector": "Financial",
-     "pct": 3.1,
+     "pct": 2.9,
      "trend": "Down"
     },
     {
@@ -229,7 +229,7 @@
    ]
   },
   "exposure": {
-   "ceiling_pct": 5,
+   "ceiling_pct": 3,
    "recommendation": "CASH_PRIORITY",
    "recommendation_es": "priorizar liquidez",
    "bias": "NEUTRAL",
@@ -671,7 +671,7 @@
       "key": "news",
       "name": "Noticias",
       "status": "warn",
-      "text": "11 noticias recientes de MELI (temas: analistas, balance). La última: «MercadoLibre Is 38% Below Its January High. Morgan Stanley Still Sees $2,350». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
+      "text": "10 noticias recientes de MELI (temas: analistas, balance). La última: «MercadoLibre Is 38% Below Its January High. Morgan Stanley Still Sees $2,350». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
       "items": [
        {
         "title": "MercadoLibre Is 38% Below Its January High. Morgan Stanley Still Sees $2,350",
@@ -1493,8 +1493,18 @@
      {
       "key": "news",
       "name": "Noticias",
-      "status": "ok",
-      "text": "No hubo noticias de GLOB en las últimas horas: nada en contra"
+      "status": "warn",
+      "text": "1 noticias recientes de GLOB (temas: balance). La última: «Globant (GLOB) Stock May Trade At A Discount As Fresh AI Service Launches Land». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
+      "items": [
+       {
+        "title": "Globant (GLOB) Stock May Trade At A Discount As Fresh AI Service Launches Land",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/globant-glob-stock-may-trade-001838703.html?.tsrc=rss",
+        "time": "2026-12-12T00:18:38+00:00",
+        "tags": [
+         "earnings"
+        ]
+       }
+      ]
      }
     ]
    },
@@ -3751,9 +3761,9 @@
    "id": "bitcoin",
    "label": "BTC",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 46733.0,
-   "day_ch": -0.31,
+   "live_date": "2026-12-12",
+   "last": 47228.0,
+   "day_ch": 0.75,
    "source": "yahoo",
    "degraded": false,
    "score": 17,
@@ -3807,35 +3817,35 @@
       "key": "news",
       "name": "Noticias",
       "status": "warn",
-      "text": "20 noticias recientes de BTC-USD (temas: analistas, directivos). La última: «Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
+      "text": "19 noticias recientes de BTC-USD (temas: directivos, macro). La última: «Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
       "items": [
        {
-        "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
-        "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
-        "time": "2026-12-11T22:17:00+00:00",
+        "title": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
+        "link": "https://247wallst.com/investing/2026/12/11/trump-medias-bitcoin-lender-can-sell-its-collateral-without-a-margin-call-if-the-loan-reaches-87-of-the-coins-value-the-company-has-has-reportedly-already-been-issued-multiple-margin-calls/?.tsrc=rss",
+        "time": "2026-12-11T23:58:15+00:00",
         "tags": []
        },
        {
-        "title": "Bitcoin Has Bottomed, Says Morgan Creek CEO Mark Yusko",
-        "link": "https://www.coinage.media/2026/has-bitcoin-finally-bottomed-three-market-signals-to-watch?.tsrc=rss",
-        "time": "2026-12-11T21:18:00+00:00",
+        "title": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
+        "link": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss",
+        "time": "2026-12-11T23:34:33+00:00",
+        "tags": []
+       },
+       {
+        "title": "Why Bitcoin's Security Scare Is Overblown: BitGo CEO",
+        "link": "https://www.coinage.media/2026/bill-gates-just-said-ai-broke-bitcoins-algorithm-heres-why-thats-wrong?.tsrc=rss",
+        "time": "2026-12-11T22:42:00+00:00",
         "tags": [
          "people"
         ]
        },
        {
-        "title": "Could Robinhood Actually Climb 101%? Or Is BTIG Totally Wrong?",
-        "link": "https://www.tikr.com/blog/could-robinhood-actually-climb-101-or-is-btig-totally-wrong?ref=yahoofinance&tlnk=yf-261211-7fxf7w5h&.tsrc=rss",
-        "time": "2026-12-11T21:08:34+00:00",
+        "title": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”",
+        "link": "https://www.tikr.com/blog/strategy-sinks-6-as-bitcoin-extends-slide-after-hawkish-fed-saylor-says-worry-about-everything-else?ref=yahoofinance&tlnk=yf-261211-wx633qx8&.tsrc=rss",
+        "time": "2026-12-11T22:28:44+00:00",
         "tags": [
-         "analyst"
+         "macro"
         ]
-       },
-       {
-        "title": "Another Billionaire Investor Just Warned That Bitcoin Could Go to Zero. Here's Why That's Unlikely.",
-        "link": "https://www.fool.com/investing/2026/12/11/another-billionaire-investor-just-warned-that-bitcoin-could-go-to-zero-here-s-why-that-s-unlikely/?.tsrc=rss",
-        "time": "2026-12-11T21:06:53+00:00",
-        "tags": []
        }
       ]
      }
@@ -3849,9 +3859,9 @@
    "id": "ethereum",
    "label": "ETH",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 1444.0,
-   "day_ch": -0.31,
+   "live_date": "2026-12-12",
+   "last": 1453.0,
+   "day_ch": 0.33,
    "source": "yahoo",
    "degraded": false,
    "score": 17,
@@ -3905,8 +3915,14 @@
       "key": "news",
       "name": "Noticias",
       "status": "warn",
-      "text": "19 noticias recientes de ETH-USD (temas: balance). La última: «Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
+      "text": "19 noticias recientes de ETH-USD (temas: balance). La última: «Anvil enters Mastercard's crypto program alongside Circle and PayPal». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
       "items": [
+       {
+        "title": "Anvil enters Mastercard's crypto program alongside Circle and PayPal",
+        "link": "https://www.thestreet.com/crypto/innovation/anvil-enters-mastercards-crypto-program-alongside-circle-and-paypal?.tsrc=rss",
+        "time": "2026-12-12T00:10:00+00:00",
+        "tags": []
+       },
        {
         "title": "Weekly Wrap: Bitcoin’s Struggles Continue As Stock Market Sinks",
         "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoins-struggles-continue-as-stock-market-sinks-8359?.tsrc=rss",
@@ -3926,12 +3942,6 @@
         "link": "https://www.thestreet.com/crypto/markets/shark-tank-investor-says-crypto-must-fix-one-major-problem-by-2027?.tsrc=rss",
         "time": "2026-12-11T18:30:00+00:00",
         "tags": []
-       },
-       {
-        "title": "Texas’ $10 Million Bitcoin Reserve Has Lost About Half Its Value. What Now?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/11/texas-10-million-bitcoin-reserve-has-lost-about-half-its-value-what-now/?.tsrc=rss",
-        "time": "2026-12-11T17:49:12+00:00",
-        "tags": []
        }
       ]
      }
@@ -3945,9 +3955,9 @@
    "id": "solana",
    "label": "SOL",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 57.02,
-   "day_ch": -1.48,
+   "live_date": "2026-12-12",
+   "last": 57.5,
+   "day_ch": -0.66,
    "source": "yahoo",
    "degraded": false,
    "score": 26,
@@ -4039,9 +4049,9 @@
    "id": "binancecoin",
    "label": "BNB",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 443.52,
-   "day_ch": 0.75,
+   "live_date": "2026-12-12",
+   "last": 447.3,
+   "day_ch": 1.61,
    "source": "yahoo",
    "degraded": false,
    "score": 27,
@@ -4127,9 +4137,9 @@
    "id": "ripple",
    "label": "XRP",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 0.7738,
-   "day_ch": -0.86,
+   "live_date": "2026-12-12",
+   "last": 0.7761,
+   "day_ch": -0.56,
    "source": "yahoo",
    "degraded": false,
    "score": 15,
@@ -4183,7 +4193,7 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "18 noticias recientes de XRP-USD (temas: macro, operación corporativa). La última: «Why the Cryptocurrency XRP Is Down Today»",
+      "text": "17 noticias recientes de XRP-USD (temas: macro, operación corporativa). La última: «Why the Cryptocurrency XRP Is Down Today»",
       "items": [
        {
         "title": "Why the Cryptocurrency XRP Is Down Today",
@@ -4223,9 +4233,9 @@
    "id": "cardano",
    "label": "ADA",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 0.12514,
-   "day_ch": 0.78,
+   "live_date": "2026-12-12",
+   "last": 0.12526,
+   "day_ch": 0.88,
    "source": "yahoo",
    "degraded": false,
    "score": 15,
@@ -4311,9 +4321,9 @@
    "id": "dogecoin",
    "label": "DOGE",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 0.04717,
-   "day_ch": 0.55,
+   "live_date": "2026-12-12",
+   "last": 0.04738,
+   "day_ch": 1.0,
    "source": "yahoo",
    "degraded": false,
    "score": 12,
@@ -4393,9 +4403,9 @@
    "id": "chainlink",
    "label": "LINK",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 7.19,
-   "day_ch": 0.31,
+   "live_date": "2026-12-12",
+   "last": 7.22,
+   "day_ch": 0.76,
    "source": "yahoo",
    "degraded": false,
    "score": 18,
@@ -4473,9 +4483,9 @@
    "id": "avalanche-2",
    "label": "AVAX",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 5.66,
-   "day_ch": 1.41,
+   "live_date": "2026-12-12",
+   "last": 5.71,
+   "day_ch": 2.26,
    "source": "yahoo",
    "degraded": false,
    "score": 18,
@@ -4551,9 +4561,9 @@
    "id": "tron",
    "label": "TRX",
    "date": "2026-12-10",
-   "live_date": "2026-12-11",
-   "last": 0.268042,
-   "day_ch": -0.04,
+   "live_date": "2026-12-12",
+   "last": 0.2677,
+   "day_ch": -0.17,
    "source": "yahoo",
    "degraded": false,
    "score": 24,
@@ -6671,6 +6681,102 @@
  },
  "news": [
   {
+   "ticker": "GLOB",
+   "touches": [
+    "GLOB"
+   ],
+   "title": "Globant (GLOB) Stock May Trade At A Discount As Fresh AI Service Launches Land",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/globant-glob-stock-may-trade-001838703.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-12T00:18:38+00:00",
+   "tags": [
+    "earnings"
+   ],
+   "new": true,
+   "id": "9f35b970a9bd8e81",
+   "form": null
+  },
+  {
+   "ticker": "ETH-USD",
+   "touches": [
+    "ETH-USD"
+   ],
+   "title": "Anvil enters Mastercard's crypto program alongside Circle and PayPal",
+   "link": "https://www.thestreet.com/crypto/innovation/anvil-enters-mastercards-crypto-program-alongside-circle-and-paypal?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-12T00:10:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "83c997121bb9df98",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Trump Media’s Bitcoin Lender Can Sell Its Collateral Without A Margin Call If The Loan Reaches 87% Of The Coins’ Value. The Company Has Has Reportedly Already Been Issued Multiple Margin Calls",
+   "link": "https://247wallst.com/investing/2026/12/11/trump-medias-bitcoin-lender-can-sell-its-collateral-without-a-margin-call-if-the-loan-reaches-87-of-the-coins-value-the-company-has-has-reportedly-already-been-issued-multiple-margin-calls/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-11T23:58:15+00:00",
+   "tags": [],
+   "new": true,
+   "id": "a29785d29690f27a",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
+   "link": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-11T23:34:33+00:00",
+   "tags": [],
+   "new": true,
+   "id": "81a5112a59c899bf",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Why Bitcoin's Security Scare Is Overblown: BitGo CEO",
+   "link": "https://www.coinage.media/2026/bill-gates-just-said-ai-broke-bitcoins-algorithm-heres-why-thats-wrong?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-11T22:42:00+00:00",
+   "tags": [
+    "people"
+   ],
+   "new": true,
+   "id": "69c4b5d9fdde75e7",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Strategy Sinks 6% as Bitcoin Extends Slide After Hawkish Fed: Saylor Says “Worry About Everything Else”",
+   "link": "https://www.tikr.com/blog/strategy-sinks-6-as-bitcoin-extends-slide-after-hawkish-fed-saylor-says-worry-about-everything-else?ref=yahoofinance&tlnk=yf-261211-wx633qx8&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-11T22:28:44+00:00",
+   "tags": [
+    "macro"
+   ],
+   "new": true,
+   "id": "a597a616d62b814c",
+   "form": null
+  },
+  {
    "ticker": "BTC-USD",
    "touches": [
     "BTC-USD",
@@ -6682,7 +6788,7 @@
    "kind": "headline",
    "time": "2026-12-11T22:17:00+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "8c3b3ecb2ab8e212",
    "form": null
   },
@@ -6699,7 +6805,7 @@
    "tags": [
     "people"
    ],
-   "new": true,
+   "new": false,
    "id": "ba5c91d2c6d84bce",
    "form": null
   },
@@ -6929,9 +7035,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD",
     "ETH-USD"
    ],
    "title": "Shark Tank investor says crypto must fix one major problem by 2027",
@@ -6945,41 +7050,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD"
-   ],
-   "title": "Strategy’s Valuation Premium Could Become Its Biggest Stock Catalyst",
-   "link": "https://247wallst.com/investing/2026/12/11/strategys-valuation-premium-could-become-its-biggest-stock-catalyst/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-11T18:03:44+00:00",
-   "tags": [],
-   "new": false,
-   "id": "b6be5bec181b8cbe",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Goldman Sachs scraps its Bitcoin ETF before launch",
-   "link": "http://videos.coindesk.com/previews/lk2CNrPN?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-11T17:52:22+00:00",
-   "tags": [
-    "deal"
-   ],
-   "new": false,
-   "id": "c28f23f91bb4eea9",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD",
     "ETH-USD",
     "SOL-USD"
    ],
@@ -7009,9 +7081,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD",
     "ETH-USD",
     "SOL-USD",
     "XRP-USD"
@@ -7356,9 +7427,8 @@
    "form": null
   },
   {
-   "ticker": "ETH-USD",
+   "ticker": "SOL-USD",
    "touches": [
-    "ETH-USD",
     "SOL-USD"
    ],
    "title": "Crypto Market Today, Dec. 10: Bitcoin Falls Back Below $50,000 as Sticky Inflation and Quantum Computing Fears Rattle Crypto",
@@ -7578,71 +7648,6 @@
    "tags": [],
    "new": false,
    "id": "3485d921468278d4",
-   "form": null
-  },
-  {
-   "ticker": "CEPU",
-   "touches": [
-    "CEPU",
-    "EDN",
-    "PAM"
-   ],
-   "title": "Can PAM Sustain Its Power Margin Gains Under Argentina's New Rules?",
-   "link": "https://finance.yahoo.com/energy/articles/pam-sustain-power-margin-gains-164800629.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-10T16:48:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "b91651a1ee77195b",
-   "form": null
-  },
-  {
-   "ticker": "PAM",
-   "touches": [
-    "PAM",
-    "TGS"
-   ],
-   "title": "Is PAM Worth Buying at a Discount as Project Spending Stays High?",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/pam-worth-buying-discount-project-164600612.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-10T16:46:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "2bd8df6ab178824e",
-   "form": null
-  },
-  {
-   "ticker": "PAM",
-   "touches": [
-    "PAM",
-    "VIST",
-    "YPF"
-   ],
-   "title": "PAM Falls 28.7% in 3 Months. Can Shale Oil Growth Revive the Stock?",
-   "link": "https://finance.yahoo.com/energy/articles/pam-falls-28-7-3-164300976.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-10T16:43:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "11eeeec57c936883",
-   "form": null
-  },
-  {
-   "ticker": "MELI",
-   "touches": [
-    "MELI"
-   ],
-   "title": "Stanley Druckenmiller and Other Big Funds Piled Into Internet Stocks. Alibaba Is 52% Below Its High. Time to Buy?",
-   "link": "https://www.tikr.com/blog/stanley-druckenmiller-and-other-big-funds-piled-into-internet-stocks-alibaba-is-52-below-its-high-time-to-buy?ref=yahoofinance&tlnk=yf-261210-hfx4rm32&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-10T16:41:25+00:00",
-   "tags": [],
-   "new": false,
-   "id": "68e306c8df5897dc",
    "form": null
   }
  ],
