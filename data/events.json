@@ -2,6 +2,154 @@
  "events": [
   {
    "type": "info",
+   "info": "report",
+   "kind": "adr",
+   "id": "report:2026-12-15",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-15",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "SUPV",
+        7.51
+       ],
+       [
+        "CEPU",
+        6.57
+       ],
+       [
+        "GGAL",
+        6.08
+       ]
+      ],
+      "down": [
+       [
+        "GLOB",
+        -5.48
+       ],
+       [
+        "MELI",
+        -2.04
+       ],
+       [
+        "VIST",
+        -1.3
+       ]
+      ],
+      "breadth": [
+       12,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "ALUA",
+        7.65
+       ],
+       [
+        "SUPV",
+        6.69
+       ],
+       [
+        "GGAL",
+        5.52
+       ]
+      ],
+      "down": [
+       [
+        "CRES",
+        -1.21
+       ],
+       [
+        "YPFD",
+        -0.91
+       ],
+       [
+        "BYMA",
+        -0.43
+       ]
+      ],
+      "breadth": [
+       15,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "ADA",
+        2.88
+       ],
+       [
+        "LINK",
+        2.37
+       ],
+       [
+        "ETH",
+        1.43
+       ]
+      ],
+      "down": [
+       [
+        "DOGE",
+        -1.91
+       ],
+       [
+        "BTC",
+        -1.15
+       ],
+       [
+        "SOL",
+        -0.29
+       ]
+      ],
+      "breadth": [
+       7,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "ALUA",
+      "Doble piso",
+      "alcista"
+     ],
+     [
+      "TECO2",
+      "Hombro-cabeza-hombro",
+      "bajista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Bancos",
+      5.227
+     ],
+     "worst": [
+      "Servicios e infraestructura",
+      -0.21
+     ]
+    }
+   },
+   "ts": "2026-12-15T21:39:57.114523+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 15/12\n<b>ADRs</b> (12/16 suben): ▲ SUPV +7,5 %, CEPU +6,6 % · ▼ GLOB −5,5 %, MELI −2,0 %\n<b>BYMA</b> (15/20 suben): ▲ ALUA +7,7 %, SUPV +6,7 % · ▼ CRES −1,2 %, YPFD −0,9 %\n<b>Cripto</b> (7/10 suben): ▲ ADA +2,9 %, LINK +2,4 % · ▼ DOGE −1,9 %, BTC −1,1 %\nSectores BYMA: mejor Bancos +5,2 %, peor Servicios e infraestructura −0,2 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: ALUA (doble piso), TECO2 (hombro-cabeza-hombro)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
    "info": "pattern",
    "kind": "byma",
    "id": "byma:ALUA:pattern:inv_head_shoulders:2026-10-19",
