@@ -4,6 +4,161 @@
    "type": "info",
    "info": "report",
    "kind": "adr",
+   "id": "report:2026-12-16",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-16",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "BMA",
+        1.91
+       ],
+       [
+        "MELI",
+        1.68
+       ],
+       [
+        "TEO",
+        1.0
+       ]
+      ],
+      "down": [
+       [
+        "EDN",
+        -2.58
+       ],
+       [
+        "CEPU",
+        -2.4
+       ],
+       [
+        "IRS",
+        -2.39
+       ]
+      ],
+      "breadth": [
+       5,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "ALUA",
+        3.45
+       ],
+       [
+        "BMA",
+        1.4
+       ],
+       [
+        "VALO",
+        0.19
+       ]
+      ],
+      "down": [
+       [
+        "TXAR",
+        -6.18
+       ],
+       [
+        "METR",
+        -5.32
+       ],
+       [
+        "TRAN",
+        -5.17
+       ]
+      ],
+      "breadth": [
+       3,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "AVAX",
+        2.42
+       ],
+       [
+        "TRX",
+        0.25
+       ]
+      ],
+      "down": [
+       [
+        "ETH",
+        -2.14
+       ],
+       [
+        "XRP",
+        -1.73
+       ],
+       [
+        "SOL",
+        -1.44
+       ]
+      ],
+      "breadth": [
+       2,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "TEO",
+      "Hombro-cabeza-hombro invertido",
+      "alcista"
+     ],
+     [
+      "TECO2",
+      "Hombro-cabeza-hombro",
+      "bajista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Consumo y agro",
+      1.168
+     ],
+     "worst": [
+      "Electricidad y gas",
+      -4.139
+     ]
+    }
+   },
+   "ts": "2026-12-16T21:37:26.510647+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 16/12\n<b>ADRs</b> (5/16 suben): ▲ BMA +1,9 %, MELI +1,7 % · ▼ EDN −2,6 %, CEPU −2,4 %\n<b>BYMA</b> (3/20 suben): ▲ ALUA +3,5 %, BMA +1,4 % · ▼ TXAR −6,2 %, METR −5,3 %\n<b>Cripto</b> (2/10 suben): ▲ AVAX +2,4 %, TRX +0,2 % · ▼ ETH −2,1 %, XRP −1,7 %\nSectores BYMA: mejor Consumo y agro +1,2 %, peor Electricidad y gas −4,1 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: TEO (hombro-cabeza-hombro invertido), TECO2 (hombro-cabeza-hombro)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
+   "info": "pattern",
+   "kind": "adr",
+   "id": "adr:TEO:pattern:inv_head_shoulders:2026-11-05",
+   "label": "TEO",
+   "why": "Cabeza en 9,42 entre hombros en 9,75 y 10,01; cuello en 11,01. Entrada si cierra arriba del cuello.",
+   "ts": "2026-12-16T21:37:26.510647+00:00",
+   "text": "📐 <b>PATRÓN · TEO</b> (ADR)\nHombro-cabeza-hombro invertido rompió el gatillo 11,02. Stop 9,91 · objetivo 12,61 · R:R 1,4.\n<i>Cabeza en 9,42 entre hombros en 9,75 y 10,01; cuello en 11,01. Entrada si cierra arriba del cuello.</i>\nMercado defensivo: el motor no abre compras nuevas.",
+   "asset": "adr:TEO"
+  },
+  {
+   "type": "info",
+   "info": "report",
+   "kind": "adr",
    "id": "report:2026-12-15",
    "label": "Cierre",
    "why": "Informe del cierre",
