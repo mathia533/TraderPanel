@@ -2,6 +2,145 @@
  "events": [
   {
    "type": "info",
+   "info": "report",
+   "kind": "adr",
+   "id": "report:2026-12-17",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-17",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "YPF",
+        6.69
+       ],
+       [
+        "VIST",
+        5.79
+       ],
+       [
+        "TGS",
+        5.74
+       ]
+      ],
+      "down": [
+       [
+        "GLOB",
+        -0.71
+       ]
+      ],
+      "breadth": [
+       15,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "TRAN",
+        11.35
+       ],
+       [
+        "YPFD",
+        6.77
+       ],
+       [
+        "TGSU2",
+        5.03
+       ]
+      ],
+      "down": [
+       [
+        "ALUA",
+        -2.71
+       ],
+       [
+        "METR",
+        -1.34
+       ]
+      ],
+      "breadth": [
+       18,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "LINK",
+        9.95
+       ],
+       [
+        "ETH",
+        9.73
+       ],
+       [
+        "ADA",
+        7.82
+       ]
+      ],
+      "down": [],
+      "breadth": [
+       10,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "TEO",
+      "Doble piso",
+      "alcista"
+     ],
+     [
+      "TEO",
+      "Hombro-cabeza-hombro invertido",
+      "alcista"
+     ],
+     [
+      "TXAR",
+      "Hombro-cabeza-hombro invertido",
+      "alcista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Petróleo y gas",
+      5.982
+     ],
+     "worst": [
+      "Materiales",
+      0.547
+     ]
+    }
+   },
+   "ts": "2026-12-17T21:37:30.943669+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 17/12\n<b>ADRs</b> (15/16 suben): ▲ YPF +6,7 %, VIST +5,8 % · ▼ GLOB −0,7 %\n<b>BYMA</b> (18/20 suben): ▲ TRAN +11,3 %, YPFD +6,8 % · ▼ ALUA −2,7 %, METR −1,3 %\n<b>Cripto</b> (10/10 suben): ▲ LINK +9,9 %, ETH +9,7 % · ▼ —\nSectores BYMA: mejor Petróleo y gas +6,0 %, peor Materiales +0,5 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: TEO (doble piso), TEO (hombro-cabeza-hombro invertido), TXAR (hombro-cabeza-hombro invertido)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
+   "info": "pattern",
+   "kind": "adr",
+   "id": "adr:TEO:pattern:double_bottom:2026-11-05",
+   "label": "TEO",
+   "why": "Dos mínimos en 9,75 y 10,01 con rebote a 11,15. Entrada si cierra arriba de 11,15.",
+   "ts": "2026-12-17T21:37:30.943669+00:00",
+   "text": "📐 <b>PATRÓN · TEO</b> (ADR)\nDoble piso rompió el gatillo 11,15. Stop 9,65 · objetivo 12,55 · R:R 0,9.\n<i>Dos mínimos en 9,75 y 10,01 con rebote a 11,15. Entrada si cierra arriba de 11,15.</i>\nMercado defensivo: el motor no abre compras nuevas.",
+   "asset": "adr:TEO"
+  },
+  {
+   "type": "info",
    "info": "pattern",
    "kind": "byma",
    "id": "byma:TXAR:pattern:inv_head_shoulders:2026-09-15",
