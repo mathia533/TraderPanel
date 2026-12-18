@@ -5421,7 +5421,7 @@
  "intraday": {
   "enabled": true,
   "date": "2026-12-18",
-  "time_ny": "13:37",
+  "time_ny": "13:54",
   "symbols": {
    "YPF": {
     "symbol": "YPF",
@@ -5440,9 +5440,9 @@
     },
     "level": 36.72,
     "last": {
-     "bar_start": "13:30",
-     "close": 36.36,
-     "vs_level_pct": -0.98
+     "bar_start": "13:45",
+     "close": 36.3,
+     "vs_level_pct": -1.15
     },
     "trigger": {
      "time": "11:50 AM",
@@ -5472,10 +5472,10 @@
       "replays": 10000,
       "seed": 19,
       "bars_left": 49,
-      "p_target": 0.4377,
-      "p_stop": 0.5457,
+      "p_target": 0.4378,
+      "p_stop": 0.5456,
       "p_neither": 0.0166,
-      "p_green": 0.4444,
+      "p_green": 0.4445,
       "median_close": 36.65,
       "p5_close": 35.8,
       "p95_close": 37.53,
@@ -5620,19 +5620,19 @@
      "verdict": "En contra: el precio llegó primero al objetivo en el 43,8 % de las simulaciones y al stop en el 54,6 %.",
      "history": {
       "label": "la misma ruptura en las sesiones reales",
-      "fired": 27,
+      "fired": 28,
       "sessions": 57,
       "target": 11,
-      "stop": 9,
+      "stop": 10,
       "neither": 7,
-      "avg_R": 0.067
+      "avg_R": 0.029
      },
      "note": "A simulation built from YPF's own last 57 full sessions. It is not a prediction: earnings, news and halts can do things those sessions never did. Same seed, same numbers."
     },
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 107 minutos (máximo 30)",
+      "la ruptura fue hace 124 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 67.0,
@@ -5669,9 +5669,9 @@
     },
     "level": 31.03,
     "last": {
-     "bar_start": "13:30",
-     "close": 31.88,
-     "vs_level_pct": 2.71
+     "bar_start": "13:45",
+     "close": 31.91,
+     "vs_level_pct": 2.82
     },
     "trigger": {
      "time": "10:15 AM",
@@ -5680,7 +5680,7 @@
      "bar_index": 8,
      "price": 31.07,
      "close": 31.06999969482422,
-     "volume": 19802,
+     "volume": 19899,
      "volume_x": 0.87,
      "pct_over": 0.11
     },
@@ -5779,17 +5779,17 @@
         31.87
        ],
        [
-        30.2,
+        30.19,
         31.01,
         31.92
        ],
        [
         30.16,
-        31.03,
+        31.02,
         31.96
        ],
        [
-        30.14,
+        30.15,
         31.02,
         31.99
        ],
@@ -5819,18 +5819,18 @@
         32.15
        ],
        [
-        30.06,
-        31.07,
+        30.07,
+        31.06,
         32.17
        ],
        [
         30.03,
         31.05,
-        32.2
+        32.19
        ],
        [
         29.99,
-        31.04,
+        31.05,
         32.18
        ],
        [
@@ -5851,32 +5851,32 @@
        [
         29.94,
         31.06,
-        32.27
+        32.28
        ],
        [
         29.93,
         31.06,
-        32.29
-       ],
-       [
-        29.95,
-        31.09,
-        32.33
+        32.3
        ],
        [
         29.95,
         31.1,
+        32.33
+       ],
+       [
+        29.94,
+        31.11,
         32.37
        ],
        [
         29.93,
         31.09,
-        32.38
+        32.39
        ],
        [
         29.92,
         31.1,
-        32.4
+        32.41
        ],
        [
         29.89,
@@ -5884,7 +5884,7 @@
         32.44
        ],
        [
-        29.86,
+        29.85,
         31.07,
         32.43
        ]
@@ -5906,7 +5906,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 202 minutos (máximo 30)",
+      "la ruptura fue hace 219 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 80.0,
@@ -5943,9 +5943,9 @@
     },
     "level": 69.54,
     "last": {
-     "bar_start": "13:30",
-     "close": 70.52,
-     "vs_level_pct": 1.41
+     "bar_start": "13:45",
+     "close": 70.57,
+     "vs_level_pct": 1.49
     },
     "trigger": {
      "time": "10:10 AM",
@@ -5975,7 +5975,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 207 minutos (máximo 30)",
+      "la ruptura fue hace 224 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 35.0,
@@ -6008,13 +6008,13 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 3592
+     "avg_volume": 3609
     },
     "level": 58.69,
     "last": {
-     "bar_start": "13:30",
-     "close": 60.75,
-     "vs_level_pct": 3.51
+     "bar_start": "13:45",
+     "close": 60.54,
+     "vs_level_pct": 3.15
     },
     "trigger": {
      "time": "10:20 AM",
@@ -6023,8 +6023,8 @@
      "bar_index": 9,
      "price": 58.87,
      "close": 58.869998931884766,
-     "volume": 10175,
-     "volume_x": 2.83,
+     "volume": 10089,
+     "volume_x": 2.8,
      "pct_over": 0.31
     },
     "reason": "the 10:15 bar closed above the range high",
@@ -6044,7 +6044,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 197 minutos (máximo 30)",
+      "la ruptura fue hace 214 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 42.0,
@@ -6081,12 +6081,12 @@
     },
     "level": 51.8,
     "last": {
-     "bar_start": "13:30",
-     "close": 50.49,
-     "vs_level_pct": -2.53
+     "bar_start": "13:45",
+     "close": 50.53,
+     "vs_level_pct": -2.46
     },
     "trigger": null,
-    "reason": "last close $50.49 (13:30 bar), $1.31 under the range high $51.80 (-2.53%)"
+    "reason": "last close $50.53 (13:45 bar), $1.27 under the range high $51.80 (-2.46%)"
    },
    "MELI": {
     "symbol": "MELI",
@@ -6105,8 +6105,8 @@
     },
     "level": 1448.24,
     "last": {
-     "bar_start": "13:30",
-     "close": 1457.97,
+     "bar_start": "13:45",
+     "close": 1457.88,
      "vs_level_pct": 0.67
     },
     "trigger": {
@@ -6141,9 +6141,9 @@
       "p_stop": 0.4838,
       "p_neither": 0.0,
       "p_green": 0.5162,
-      "median_close": 1448.05,
+      "median_close": 1448.08,
       "p5_close": 1408.19,
-      "p95_close": 1488.65,
+      "p95_close": 1488.66,
       "avg_R": 0.032,
       "r_at_target": 1.0,
       "pool_sessions": 58,
@@ -6166,7 +6166,7 @@
        ],
        [
         1424.43,
-        1447.06,
+        1447.05,
         1470.9
        ],
        [
@@ -6271,7 +6271,7 @@
        ],
        [
         1407.14,
-        1448.24,
+        1448.27,
         1489.51
        ],
        [
@@ -6297,7 +6297,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 227 minutos (máximo 30)",
+      "la ruptura fue hace 244 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 1.0,
@@ -6334,9 +6334,9 @@
     },
     "level": 23.13,
     "last": {
-     "bar_start": "13:30",
-     "close": 23.37,
-     "vs_level_pct": 1.04
+     "bar_start": "13:45",
+     "close": 23.36,
+     "vs_level_pct": 1.02
     },
     "trigger": {
      "time": "10:10 AM",
@@ -6345,8 +6345,8 @@
      "bar_index": 7,
      "price": 23.21,
      "close": 23.209999084472656,
-     "volume": 355,
-     "volume_x": 0.47,
+     "volume": 345,
+     "volume_x": 0.45,
      "pct_over": 0.35
     },
     "reason": "the 10:05 bar closed above the range high",
@@ -6366,7 +6366,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 207 minutos (máximo 30)",
+      "la ruptura fue hace 224 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 107.0,
@@ -6403,12 +6403,12 @@
     },
     "level": 11.99,
     "last": {
-     "bar_start": "13:30",
-     "close": 11.86,
-     "vs_level_pct": -1.08
+     "bar_start": "13:45",
+     "close": 11.85,
+     "vs_level_pct": -1.13
     },
     "trigger": null,
-    "reason": "last close $11.86 (13:30 bar), $0.13 under the range high $11.99 (-1.08%)"
+    "reason": "last close $11.85 (13:45 bar), $0.14 under the range high $11.99 (-1.13%)"
    },
    "SUPV": {
     "symbol": "SUPV",
@@ -6423,16 +6423,16 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 17724
+     "avg_volume": 17701
     },
     "level": 5.66,
     "last": {
-     "bar_start": "13:30",
-     "close": 5.5,
-     "vs_level_pct": -2.83
+     "bar_start": "13:45",
+     "close": 5.49,
+     "vs_level_pct": -2.92
     },
     "trigger": null,
-    "reason": "last close $5.50 (13:30 bar), $0.16 under the range high $5.66 (-2.83%)"
+    "reason": "last close $5.49 (13:45 bar), $0.16 under the range high $5.66 (-2.92%)"
    },
    "LOMA": {
     "symbol": "LOMA",
@@ -6451,9 +6451,9 @@
     },
     "level": 9.49,
     "last": {
-     "bar_start": "13:30",
+     "bar_start": "13:45",
      "close": 9.69,
-     "vs_level_pct": 2.16
+     "vs_level_pct": 2.11
     },
     "trigger": {
      "time": "10:05 AM",
@@ -6483,7 +6483,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 212 minutos (máximo 30)",
+      "la ruptura fue hace 229 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 261.0,
@@ -6520,9 +6520,9 @@
     },
     "level": 9.76,
     "last": {
-     "bar_start": "13:30",
-     "close": 9.93,
-     "vs_level_pct": 1.74
+     "bar_start": "13:45",
+     "close": 9.89,
+     "vs_level_pct": 1.33
     },
     "trigger": {
      "time": "10:45 AM",
@@ -6552,10 +6552,10 @@
       "replays": 10000,
       "seed": 19,
       "bars_left": 62,
-      "p_target": 0.449,
+      "p_target": 0.4488,
       "p_stop": 0.5138,
-      "p_neither": 0.0372,
-      "p_green": 0.4674,
+      "p_neither": 0.0374,
+      "p_green": 0.4673,
       "median_close": 9.78,
       "p5_close": 9.39,
       "p95_close": 10.19,
@@ -6742,7 +6742,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 172 minutos (máximo 30)",
+      "la ruptura fue hace 189 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 255.0,
@@ -6779,7 +6779,7 @@
     },
     "level": 8.39,
     "last": {
-     "bar_start": "13:30",
+     "bar_start": "13:45",
      "close": 8.58,
      "vs_level_pct": 2.26
     },
@@ -6811,7 +6811,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 192 minutos (máximo 30)",
+      "la ruptura fue hace 209 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 295.0,
@@ -6848,9 +6848,9 @@
     },
     "level": 14.12,
     "last": {
-     "bar_start": "13:30",
-     "close": 14.88,
-     "vs_level_pct": 5.35
+     "bar_start": "13:40",
+     "close": 14.89,
+     "vs_level_pct": 5.42
     },
     "trigger": {
      "time": "10:30 AM",
@@ -6880,7 +6880,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 187 minutos (máximo 30)",
+      "la ruptura fue hace 204 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 175.0,
@@ -6917,12 +6917,12 @@
     },
     "level": 12.0,
     "last": {
-     "bar_start": "13:30",
-     "close": 11.51,
-     "vs_level_pct": -4.08
+     "bar_start": "13:45",
+     "close": 11.52,
+     "vs_level_pct": -3.96
     },
     "trigger": null,
-    "reason": "last close $11.51 (13:30 bar), $0.49 under the range high $12.00 (-4.08%)"
+    "reason": "last close $11.52 (13:45 bar), $0.48 under the range high $12.00 (-3.96%)"
    },
    "IRS": {
     "symbol": "IRS",
@@ -6941,9 +6941,9 @@
     },
     "level": 11.75,
     "last": {
-     "bar_start": "13:30",
-     "close": 11.82,
-     "vs_level_pct": 0.6
+     "bar_start": "13:45",
+     "close": 11.8,
+     "vs_level_pct": 0.43
     },
     "trigger": {
      "time": "9:50 AM",
@@ -6973,7 +6973,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 227 minutos (máximo 30)",
+      "la ruptura fue hace 244 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 210.0,
@@ -7010,9 +7010,9 @@
     },
     "level": 39.81,
     "last": {
-     "bar_start": "13:30",
-     "close": 39.82,
-     "vs_level_pct": 0.02
+     "bar_start": "13:45",
+     "close": 39.81,
+     "vs_level_pct": 0.0
     },
     "trigger": {
      "time": "11:00 AM",
@@ -7021,8 +7021,8 @@
      "bar_index": 17,
      "price": 39.82,
      "close": 39.81999969482422,
-     "volume": 6438,
-     "volume_x": 0.27,
+     "volume": 139572,
+     "volume_x": 5.88,
      "pct_over": 0.03
     },
     "reason": "the 10:55 bar closed above the range high",
@@ -7048,7 +7048,7 @@
       "p_green": 0.537,
       "median_close": 39.81,
       "p5_close": 38.53,
-      "p95_close": 41.15,
+      "p95_close": 41.14,
       "avg_R": 0.074,
       "r_at_target": 1.0,
       "pool_sessions": 52,
@@ -7205,7 +7205,7 @@
         41.1
        ],
        [
-        38.55,
+        38.56,
         39.79,
         41.11
        ]
@@ -7227,7 +7227,7 @@
     "risk": {
      "verdict": "BLOCK",
      "reasons": [
-      "la ruptura fue hace 157 minutos (máximo 30)",
+      "la ruptura fue hace 174 minutos (máximo 30)",
       "el mercado está flojo y el motor no compra (exposure-coach: techo 3 %, priorizar liquidez)"
      ],
      "units": 62.0,
@@ -11251,5 +11251,6 @@
  },
  "errors": {
   "news": "no SEC CIK for ADA-USD; no SEC CIK for AVAX-USD; SEC 8-K for BBAR: HTTP 400 for https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000913059&type=8-K&dateb=&owner=include&count=8&output=atom"
- }
+ },
+ "intraday_at": "2026-12-18T18:54:33.541622+00:00"
 }
