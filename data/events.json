@@ -4,6 +4,176 @@
    "type": "info",
    "info": "report",
    "kind": "adr",
+   "id": "report:2026-12-18",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-18",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "EDN",
+        9.25
+       ],
+       [
+        "GGAL",
+        3.9
+       ],
+       [
+        "BMA",
+        3.61
+       ]
+      ],
+      "down": [
+       [
+        "VIST",
+        -1.81
+       ]
+      ],
+      "breadth": [
+       15,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "EDN",
+        9.99
+       ],
+       [
+        "METR",
+        7.26
+       ],
+       [
+        "TRAN",
+        4.65
+       ]
+      ],
+      "down": [
+       [
+        "ALUA",
+        -2.84
+       ],
+       [
+        "VALO",
+        -1.64
+       ],
+       [
+        "MIRG",
+        -1.17
+       ]
+      ],
+      "breadth": [
+       17,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "ETH",
+        4.53
+       ],
+       [
+        "DOGE",
+        4.37
+       ],
+       [
+        "LINK",
+        3.78
+       ]
+      ],
+      "down": [],
+      "breadth": [
+       10,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "LOMA",
+      "Hombro-cabeza-hombro invertido",
+      "alcista"
+     ],
+     [
+      "TEO",
+      "Doble piso",
+      "alcista"
+     ],
+     [
+      "GLOB",
+      "Hombro-cabeza-hombro invertido",
+      "alcista"
+     ],
+     [
+      "TXAR",
+      "Doble piso",
+      "alcista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Telecomunicaciones",
+      8.389
+     ],
+     "worst": [
+      "Materiales",
+      0.183
+     ]
+    }
+   },
+   "ts": "2026-12-18T21:37:31.931047+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 18/12\n<b>ADRs</b> (15/16 suben): ▲ EDN +9,2 %, GGAL +3,9 % · ▼ VIST −1,8 %\n<b>BYMA</b> (17/20 suben): ▲ EDN +10,0 %, METR +7,3 % · ▼ ALUA −2,8 %, VALO −1,6 %\n<b>Cripto</b> (10/10 suben): ▲ ETH +4,5 %, DOGE +4,4 % · ▼ —\nSectores BYMA: mejor Telecomunicaciones +8,4 %, peor Materiales +0,2 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: LOMA (hombro-cabeza-hombro invertido), TEO (doble piso), GLOB (hombro-cabeza-hombro invertido), TXAR (doble piso)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
+   "info": "weekly",
+   "kind": "adr",
+   "id": "weekly:2026-12-14",
+   "label": "Semana",
+   "why": "Resumen semanal",
+   "ts": "2026-12-18T21:37:31.931047+00:00",
+   "text": "🗓 <b>RESUMEN SEMANAL</b> (desde el 2026-12-14)\nSin operaciones cerradas esta semana.\nProceso: proceso en orden\n• Mantener las reglas actuales y seguir registrando cada resultado.",
+   "asset": "adr:Semana"
+  },
+  {
+   "type": "info",
+   "info": "pattern",
+   "kind": "adr",
+   "id": "adr:GLOB:pattern:inv_head_shoulders:2026-09-09",
+   "label": "GLOB",
+   "why": "Cabeza en 33,00 entre hombros en 35,84 y 34,60; cuello en 39,99. Entrada si cierra arriba del cuello.",
+   "ts": "2026-12-18T21:37:31.931047+00:00",
+   "text": "📐 <b>PATRÓN · GLOB</b> (ADR)\nHombro-cabeza-hombro invertido rompió el gatillo 39,99. Stop 34,25 · objetivo 46,98 · R:R 1,2.\n<i>Cabeza en 33,00 entre hombros en 35,84 y 34,60; cuello en 39,99. Entrada si cierra arriba del cuello.</i>\nMercado defensivo: el motor no abre compras nuevas.",
+   "asset": "adr:GLOB"
+  },
+  {
+   "type": "info",
+   "info": "pattern",
+   "kind": "adr",
+   "id": "adr:LOMA:pattern:inv_head_shoulders:2026-11-05",
+   "label": "LOMA",
+   "why": "Cabeza en 7,76 entre hombros en 8,57 y 8,91; cuello en 9,52. Entrada si cierra arriba del cuello.",
+   "ts": "2026-12-18T21:37:31.931047+00:00",
+   "text": "📐 <b>PATRÓN · LOMA</b> (ADR)\nHombro-cabeza-hombro invertido rompió el gatillo 9,52. Stop 8,82 · objetivo 11,28 · R:R 2,5.\n<i>Cabeza en 7,76 entre hombros en 8,57 y 8,91; cuello en 9,52. Entrada si cierra arriba del cuello.</i>\nMercado defensivo: el motor no abre compras nuevas.",
+   "asset": "adr:LOMA"
+  },
+  {
+   "type": "info",
+   "info": "report",
+   "kind": "adr",
    "id": "report:2026-12-17",
    "label": "Cierre",
    "why": "Informe del cierre",
