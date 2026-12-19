@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T22:37:35.615625+00:00",
+ "generated_at": "2026-12-19T00:31:14.808095+00:00",
  "engine": {
   "version": "2.0",
   "skills": [
@@ -34,10 +34,10 @@
  "markets": {
   "adr": {
    "gate": "restrictive",
-   "why": "exposure-coach: techo 3 %, priorizar liquidez",
+   "why": "exposure-coach: techo 4 %, priorizar liquidez",
    "benchmark": "SPY",
    "exposure": {
-    "ceiling_pct": 3,
+    "ceiling_pct": 4,
     "recommendation": "CASH_PRIORITY",
     "recommendation_es": "priorizar liquidez",
     "bias": "NEUTRAL",
@@ -139,17 +139,17 @@
   }
  },
  "us_market": {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T13:38:10.100152+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T00:31:14.808095+00:00",
   "errors": {},
   "breadth": {
-   "score": 27.6,
+   "score": 25.9,
    "zone": "Weakening",
    "guidance": "40-60%",
    "as_of": null
   },
   "uptrend": {
-   "score": 31.0,
+   "score": 34.4,
    "zone": "Cautious",
    "guidance": "Defensive (30-60%)",
    "warnings": [
@@ -157,8 +157,8 @@
    ]
   },
   "sector": {
-   "phase": "recession",
-   "phase_es": "recesión",
+   "phase": "mid",
+   "phase_es": "mitad de ciclo",
    "confidence": "moderate",
    "leaders": [
     "Healthcare",
@@ -166,39 +166,44 @@
     "Technology"
    ],
    "laggards": [
-    "Utilities",
+    "Basic Materials",
     "Financial",
-    "Basic Materials"
+    "Utilities"
    ],
    "rows": [
     {
      "sector": "Healthcare",
-     "pct": 31.2,
+     "pct": 32.7,
      "trend": "Up"
     },
     {
      "sector": "Communication Services",
-     "pct": 26.7,
-     "trend": "Down"
+     "pct": 29.9,
+     "trend": "Up"
     },
     {
      "sector": "Technology",
-     "pct": 23.1,
+     "pct": 27.0,
      "trend": "Down"
     },
     {
+     "sector": "Energy",
+     "pct": 14.5,
+     "trend": "Up"
+    },
+    {
      "sector": "Industrials",
-     "pct": 10.6,
+     "pct": 13.8,
      "trend": "Down"
     },
     {
      "sector": "Consumer Defensive",
-     "pct": 9.5,
+     "pct": 10.3,
      "trend": "Down"
     },
     {
      "sector": "Consumer Cyclical",
-     "pct": 7.4,
+     "pct": 10.0,
      "trend": "Down"
     },
     {
@@ -207,29 +212,24 @@
      "trend": "Down"
     },
     {
-     "sector": "Energy",
-     "pct": 5.3,
+     "sector": "Basic Materials",
+     "pct": 4.6,
+     "trend": "Down"
+    },
+    {
+     "sector": "Financial",
+     "pct": 4.0,
      "trend": "Down"
     },
     {
      "sector": "Utilities",
      "pct": 2.7,
-     "trend": "Up"
-    },
-    {
-     "sector": "Financial",
-     "pct": 2.7,
-     "trend": "Down"
-    },
-    {
-     "sector": "Basic Materials",
-     "pct": 2.3,
      "trend": "Down"
     }
    ]
   },
   "exposure": {
-   "ceiling_pct": 3,
+   "ceiling_pct": 4,
    "recommendation": "CASH_PRIORITY",
    "recommendation_es": "priorizar liquidez",
    "bias": "NEUTRAL",
@@ -4059,9 +4059,9 @@
    "id": "bitcoin",
    "label": "BTC",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 45677.0,
-   "day_ch": 2.02,
+   "live_date": "2026-12-19",
+   "last": 45793.0,
+   "day_ch": 2.28,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4120,33 +4120,30 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "19 noticias recientes de BTC-USD (temas: analistas, riesgo). La última: «Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade»",
+      "text": "18 noticias recientes de BTC-USD. La última: «Weekly Wrap: Bitcoin Posts Another Losing Week»",
       "items": [
        {
-        "title": "Why Bitcoin Holders May Escape Quantum and AI Risk Without a Protocol Upgrade",
-        "link": "https://unchainedcrypto.com/why-bitcoin-holders-may-escape-quantum-and-ai-risk-without-a-protocol-upgrade/?.tsrc=rss",
-        "time": "2026-12-18T22:15:00+00:00",
-        "tags": [
-         "analyst",
-         "risk"
-        ]
-       },
-       {
-        "title": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
-        "link": "https://finance.yahoo.com/video/bitcoin-paper-losses-top-400-214511206.html?.tsrc=rss",
-        "time": "2026-12-18T21:45:11+00:00",
+        "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
+        "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458?.tsrc=rss",
+        "time": "2026-12-18T23:54:00+00:00",
         "tags": []
        },
        {
-        "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-        "link": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea?.tsrc=rss",
-        "time": "2026-12-18T21:36:02+00:00",
+        "title": "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/bitcoin-is-having-a-brutal-december-what-usually-happens-to-btc-in-january-after-a-december-loss/?.tsrc=rss",
+        "time": "2026-12-18T23:31:31+00:00",
         "tags": []
        },
        {
-        "title": "What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack",
-        "link": "https://unchainedcrypto.com/what-did-openai-and-anthropic-find-why-its-likely-not-a-cube-root-attack/?.tsrc=rss",
-        "time": "2026-12-18T21:30:00+00:00",
+        "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+        "link": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/?.tsrc=rss",
+        "time": "2026-12-18T23:05:01+00:00",
+        "tags": []
+       },
+       {
+        "title": "Prediction: Could XRP Ever Be Worth $20?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-could-xrp-ever-be-worth-20/?.tsrc=rss",
+        "time": "2026-12-18T22:47:48+00:00",
         "tags": []
        }
       ]
@@ -4161,9 +4158,9 @@
    "id": "ethereum",
    "label": "ETH",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 1515.0,
-   "day_ch": 5.53,
+   "live_date": "2026-12-19",
+   "last": 1522.0,
+   "day_ch": 6.05,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4224,30 +4221,30 @@
       "key": "news",
       "name": "Noticias",
       "status": "warn",
-      "text": "20 noticias recientes de ETH-USD (temas: balance). La última: «What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
+      "text": "20 noticias recientes de ETH-USD. La última: «Weekly Wrap: Bitcoin Posts Another Losing Week». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
       "items": [
+       {
+        "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
+        "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458?.tsrc=rss",
+        "time": "2026-12-18T23:54:00+00:00",
+        "tags": []
+       },
+       {
+        "title": "Prediction: Could XRP Ever Be Worth $20?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-could-xrp-ever-be-worth-20/?.tsrc=rss",
+        "time": "2026-12-18T22:47:48+00:00",
+        "tags": []
+       },
+       {
+        "title": "Standard Chartered sees one crypto delivering nearly 100x returns",
+        "link": "https://www.thestreet.com/crypto/markets/standard-chartered-sees-one-crypto-delivering-nearly-100x-returns?.tsrc=rss",
+        "time": "2026-12-18T22:45:00+00:00",
+        "tags": []
+       },
        {
         "title": "What Did OpenAI and Anthropic Find? Why It’s Likely Not a Cube Root Attack",
         "link": "https://unchainedcrypto.com/what-did-openai-and-anthropic-find-why-its-likely-not-a-cube-root-attack/?.tsrc=rss",
         "time": "2026-12-18T21:30:00+00:00",
-        "tags": []
-       },
-       {
-        "title": "Ethereum gets a perfect score from S&P Global",
-        "link": "https://www.thestreet.com/crypto/markets/ethereum-gets-a-perfect-score-from-sp-global?.tsrc=rss",
-        "time": "2026-12-18T19:00:33+00:00",
-        "tags": []
-       },
-       {
-        "title": "BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus",
-        "link": "https://www.ccn.com/news/crypto/blackrock-crypto-chief-high-bar-xrp-etf-32-91-price-in-focus/?.tsrc=rss",
-        "time": "2026-12-18T16:27:16+00:00",
-        "tags": []
-       },
-       {
-        "title": "Ethereum Reclaims Second Place but Selling Pressure Caps Recovery: Analyst",
-        "link": "https://www.cryptoprowl.com/releases/ethereum-reclaims-second-place-but-selling-pressure-caps-recovery-analyst-8452?.tsrc=rss",
-        "time": "2026-12-18T16:10:00+00:00",
         "tags": []
        }
       ]
@@ -4262,9 +4259,9 @@
    "id": "solana",
    "label": "SOL",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 57.72,
-   "day_ch": 3.09,
+   "live_date": "2026-12-19",
+   "last": 58.66,
+   "day_ch": 4.77,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4324,8 +4321,14 @@
       "key": "news",
       "name": "Noticias",
       "status": "warn",
-      "text": "19 noticias recientes de SOL-USD (temas: balance, legal). La última: «Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
+      "text": "20 noticias recientes de SOL-USD (temas: balance, legal). La última: «Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
       "items": [
+       {
+        "title": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
+        "link": "https://www.fool.com/investing/2026/12/18/is-solana-ahead-in-the-quantum-race-its-co-founder-just-shared-a-timeline/?.tsrc=rss",
+        "time": "2026-12-18T22:55:02+00:00",
+        "tags": []
+       },
        {
         "title": "Gemini Predicts Solana, Cardano and Stellar Prices if Bitcoin Hits Its 2022 Low",
         "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/gemini-predicts-solana-cardano-and-stellar-prices-if-bitcoin-hits-its-2022-low/?.tsrc=rss",
@@ -4347,12 +4350,6 @@
         "tags": [
          "legal"
         ]
-       },
-       {
-        "title": "Broadridge and Superstate partner on tokenised share proxy voting",
-        "link": "https://thepaypers.com/crypto-web3-and-cbdc/news/broadridge-and-superstate-partner-on-tokenised-share-proxy-voting?.tsrc=rss",
-        "time": "2026-12-18T12:11:24+00:00",
-        "tags": []
        }
       ]
      },
@@ -4447,9 +4444,9 @@
    "id": "binancecoin",
    "label": "BNB",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 442.84,
-   "day_ch": 1.85,
+   "live_date": "2026-12-19",
+   "last": 444.47,
+   "day_ch": 2.22,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4611,9 +4608,9 @@
    "id": "ripple",
    "label": "XRP",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 0.7698,
-   "day_ch": 1.15,
+   "live_date": "2026-12-19",
+   "last": 0.7741,
+   "day_ch": 1.71,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4672,8 +4669,20 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "12 noticias recientes de XRP-USD. La última: «BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus»",
+      "text": "13 noticias recientes de XRP-USD. La última: «Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030?»",
       "items": [
+       {
+        "title": "Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-what-could-100-a-month-in-xrp-chainlink-or-litecoin-be-worth-by-2030/?.tsrc=rss",
+        "time": "2026-12-19T00:18:45+00:00",
+        "tags": []
+       },
+       {
+        "title": "Prediction: Could XRP Ever Be Worth $20?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-could-xrp-ever-be-worth-20/?.tsrc=rss",
+        "time": "2026-12-18T22:47:48+00:00",
+        "tags": []
+       },
        {
         "title": "BlackRock Crypto Chief Sets ‘High Bar’ for XRP ETF as $32.91 Price Back In Focus",
         "link": "https://www.ccn.com/news/crypto/blackrock-crypto-chief-high-bar-xrp-etf-32-91-price-in-focus/?.tsrc=rss",
@@ -4684,18 +4693,6 @@
         "title": "Ripple’s David Schwartz Says Freezing XRP Would Hurt Its Value as Trader Maps $27",
         "link": "https://www.ccn.com/news/crypto/ripples-david-schwartz-freezing-xrp-hurt-value-trader-maps-27/?.tsrc=rss",
         "time": "2026-12-18T11:57:59+00:00",
-        "tags": []
-       },
-       {
-        "title": "Can Buying XRP Make You a Millionaire One Day?",
-        "link": "https://www.fool.com/investing/2026/12/18/can-buying-xrp-make-you-a-millionaire-one-day/?.tsrc=rss",
-        "time": "2026-12-18T10:20:02+00:00",
-        "tags": []
-       },
-       {
-        "title": "Coinbase Global vs. Mastercard: Which Financal Stock Has a Better Revenue Trend?",
-        "link": "https://www.fool.com/coverage/charts/2026/12/17/coinbase-global-vs-mastercard-which-financal-stock-has-a-better-revenue-trend/?.tsrc=rss",
-        "time": "2026-12-17T22:20:02+00:00",
         "tags": []
        }
       ]
@@ -4710,9 +4707,9 @@
    "id": "cardano",
    "label": "ADA",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 0.13032,
-   "day_ch": 2.7,
+   "live_date": "2026-12-19",
+   "last": 0.13236,
+   "day_ch": 4.31,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4877,9 +4874,9 @@
    "id": "dogecoin",
    "label": "DOGE",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 0.04784,
-   "day_ch": 5.03,
+   "live_date": "2026-12-19",
+   "last": 0.04815,
+   "day_ch": 5.71,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -4950,9 +4947,9 @@
    "id": "chainlink",
    "label": "LINK",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 7.79,
-   "day_ch": 4.68,
+   "live_date": "2026-12-19",
+   "last": 7.9,
+   "day_ch": 6.13,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -5008,8 +5005,14 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "1 noticias recientes de LINK-USD. La última: «Why Is the Chainlink (LINK) Price Up This Week? 3 Announcements May Explain It»",
+      "text": "2 noticias recientes de LINK-USD. La última: «Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030?»",
       "items": [
+       {
+        "title": "Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030?",
+        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-what-could-100-a-month-in-xrp-chainlink-or-litecoin-be-worth-by-2030/?.tsrc=rss",
+        "time": "2026-12-19T00:18:45+00:00",
+        "tags": []
+       },
        {
         "title": "Why Is the Chainlink (LINK) Price Up This Week? 3 Announcements May Explain It",
         "link": "https://beincrypto.com/why-chainlink-price-up-this-week/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
@@ -5109,9 +5112,9 @@
    "id": "avalanche-2",
    "label": "AVAX",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 6.04,
-   "day_ch": 2.26,
+   "live_date": "2026-12-19",
+   "last": 6.07,
+   "day_ch": 2.89,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -5263,9 +5266,9 @@
    "id": "tron",
    "label": "TRX",
    "date": "2026-12-17",
-   "live_date": "2026-12-18",
-   "last": 0.281123,
-   "day_ch": 1.02,
+   "live_date": "2026-12-19",
+   "last": 0.280817,
+   "day_ch": 0.91,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
@@ -7356,6 +7359,116 @@
  },
  "news": [
   {
+   "ticker": "LINK-USD",
+   "touches": [
+    "LINK-USD",
+    "XRP-USD"
+   ],
+   "title": "Prediction: What Could $100 a Month in XRP, Chainlink or Litecoin Be Worth by 2030?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-what-could-100-a-month-in-xrp-chainlink-or-litecoin-be-worth-by-2030/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-19T00:18:45+00:00",
+   "tags": [],
+   "new": true,
+   "id": "d20120f882144558",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
+   "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-18T23:54:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "98ba700d18280400",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin Is Having a Brutal December. What Usually Happens to BTC in January After a December Loss?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/bitcoin-is-having-a-brutal-december-what-usually-happens-to-btc-in-january-after-a-december-loss/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-18T23:31:31+00:00",
+   "tags": [],
+   "new": true,
+   "id": "3b4b2db83dbfa30a",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin Crashes Because AI Exposed This Major Flaw, Assessing Portfolio “Dogs,” and Lasting Lessons from Warren Buffett",
+   "link": "https://www.fool.com/investing/2026/12/18/bitcoin-crashes-because-ai-exposed-this-major-flaw-assessing-portfolio-dogs-and-lasting-lessons-from-warren-buffett/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-18T23:05:01+00:00",
+   "tags": [],
+   "new": true,
+   "id": "bd69e0b0a346f1c8",
+   "form": null
+  },
+  {
+   "ticker": "SOL-USD",
+   "touches": [
+    "SOL-USD"
+   ],
+   "title": "Is Solana Ahead in the Quantum Race? Its Co-Founder Just Shared a Timeline.",
+   "link": "https://www.fool.com/investing/2026/12/18/is-solana-ahead-in-the-quantum-race-its-co-founder-just-shared-a-timeline/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-18T22:55:02+00:00",
+   "tags": [],
+   "new": true,
+   "id": "76eac69328f38527",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD",
+    "ETH-USD",
+    "XRP-USD"
+   ],
+   "title": "Prediction: Could XRP Ever Be Worth $20?",
+   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/18/prediction-could-xrp-ever-be-worth-20/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-18T22:47:48+00:00",
+   "tags": [],
+   "new": true,
+   "id": "3ea24d6809c06ce8",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD",
+    "ETH-USD"
+   ],
+   "title": "Standard Chartered sees one crypto delivering nearly 100x returns",
+   "link": "https://www.thestreet.com/crypto/markets/standard-chartered-sees-one-crypto-delivering-nearly-100x-returns?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-18T22:45:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "9127d970c8666e95",
+   "form": null
+  },
+  {
    "ticker": "BTC-USD",
    "touches": [
     "BTC-USD"
@@ -7369,7 +7482,7 @@
     "analyst",
     "risk"
    ],
-   "new": true,
+   "new": false,
    "id": "cd43a2310eecc08f",
    "form": null
   },
@@ -7384,7 +7497,7 @@
    "kind": "headline",
    "time": "2026-12-18T21:45:11+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "1f65df865c0c3f2b",
    "form": null
   },
@@ -7399,7 +7512,7 @@
    "kind": "headline",
    "time": "2026-12-18T21:36:02+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "7ab91bc5a80a667c",
    "form": null
   },
@@ -7415,7 +7528,7 @@
    "kind": "headline",
    "time": "2026-12-18T21:30:00+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "37cef6301d8c85ff",
    "form": null
   },
@@ -7571,98 +7684,6 @@
    "tags": [],
    "new": false,
    "id": "d580ab39a886c4a8",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Sector Update: Financial Stocks Advance Friday Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-advance-friday-185708760.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-18T18:57:08+00:00",
-   "tags": [],
-   "new": false,
-   "id": "58833949035fc1d0",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin developers unveil \"Waystone\" quantum defense plan",
-   "link": "http://videos.coindesk.com/previews/M8DWB3fl?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-18T18:24:09+00:00",
-   "tags": [],
-   "new": false,
-   "id": "13d8a97fb6d25243",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin developer revises quantum defense, new plan dubbed Waystone",
-   "link": "https://finance.yahoo.com/video/bitcoin-developer-revises-quantum-defense-180000472.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-18T18:00:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "aa58483e14201855",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Your broker could hold Bitcoin, but not protect it like stocks",
-   "link": "https://www.thestreet.com/crypto/policy/your-broker-could-hold-bitcoin-but-not-protect-it-like-stocks?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-18T18:00:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "f682c2989a353b4b",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
-   "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-18T17:52:03+00:00",
-   "tags": [
-    "risk"
-   ],
-   "new": false,
-   "id": "0de78c0ed823e981",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Robinhood Wants AI Chatbots to Pick Up the Slack From Crypto",
-   "link": "https://finance.yahoo.com/m/ce16cd93-b9d0-3994-aabd-de0206fd7063/robinhood-wants-ai-chatbots.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-18T17:35:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "ca47acc3e1ba2f5d",
    "form": null
   },
   {
@@ -8220,9 +8241,8 @@
    "form": null
   },
   {
-   "ticker": "ETH-USD",
+   "ticker": "SOL-USD",
    "touches": [
-    "ETH-USD",
     "SOL-USD"
    ],
    "title": "The SEC Just Blessed DeFi Lending—Without Writing a Rule",
@@ -8236,9 +8256,8 @@
    "form": null
   },
   {
-   "ticker": "ETH-USD",
+   "ticker": "SOL-USD",
    "touches": [
-    "ETH-USD",
     "SOL-USD"
    ],
    "title": "S&P Ranks Ethereum the Lowest-Risk Chain for Onchain Vaults",
@@ -8279,22 +8298,6 @@
    "tags": [],
    "new": false,
    "id": "8be32852b6926697",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD",
-    "SOL-USD"
-   ],
-   "title": "Ethereum Tops S&P Blockchain Risk Test as 2 Key Networks Fall Behind",
-   "link": "https://beincrypto.com/ethereum-blockchain-risk-score-sp-global-test/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-17T17:11:35+00:00",
-   "tags": [],
-   "new": false,
-   "id": "cb40d949523b0651",
    "form": null
   }
  ],
