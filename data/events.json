@@ -2,6 +2,151 @@
  "events": [
   {
    "type": "info",
+   "info": "report",
+   "kind": "adr",
+   "id": "report:2026-12-23",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-23",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "CEPU",
+        4.85
+       ],
+       [
+        "TEO",
+        4.36
+       ],
+       [
+        "MELI",
+        1.92
+       ]
+      ],
+      "down": [
+       [
+        "LOMA",
+        -2.41
+       ],
+       [
+        "SUPV",
+        -2.09
+       ],
+       [
+        "BMA",
+        -1.88
+       ]
+      ],
+      "breadth": [
+       9,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "TRAN",
+        9.98
+       ],
+       [
+        "CRES",
+        3.44
+       ],
+       [
+        "TECO2",
+        2.68
+       ]
+      ],
+      "down": [
+       [
+        "SUPV",
+        -3.8
+       ],
+       [
+        "METR",
+        -3.06
+       ],
+       [
+        "BBAR",
+        -3.01
+       ]
+      ],
+      "breadth": [
+       7,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [
+       [
+        "TRX",
+        0.29
+       ]
+      ],
+      "down": [
+       [
+        "DOGE",
+        -3.43
+       ],
+       [
+        "SOL",
+        -2.86
+       ],
+       [
+        "LINK",
+        -2.85
+       ]
+      ],
+      "breadth": [
+       1,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "GLOB",
+      "Hombro-cabeza-hombro invertido",
+      "alcista"
+     ],
+     [
+      "ALUA",
+      "Doble piso",
+      "alcista"
+     ],
+     [
+      "DOGE",
+      "Doble piso",
+      "alcista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Electricidad y gas",
+      4.988
+     ],
+     "worst": [
+      "Petróleo y gas",
+      -2.136
+     ]
+    }
+   },
+   "ts": "2026-12-23T21:37:22.642585+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 23/12\n<b>ADRs</b> (9/16 suben): ▲ CEPU +4,8 %, TEO +4,4 % · ▼ LOMA −2,4 %, SUPV −2,1 %\n<b>BYMA</b> (7/20 suben): ▲ TRAN +10,0 %, CRES +3,4 % · ▼ SUPV −3,8 %, METR −3,1 %\n<b>Cripto</b> (1/10 suben): ▲ TRX +0,3 % · ▼ DOGE −3,4 %, SOL −2,9 %\nSectores BYMA: mejor Electricidad y gas +5,0 %, peor Petróleo y gas −2,1 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: GLOB (hombro-cabeza-hombro invertido), ALUA (doble piso), DOGE (doble piso)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
    "info": "pattern",
    "kind": "cripto",
    "id": "cripto:dogecoin:pattern:double_bottom:2026-12-05",
