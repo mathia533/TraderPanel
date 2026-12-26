@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T04:17:26.124861+00:00",
+ "generated_at": "2026-12-26T08:17:50.729906+00:00",
  "engine": {
   "version": "2.0",
   "skills": [
@@ -689,18 +689,12 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "2 noticias recientes de MELI. La última: «MercadoLibre Is Down 22.5% in 2026. Brazil’s New 5% Digital Tax Lands in April»",
+      "text": "1 noticias recientes de MELI. La última: «MercadoLibre Is Down 22.5% in 2026. Brazil’s New 5% Digital Tax Lands in April»",
       "items": [
        {
         "title": "MercadoLibre Is Down 22.5% in 2026. Brazil’s New 5% Digital Tax Lands in April",
         "link": "https://www.tikr.com/blog/mercadolibre-is-down-22-5-in-2026-brazils-new-5-digital-tax-lands-in-april?ref=yahoofinance&tlnk=yf-261225-249rwfhm&.tsrc=rss",
         "time": "2026-12-25T11:19:05+00:00",
-        "tags": []
-       },
-       {
-        "title": "Is Now the Time to Buy MercadoLibre Stock?",
-        "link": "https://www.fool.com/investing/2026/12/24/is-now-the-time-to-buy-mercadolibre-stock/?.tsrc=rss",
-        "time": "2026-12-24T17:46:02+00:00",
         "tags": []
        }
       ]
@@ -3257,17 +3251,17 @@
    "kind": "cripto",
    "id": "bitcoin",
    "label": "BTC",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 48851.0,
-   "day_ch": -0.68,
+   "last": 49166.0,
+   "day_ch": -1.38,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 57126.0,
-   "sma200": 68512.0,
+   "sma50": 56605.0,
+   "sma200": 68445.0,
    "vcp": {
     "rating": "No VCP",
     "score": 30.1,
@@ -3275,7 +3269,7 @@
     "pattern": "Damaged",
     "pivot": 87146.35,
     "stop": 79533.54,
-    "distance_pct": -43.56,
+    "distance_pct": -42.79,
     "contractions": 2,
     "trend_score": 14.3,
     "rs_score": 60,
@@ -3283,34 +3277,33 @@
     "error": null
    },
    "burst": {
-    "state": "MANUAL_REVIEW_ONLY",
-    "rating": "B",
-    "score": 71,
-    "trigger": "4pct_breakout",
+    "state": "REJECTED",
+    "rating": "Reject",
+    "score": 38,
+    "trigger": "dollar_breakout",
     "tags": [
-     "4pct_breakout",
      "dollar_breakout",
      "9m_volume"
     ],
-    "day_gain_pct": 4.66,
-    "volume_ratio_20d": 1.0,
+    "day_gain_pct": 1.36,
+    "volume_ratio_20d": 0.85,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 47.4
+    "rsi": 49.1
    },
    "news_ticker": "BTC-USD",
    "pipeline": {
-    "setup": "burst",
-    "verdict": "WATCH",
+    "setup": null,
+    "verdict": null,
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 47,4)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 49,1)"
      },
      {
       "key": "news",
@@ -3343,87 +3336,6 @@
         "tags": []
        }
       ]
-     },
-     {
-      "key": "plan",
-      "name": "Plan",
-      "status": "ok",
-      "text": "Si el precio llega a US$ 49.188, compra. Después vende con pérdida si baja a US$ 46.879 (stop) o con ganancia si sube a US$ 53.804 (objetivo)",
-      "plan": {
-       "entry": 49187.5,
-       "stop": 46879.44,
-       "target": 53803.619999999995
-      }
-     },
-     {
-      "key": "timemachine",
-      "name": "Time Machine",
-      "status": "block",
-      "text": "Muy en contra: el precio llegó primero al objetivo en el 6,9 % de las simulaciones y al stop en el 37,3 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 16 de cada 100 (contando solo las que tocaron uno de los dos). El 56 % no tocó ninguno en 5 ruedas: ahí cuenta dónde termina el precio (resultado medio de todas: -0,09 veces lo arriesgado). En el pasado esta señal (ruptura del máximo de 20 días) apareció 18 veces en este activo: 2 llegaron al objetivo, 2 al stop y 14 a ninguno (resultado medio -0,06 veces lo arriesgado).",
-      "data": {
-       "ok": true,
-       "kind": "diario",
-       "mc": {
-        "replays": 5000,
-        "seed": 19,
-        "bars_left": 5,
-        "p_target": 0.069,
-        "p_stop": 0.373,
-        "p_neither": 0.558,
-        "p_green": 0.4164,
-        "median_close": 48863.93,
-        "p5_close": 44200.13,
-        "p95_close": 53226.45,
-        "avg_R": -0.085,
-        "r_at_target": 2.0,
-        "pool_sessions": 250,
-        "until": "5 ruedas",
-        "fan": [
-         [
-          49187.5,
-          49187.5,
-          49187.5
-         ],
-         [
-          47444.16,
-          49185.2,
-          51104.42
-         ],
-         [
-          46363.57,
-          49111.21,
-          52074.95
-         ],
-         [
-          45641.29,
-          49061.32,
-          52426.62
-         ],
-         [
-          44837.93,
-          49019.44,
-          52738.77
-         ],
-         [
-          44018.08,
-          48914.3,
-          53258.74
-         ]
-        ]
-       },
-       "lean": "stop_strong",
-       "verdict": "Muy en contra: el precio llegó primero al objetivo en el 6,9 % de las simulaciones y al stop en el 37,3 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 16 de cada 100 (contando solo las que tocaron uno de los dos). El 56 % no tocó ninguno en 5 ruedas: ahí cuenta dónde termina el precio (resultado medio de todas: -0,09 veces lo arriesgado).",
-       "history": {
-        "tag": "breakout_20d",
-        "label": "ruptura del máximo de 20 días",
-        "fired": 18,
-        "target": 2,
-        "stop": 2,
-        "neither": 14,
-        "avg_R": -0.06
-       },
-       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
-      }
      }
     ]
    },
@@ -3434,25 +3346,25 @@
    "kind": "cripto",
    "id": "ethereum",
    "label": "ETH",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 1557.0,
-   "day_ch": -0.17,
+   "last": 1567.0,
+   "day_ch": -1.33,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 1676.0,
-   "sma200": 2036.0,
+   "sma50": 1663.0,
+   "sma200": 2035.0,
    "vcp": {
     "rating": "No VCP",
-    "score": 24.1,
+    "score": 26.1,
     "state": "Invalid",
     "pattern": "Damaged",
     "pivot": 2773.52,
     "stop": 2382.09,
-    "distance_pct": -43.75,
+    "distance_pct": -42.75,
     "contractions": 1,
     "trend_score": 28.6,
     "rs_score": 60,
@@ -3462,20 +3374,24 @@
    "burst": {
     "state": "REJECTED",
     "rating": "Reject",
-    "score": 45,
+    "score": 38,
     "trigger": "dollar_breakout",
     "tags": [
      "dollar_breakout",
      "9m_volume"
     ],
-    "day_gain_pct": 2.35,
-    "volume_ratio_20d": 0.92,
+    "day_gain_pct": 1.78,
+    "volume_ratio_20d": 0.79,
     "error": null
    },
    "scanner": {
-    "tags": [],
-    "labels": [],
-    "rsi": 51.0
+    "tags": [
+     "breakout_20d"
+    ],
+    "labels": [
+     "ruptura del máximo de 20 días"
+    ],
+    "rsi": 53.3
    },
    "news_ticker": "ETH-USD",
    "pipeline": {
@@ -3485,14 +3401,14 @@
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 51)"
+      "status": "ok",
+      "text": "Ruptura del máximo de 20 días · RSI 53,3"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "19 noticias recientes de ETH-USD (temas: analistas, riesgo, suspensión). La última: «Is ‘Cryptography War Mode’ the Wrong Way to Warn Crypto Users About AI Attacks?»",
+      "text": "17 noticias recientes de ETH-USD (temas: analistas, riesgo, suspensión). La última: «Is ‘Cryptography War Mode’ the Wrong Way to Warn Crypto Users About AI Attacks?»",
       "items": [
        {
         "title": "Is ‘Cryptography War Mode’ the Wrong Way to Warn Crypto Users About AI Attacks?",
@@ -3533,17 +3449,17 @@
    "kind": "cripto",
    "id": "solana",
    "label": "SOL",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 59.66,
-   "day_ch": -2.61,
+   "last": 59.86,
+   "day_ch": -2.45,
    "source": "yahoo",
    "degraded": false,
-   "score": 30,
+   "score": 21,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 68.35,
-   "sma200": 84.99,
+   "sma50": 67.8,
+   "sma200": 84.96,
    "vcp": {
     "rating": "No VCP",
     "score": 20.6,
@@ -3551,7 +3467,7 @@
     "pattern": "Damaged",
     "pivot": 123.48,
     "stop": 104.78,
-    "distance_pct": -50.39,
+    "distance_pct": -50.31,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 60,
@@ -3561,20 +3477,19 @@
    "burst": {
     "state": "REJECTED",
     "rating": "Reject",
-    "score": 48,
-    "trigger": "dollar_breakout",
+    "score": 0,
+    "trigger": "9m_volume",
     "tags": [
-     "dollar_breakout",
      "9m_volume"
     ],
-    "day_gain_pct": 3.57,
-    "volume_ratio_20d": 0.84,
+    "day_gain_pct": 0.17,
+    "volume_ratio_20d": 0.66,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 48.1
+    "rsi": 48.3
    },
    "news_ticker": "SOL-USD",
    "pipeline": {
@@ -3585,13 +3500,13 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 48,1)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 48,3)"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "4 noticias recientes de SOL-USD (temas: riesgo). La última: «Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto»",
+      "text": "2 noticias recientes de SOL-USD (temas: riesgo). La última: «Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto»",
       "items": [
        {
         "title": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
@@ -3606,18 +3521,6 @@
         "tags": [
          "risk"
         ]
-       },
-       {
-        "title": "SOL Strategies Sells 35% of its Solana Holdings to Repay Debt",
-        "link": "https://www.cryptoprowl.com/releases/sol-strategies-sells-35-of-its-solana-holdings-to-repay-debt-8537?.tsrc=rss",
-        "time": "2026-12-24T17:08:00+00:00",
-        "tags": []
-       },
-       {
-        "title": "Before the bell: Crypto turns green just in time for Christmas",
-        "link": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas?.tsrc=rss",
-        "time": "2026-12-24T16:41:38+00:00",
-        "tags": []
        }
       ]
      }
@@ -3648,8 +3551,8 @@
        53.0034
       ],
       [
-       "2026-12-24",
-       61.2576
+       "2026-12-25",
+       61.3613
       ]
      ],
      "why": "Dos mínimos en 53,33 y 53,00 con rebote a 63,20. Entrada si cierra arriba de 63,20."
@@ -3660,17 +3563,17 @@
    "kind": "cripto",
    "id": "binancecoin",
    "label": "BNB",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 459.36,
-   "day_ch": -0.87,
+   "last": 464.72,
+   "day_ch": -0.62,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 533.63,
-   "sma200": 629.22,
+   "sma50": 529.22,
+   "sma200": 628.55,
    "vcp": {
     "rating": "No VCP",
     "score": 20.6,
@@ -3678,7 +3581,7 @@
     "pattern": "Damaged",
     "pivot": 784.63,
     "stop": 743.24,
-    "distance_pct": -40.94,
+    "distance_pct": -40.4,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 60,
@@ -3686,16 +3589,16 @@
     "error": null
    },
    "burst": {
-    "state": "WATCH_ONLY",
-    "rating": "Watch",
-    "score": 66,
+    "state": "REJECTED",
+    "rating": "Reject",
+    "score": 49,
     "trigger": "dollar_breakout",
     "tags": [
      "dollar_breakout",
      "9m_volume"
     ],
-    "day_gain_pct": 2.18,
-    "volume_ratio_20d": 0.81,
+    "day_gain_pct": 0.92,
+    "volume_ratio_20d": 0.77,
     "error": null
    },
    "scanner": {
@@ -3705,113 +3608,24 @@
     "labels": [
      "ruptura del máximo de 20 días"
     ],
-    "rsi": 45.1
+    "rsi": 46.7
    },
    "news_ticker": "BNB-USD",
    "pipeline": {
-    "setup": "burst",
-    "verdict": "WATCH",
+    "setup": null,
+    "verdict": null,
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
       "status": "ok",
-      "text": "Ruptura del máximo de 20 días · RSI 45,1"
+      "text": "Ruptura del máximo de 20 días · RSI 46,7"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "1 noticias recientes de BNB-USD. La última: «Before the bell: Crypto turns green just in time for Christmas»",
-      "items": [
-       {
-        "title": "Before the bell: Crypto turns green just in time for Christmas",
-        "link": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas?.tsrc=rss",
-        "time": "2026-12-24T16:41:38+00:00",
-        "tags": []
-       }
-      ]
-     },
-     {
-      "key": "plan",
-      "name": "Plan",
-      "status": "ok",
-      "text": "Si el precio llega a US$ 463,37, compra. Después vende con pérdida si baja a US$ 451,89 (stop) o con ganancia si sube a US$ 486,33 (objetivo)",
-      "plan": {
-       "entry": 463.37,
-       "stop": 451.89,
-       "target": 486.33000000000004
-      }
-     },
-     {
-      "key": "timemachine",
-      "name": "Time Machine",
-      "status": "ok",
-      "text": "Parejo: el precio llegó primero al objetivo en el 23,1 % de las simulaciones y al stop en el 57,4 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 29 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 27 veces en este activo: 6 llegaron al objetivo, 12 al stop y 9 a ninguno (resultado medio 0,17 veces lo arriesgado).",
-      "data": {
-       "ok": true,
-       "kind": "diario",
-       "mc": {
-        "replays": 5000,
-        "seed": 19,
-        "bars_left": 5,
-        "p_target": 0.2306,
-        "p_stop": 0.5742,
-        "p_neither": 0.1952,
-        "p_green": 0.3782,
-        "median_close": 462.57,
-        "p5_close": 419.67,
-        "p95_close": 501.26,
-        "avg_R": -0.019,
-        "r_at_target": 2.0,
-        "pool_sessions": 250,
-        "until": "5 ruedas",
-        "fan": [
-         [
-          463.37,
-          463.37,
-          463.37
-         ],
-         [
-          445.68,
-          463.57,
-          478.28
-         ],
-         [
-          435.4,
-          463.11,
-          485.93
-         ],
-         [
-          429.85,
-          463.02,
-          494.31
-         ],
-         [
-          423.66,
-          462.6,
-          498.73
-         ],
-         [
-          417.99,
-          462.49,
-          502.43
-         ]
-        ]
-       },
-       "lean": "even",
-       "verdict": "Parejo: el precio llegó primero al objetivo en el 23,1 % de las simulaciones y al stop en el 57,4 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 29 de cada 100 (contando solo las que tocaron uno de los dos).",
-       "history": {
-        "tag": "breakout_20d",
-        "label": "ruptura del máximo de 20 días",
-        "fired": 27,
-        "target": 6,
-        "stop": 12,
-        "neither": 9,
-        "avg_R": 0.17
-       },
-       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
-      }
+      "text": "No hubo noticias de BNB-USD en las últimas horas: nada en contra"
      }
     ]
    },
@@ -3840,8 +3654,8 @@
        415.9705
       ],
       [
-       "2026-12-24",
-       463.3741
+       "2026-12-25",
+       467.6403
       ]
      ],
      "why": "Dos mínimos en 407,59 y 415,97 con rebote a 467,94. Entrada si cierra arriba de 467,94."
@@ -3852,25 +3666,25 @@
    "kind": "cripto",
    "id": "ripple",
    "label": "XRP",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 0.8007,
-   "day_ch": -1.42,
+   "last": 0.805,
+   "day_ch": -1.69,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 0.897241,
-   "sma200": 1.156984,
+   "sma50": 0.889498,
+   "sma200": 1.155237,
    "vcp": {
     "rating": "No VCP",
-    "score": 38.6,
+    "score": 32.6,
     "state": "Invalid",
     "pattern": "Damaged",
     "pivot": 0.8013989925384521,
     "stop": null,
-    "distance_pct": 1.35,
+    "distance_pct": 2.18,
     "contractions": 0,
     "trend_score": 14.3,
     "rs_score": 50,
@@ -3878,39 +3692,42 @@
     "error": null
    },
    "burst": {
-    "state": "MANUAL_REVIEW_ONLY",
-    "rating": "B",
-    "score": 73,
-    "trigger": "4pct_breakout",
+    "state": "REJECTED",
+    "rating": "Reject",
+    "score": 0,
+    "trigger": "9m_volume",
     "tags": [
-     "4pct_breakout",
      "9m_volume"
     ],
-    "day_gain_pct": 4.86,
-    "volume_ratio_20d": 1.43,
+    "day_gain_pct": 0.82,
+    "volume_ratio_20d": 0.75,
     "error": null
    },
    "scanner": {
-    "tags": [],
-    "labels": [],
-    "rsi": 48.6
+    "tags": [
+     "breakout_20d"
+    ],
+    "labels": [
+     "ruptura del máximo de 20 días"
+    ],
+    "rsi": 49.8
    },
    "news_ticker": "XRP-USD",
    "pipeline": {
-    "setup": "burst",
-    "verdict": "WATCH",
+    "setup": null,
+    "verdict": null,
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 48,6)"
+      "status": "ok",
+      "text": "Ruptura del máximo de 20 días · RSI 49,8"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "11 noticias recientes de XRP-USD (temas: analistas). La última: «Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027?»",
+      "text": "7 noticias recientes de XRP-USD (temas: analistas). La última: «Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027?»",
       "items": [
        {
         "title": "Prediction: What Could XRP and Stellar (XLM) Be Worth at the End of 2027?",
@@ -3939,87 +3756,6 @@
         "tags": []
        }
       ]
-     },
-     {
-      "key": "plan",
-      "name": "Plan",
-      "status": "ok",
-      "text": "Si el precio llega a US$ 0,8100, compra. Después vende con pérdida si baja a US$ 0,7700 (stop) o con ganancia si sube a US$ 0,8900 (objetivo)",
-      "plan": {
-       "entry": 0.81,
-       "stop": 0.77,
-       "target": 0.8900000000000001
-      }
-     },
-     {
-      "key": "timemachine",
-      "name": "Time Machine",
-      "status": "warn",
-      "text": "En contra: el precio llegó primero al objetivo en el 15,1 % de las simulaciones y al stop en el 44,4 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 25 de cada 100 (contando solo las que tocaron uno de los dos). El 41 % no tocó ninguno en 5 ruedas: ahí cuenta dónde termina el precio (resultado medio de todas: -0,05 veces lo arriesgado). En el pasado esta señal (ruptura del máximo de 20 días) apareció 10 veces en este activo: 3 llegaron al objetivo, 6 al stop y 1 a ninguno (resultado medio -0,05 veces lo arriesgado).",
-      "data": {
-       "ok": true,
-       "kind": "diario",
-       "mc": {
-        "replays": 5000,
-        "seed": 19,
-        "bars_left": 5,
-        "p_target": 0.1512,
-        "p_stop": 0.4436,
-        "p_neither": 0.4052,
-        "p_green": 0.3974,
-        "median_close": 0.8,
-        "p5_close": 0.71,
-        "p95_close": 0.9,
-        "avg_R": -0.046,
-        "r_at_target": 2.0,
-        "pool_sessions": 250,
-        "until": "5 ruedas",
-        "fan": [
-         [
-          0.81,
-          0.81,
-          0.81
-         ],
-         [
-          0.77,
-          0.81,
-          0.85
-         ],
-         [
-          0.75,
-          0.81,
-          0.87
-         ],
-         [
-          0.74,
-          0.81,
-          0.88
-         ],
-         [
-          0.72,
-          0.8,
-          0.89
-         ],
-         [
-          0.71,
-          0.8,
-          0.9
-         ]
-        ]
-       },
-       "lean": "stop",
-       "verdict": "En contra: el precio llegó primero al objetivo en el 15,1 % de las simulaciones y al stop en el 44,4 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 25 de cada 100 (contando solo las que tocaron uno de los dos). El 41 % no tocó ninguno en 5 ruedas: ahí cuenta dónde termina el precio (resultado medio de todas: -0,05 veces lo arriesgado).",
-       "history": {
-        "tag": "breakout_20d",
-        "label": "ruptura del máximo de 20 días",
-        "fired": 10,
-        "target": 3,
-        "stop": 6,
-        "neither": 1,
-        "avg_R": -0.05
-       },
-       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
-      }
      }
     ]
    },
@@ -4030,17 +3766,17 @@
    "kind": "cripto",
    "id": "cardano",
    "label": "ADA",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 0.12709,
-   "day_ch": -3.11,
+   "last": 0.12777,
+   "day_ch": -2.22,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 0.143833,
-   "sma200": 0.183509,
+   "sma50": 0.142835,
+   "sma200": 0.18331,
    "vcp": {
     "rating": "No VCP",
     "score": 32.3,
@@ -4048,7 +3784,7 @@
     "pattern": "Damaged",
     "pivot": 0.13592900335788727,
     "stop": null,
-    "distance_pct": -3.5,
+    "distance_pct": -3.87,
     "contractions": 0,
     "trend_score": 14.3,
     "rs_score": 50,
@@ -4063,14 +3799,14 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": 3.02,
-    "volume_ratio_20d": 1.13,
+    "day_gain_pct": -0.38,
+    "volume_ratio_20d": 1.04,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 47.6
+    "rsi": 47.1
    },
    "news_ticker": "ADA-USD",
    "pipeline": {
@@ -4081,7 +3817,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 47,6)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 47,1)"
      },
      {
       "key": "news",
@@ -4098,25 +3834,25 @@
    "kind": "cripto",
    "id": "dogecoin",
    "label": "DOGE",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 0.04903,
-   "day_ch": -2.39,
+   "last": 0.0493,
+   "day_ch": -1.99,
    "source": "yahoo",
    "degraded": false,
    "score": 28,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 0.055343,
-   "sma200": 0.074178,
+   "sma50": 0.054929,
+   "sma200": 0.073998,
    "vcp": {
     "rating": "No VCP",
     "score": 27.5,
-    "state": "Invalid",
-    "pattern": "Damaged",
+    "state": "Pre-breakout",
+    "pattern": "VCP-adjacent",
     "pivot": 0.050999999046325684,
     "stop": null,
-    "distance_pct": -1.51,
+    "distance_pct": -1.37,
     "contractions": 0,
     "trend_score": 0,
     "rs_score": 40,
@@ -4131,14 +3867,14 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": 0.99,
-    "volume_ratio_20d": 1.03,
+    "day_gain_pct": 0.14,
+    "volume_ratio_20d": 0.83,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 48.6
+    "rsi": 48.7
    },
    "news_ticker": "DOGE-USD",
    "pipeline": {
@@ -4149,7 +3885,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 48,6)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 48,7)"
      },
      {
       "key": "news",
@@ -4192,8 +3928,8 @@
        0.0426
       ],
       [
-       "2026-12-24",
-       0.0502
+       "2026-12-25",
+       0.0503
       ]
      ],
      "why": "Dos mínimos en 0,0418 y 0,0426 con rebote a 0,0509. Entrada si cierra arriba de 0,0509."
@@ -4204,16 +3940,16 @@
    "kind": "cripto",
    "id": "chainlink",
    "label": "LINK",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 7.79,
-   "day_ch": -1.82,
+   "last": 7.82,
+   "day_ch": -1.57,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 8.6,
+   "sma50": 8.55,
    "sma200": 9.86,
    "vcp": {
     "rating": "No VCP",
@@ -4222,7 +3958,7 @@
     "pattern": "Damaged",
     "pivot": 13.64,
     "stop": 10.52,
-    "distance_pct": -41.8,
+    "distance_pct": -41.75,
     "contractions": 1,
     "trend_score": 28.6,
     "rs_score": 80,
@@ -4237,8 +3973,8 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": 3.02,
-    "volume_ratio_20d": 0.68,
+    "day_gain_pct": 0.09,
+    "volume_ratio_20d": 0.57,
     "error": null
    },
    "scanner": {
@@ -4248,7 +3984,7 @@
     "labels": [
      "ruptura del máximo de 20 días"
     ],
-    "rsi": 50.0
+    "rsi": 50.1
    },
    "news_ticker": "LINK-USD",
    "pipeline": {
@@ -4259,7 +3995,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "ok",
-      "text": "Ruptura del máximo de 20 días · RSI 50"
+      "text": "Ruptura del máximo de 20 días · RSI 50,1"
      },
      {
       "key": "news",
@@ -4276,25 +4012,25 @@
    "kind": "cripto",
    "id": "avalanche-2",
    "label": "AVAX",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 5.76,
-   "day_ch": -3.6,
+   "last": 5.75,
+   "day_ch": -3.05,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 6.59,
+   "sma50": 6.54,
    "sma200": 7.51,
    "vcp": {
     "rating": "No VCP",
-    "score": 33.3,
+    "score": 37.3,
     "state": "Invalid",
     "pattern": "Damaged",
     "pivot": 6.202478885650635,
     "stop": null,
-    "distance_pct": -3.64,
+    "distance_pct": -4.36,
     "contractions": 0,
     "trend_score": 14.3,
     "rs_score": 70,
@@ -4309,14 +4045,14 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": 2.35,
-    "volume_ratio_20d": 0.6,
+    "day_gain_pct": -0.75,
+    "volume_ratio_20d": 0.53,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 47.7
+    "rsi": 46.6
    },
    "news_ticker": "AVAX-USD",
    "pipeline": {
@@ -4327,7 +4063,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 47,7)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 46,6)"
      },
      {
       "key": "news",
@@ -4344,17 +4080,17 @@
    "kind": "cripto",
    "id": "tron",
    "label": "TRX",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "live_date": "2026-12-26",
-   "last": 0.285744,
-   "day_ch": -0.12,
+   "last": 0.285745,
+   "day_ch": -0.11,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 0.293057,
-   "sma200": 0.320876,
+   "sma50": 0.292423,
+   "sma200": 0.320674,
    "vcp": {
     "rating": "No VCP",
     "score": 40.6,
@@ -4362,7 +4098,7 @@
     "pattern": "Damaged",
     "pivot": 0.34,
     "stop": 0.33,
-    "distance_pct": -15.86,
+    "distance_pct": -15.87,
     "contractions": 3,
     "trend_score": 28.6,
     "rs_score": 90,
@@ -4377,18 +4113,14 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": 0.69,
-    "volume_ratio_20d": 0.59,
+    "day_gain_pct": -0.01,
+    "volume_ratio_20d": 0.6,
     "error": null
    },
    "scanner": {
-    "tags": [
-     "breakout_20d"
-    ],
-    "labels": [
-     "ruptura del máximo de 20 días"
-    ],
-    "rsi": 53.5
+    "tags": [],
+    "labels": [],
+    "rsi": 53.4
    },
    "news_ticker": "TRX-USD",
    "pipeline": {
@@ -4398,8 +4130,8 @@
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "ok",
-      "text": "Ruptura del máximo de 20 días · RSI 53,5"
+      "status": "na",
+      "text": "Hoy no aparece ninguna señal técnica (RSI 53,4)"
      },
      {
       "key": "news",
@@ -4423,39 +4155,6 @@
  },
  "positions": [],
  "watch": [
-  {
-   "kind": "cripto",
-   "id": "ripple",
-   "label": "XRP",
-   "setup": "burst",
-   "score": 73,
-   "rating": "B",
-   "trigger": 0.81,
-   "stop": 0.77,
-   "why": "Momentum Burst B (manual review only): revisar gráfico."
-  },
-  {
-   "kind": "cripto",
-   "id": "bitcoin",
-   "label": "BTC",
-   "setup": "burst",
-   "score": 71,
-   "rating": "B",
-   "trigger": 49187.5,
-   "stop": 46879.44,
-   "why": "Momentum Burst B (manual review only): revisar gráfico."
-  },
-  {
-   "kind": "cripto",
-   "id": "binancecoin",
-   "label": "BNB",
-   "setup": "burst",
-   "score": 66,
-   "rating": "Watch",
-   "trigger": 463.37,
-   "stop": 451.89,
-   "why": "Momentum Burst Watch (watch only): revisar gráfico."
-  },
   {
    "kind": "byma",
    "id": "TXAR",
@@ -5205,7 +4904,7 @@
    "kind": "headline",
    "time": "2026-12-26T02:15:00+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "222f7cf54765fac6",
    "form": null
   },
@@ -5824,118 +5523,6 @@
    ],
    "new": false,
    "id": "5c594f733ae07b31",
-   "form": null
-  },
-  {
-   "ticker": "XRP-USD",
-   "touches": [
-    "XRP-USD"
-   ],
-   "title": "How Significant Is Owning 10,000 XRP Compared With Its Total Supply?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/24/how-significant-is-owning-10000-xrp-compared-with-its-total-supply/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-24T19:47:26+00:00",
-   "tags": [
-    "macro"
-   ],
-   "new": false,
-   "id": "99452becb8d8ca75",
-   "form": null
-  },
-  {
-   "ticker": "XRP-USD",
-   "touches": [
-    "XRP-USD"
-   ],
-   "title": "XRP Price Prediction: “Santa Rally” Could Help XRP Get Past $0.80",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/xrp-price-prediction-santa-rally-191015669.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-24T19:10:15+00:00",
-   "tags": [],
-   "new": false,
-   "id": "3782929b1bd77d0e",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD",
-    "XRP-USD"
-   ],
-   "title": "Does Owning XRP Give Investors Any Exposure to Ripple’s Business Success?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/24/does-owning-xrp-give-investors-any-exposure-to-ripples-business-success/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-24T18:11:13+00:00",
-   "tags": [],
-   "new": false,
-   "id": "d6abff19e5cba1a8",
-   "form": null
-  },
-  {
-   "ticker": "MELI",
-   "touches": [
-    "MELI"
-   ],
-   "title": "Is Now the Time to Buy MercadoLibre Stock?",
-   "link": "https://www.fool.com/investing/2026/12/24/is-now-the-time-to-buy-mercadolibre-stock/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-24T17:46:02+00:00",
-   "tags": [],
-   "new": false,
-   "id": "048ee225bf26ce8f",
-   "form": null
-  },
-  {
-   "ticker": "SOL-USD",
-   "touches": [
-    "SOL-USD"
-   ],
-   "title": "SOL Strategies Sells 35% of its Solana Holdings to Repay Debt",
-   "link": "https://www.cryptoprowl.com/releases/sol-strategies-sells-35-of-its-solana-holdings-to-repay-debt-8537?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-24T17:08:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "c6fa463d5c36b5ba",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD"
-   ],
-   "title": "Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App",
-   "link": "https://www.cryptoprowl.com/releases/russias-sberbank-launches-bitcoin-ether-trading-in-banking-app-8536?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-24T17:06:00+00:00",
-   "tags": [
-    "capital"
-   ],
-   "new": false,
-   "id": "d7f4b61638f0ab71",
-   "form": null
-  },
-  {
-   "ticker": "BNB-USD",
-   "touches": [
-    "BNB-USD",
-    "SOL-USD",
-    "XRP-USD"
-   ],
-   "title": "Before the bell: Crypto turns green just in time for Christmas",
-   "link": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-24T16:41:38+00:00",
-   "tags": [],
-   "new": false,
-   "id": "cb8536829bed83cf",
    "form": null
   }
  ],
@@ -9188,8 +8775,8 @@
      415.9705
     ],
     [
-     "2026-12-24",
-     463.3741
+     "2026-12-25",
+     467.6403
     ]
    ],
    "why": "Dos mínimos en 407,59 y 415,97 con rebote a 467,94. Entrada si cierra arriba de 467,94."
@@ -9221,8 +8808,8 @@
      0.0426
     ],
     [
-     "2026-12-24",
-     0.0502
+     "2026-12-25",
+     0.0503
     ]
    ],
    "why": "Dos mínimos en 0,0418 y 0,0426 con rebote a 0,0509. Entrada si cierra arriba de 0,0509."
@@ -9394,8 +8981,8 @@
      53.0034
     ],
     [
-     "2026-12-24",
-     61.2576
+     "2026-12-25",
+     61.3613
     ]
    ],
    "why": "Dos mínimos en 53,33 y 53,00 con rebote a 63,20. Entrada si cierra arriba de 63,20."
