@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:41:11.038845+00:00",
+ "generated_at": "2026-12-29T13:37:35.332093+00:00",
  "engine": {
   "version": "2.0",
   "skills": [
@@ -34,21 +34,21 @@
  "markets": {
   "adr": {
    "gate": "restrictive",
-   "why": "exposure-coach: techo 17 %, priorizar liquidez",
+   "why": "exposure-coach: techo 15 %, priorizar liquidez",
    "benchmark": "SPY",
    "exposure": {
-    "ceiling_pct": 17,
+    "ceiling_pct": 15,
     "recommendation": "CASH_PRIORITY",
     "recommendation_es": "priorizar liquidez",
     "bias": "NEUTRAL",
-    "participation": "MODERATE",
+    "participation": "NARROW",
     "confidence": "LOW",
     "inputs": [
      "breadth",
      "uptrend",
      "sector"
     ],
-    "rationale": "Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
+    "rationale": "Narrow participation suggests fragile market structure. Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
    },
    "breaker": {
     "recommendation": "TRADING_ALLOWED",
@@ -82,10 +82,10 @@
   },
   "cripto": {
    "gate": "restrictive",
-   "why": "régimen cripto 12/100 (RISK_OFF)",
+   "why": "régimen cripto 11/100 (RISK_OFF)",
    "benchmark": "BTC-USD",
    "regime": {
-    "score": 12.4,
+    "score": 10.9,
     "zone": "RISK_OFF",
     "guidance": "Defensive market conditions observed; review existing risk controls",
     "effective_weights": {
@@ -105,7 +105,7 @@
      "data_available": true
     },
     "alt_breadth": {
-     "score": 10,
+     "score": 15,
      "data_available": true
     },
     "dominance": {
@@ -117,7 +117,7 @@
      "data_available": false
     },
     "drawdown_vol": {
-     "score": 25,
+     "score": 10,
      "data_available": true
     },
     "momentum_thrust": {
@@ -140,17 +140,17 @@
   }
  },
  "us_market": {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-28T13:38:16.242624+00:00",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T13:37:35.332093+00:00",
   "errors": {},
   "breadth": {
-   "score": 45.9,
+   "score": 46.8,
    "zone": "Neutral",
    "guidance": "60-75%",
    "as_of": null
   },
   "uptrend": {
-   "score": 51.4,
+   "score": 48.5,
    "zone": "Neutral",
    "guidance": "Reduced Exposure (60-80%)",
    "warnings": [
@@ -174,17 +174,17 @@
    "rows": [
     {
      "sector": "Communication Services",
-     "pct": 38.9,
+     "pct": 31.1,
      "trend": "Up"
     },
     {
      "sector": "Healthcare",
-     "pct": 31.3,
+     "pct": 29.0,
      "trend": "Up"
     },
     {
      "sector": "Technology",
-     "pct": 28.3,
+     "pct": 26.8,
      "trend": "Up"
     },
     {
@@ -194,12 +194,12 @@
     },
     {
      "sector": "Industrials",
-     "pct": 19.4,
+     "pct": 19.9,
      "trend": "Up"
     },
     {
      "sector": "Consumer Cyclical",
-     "pct": 16.5,
+     "pct": 12.9,
      "trend": "Up"
     },
     {
@@ -209,17 +209,17 @@
     },
     {
      "sector": "Real Estate",
-     "pct": 9.8,
-     "trend": "Up"
+     "pct": 9.0,
+     "trend": "Down"
     },
     {
      "sector": "Basic Materials",
-     "pct": 6.8,
+     "pct": 4.5,
      "trend": "Up"
     },
     {
      "sector": "Financial",
-     "pct": 4.5,
+     "pct": 4.2,
      "trend": "Up"
     },
     {
@@ -230,18 +230,18 @@
    ]
   },
   "exposure": {
-   "ceiling_pct": 17,
+   "ceiling_pct": 15,
    "recommendation": "CASH_PRIORITY",
    "recommendation_es": "priorizar liquidez",
    "bias": "NEUTRAL",
-   "participation": "MODERATE",
+   "participation": "NARROW",
    "confidence": "LOW",
    "inputs": [
     "breadth",
     "uptrend",
     "sector"
    ],
-   "rationale": "Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
+   "rationale": "Narrow participation suggests fragile market structure. Missing critical inputs (regime, top_risk) reduce confidence. Capital preservation is the priority. Sector score uses an uncalibrated equal-sector uptrend-health heuristic; it shares upstream data with Uptrend and does not independently set bias or participation. Confidence measures input completeness, not verified quality or independent confirmation."
   }
  },
  "assets": {
@@ -761,8 +761,20 @@
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "1 noticias recientes de MELI. La última: «MercadoLibre (MELI) Stock Still Looks Below Fair Value As Shares Fell 24%»",
+      "text": "3 noticias recientes de MELI. La última: «Can MELI's Credit Card Cohorts Unlock Stronger Lending Returns?»",
       "items": [
+       {
+        "title": "Can MELI's Credit Card Cohorts Unlock Stronger Lending Returns?",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/melis-credit-card-cohorts-unlock-115900405.html?.tsrc=rss",
+        "time": "2026-12-29T11:59:00+00:00",
+        "tags": []
+       },
+       {
+        "title": "Shopify Is Near a Record, but 100 Times Operating Profit “Makes It Tough to Own.” Time to Take Profits?",
+        "link": "https://www.tikr.com/blog/shopify-is-near-a-record-but-100-times-operating-profit-makes-it-tough-to-own-time-to-take-profits?ref=yahoofinance&tlnk=yf-261229-8mj59589&.tsrc=rss",
+        "time": "2026-12-29T07:36:41+00:00",
+        "tags": []
+       },
        {
         "title": "MercadoLibre (MELI) Stock Still Looks Below Fair Value As Shares Fell 24%",
         "link": "https://finance.yahoo.com/markets/stocks/articles/mercadolibre-meli-stock-still-looks-180542984.html?.tsrc=rss",
@@ -3816,17 +3828,17 @@
    "kind": "cripto",
    "id": "bitcoin",
    "label": "BTC",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 48607.0,
-   "day_ch": -1.28,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 48248.0,
+   "day_ch": -1.46,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 55545.0,
-   "sma200": 68323.0,
+   "sma50": 55033.0,
+   "sma200": 68250.0,
    "vcp": {
     "rating": "No VCP",
     "score": 34.1,
@@ -3834,7 +3846,7 @@
     "pattern": "Damaged",
     "pivot": 87146.35,
     "stop": 79533.54,
-    "distance_pct": -43.5,
+    "distance_pct": -43.81,
     "contractions": 2,
     "trend_score": 14.3,
     "rs_score": 60,
@@ -3842,64 +3854,148 @@
     "error": null
    },
    "burst": {
-    "state": "REJECTED",
-    "rating": "Reject",
-    "score": 0,
-    "trigger": "9m_volume",
+    "state": "WATCH_ONLY",
+    "rating": "Watch",
+    "score": 68,
+    "trigger": "range_expansion",
     "tags": [
+     "range_expansion",
      "9m_volume"
     ],
-    "day_gain_pct": -0.12,
-    "volume_ratio_20d": 0.61,
+    "day_gain_pct": -0.55,
+    "volume_ratio_20d": 0.82,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 47.6
+    "rsi": 46.8
    },
    "news_ticker": "BTC-USD",
    "pipeline": {
-    "setup": null,
-    "verdict": null,
+    "setup": "burst",
+    "verdict": "WATCH",
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 47,6)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 46,8)"
      },
      {
       "key": "news",
       "name": "Noticias",
-      "status": "ok",
-      "text": "19 noticias recientes de BTC-USD. La última: «Underdog coin outperforms Bitcoin in 2026»",
+      "status": "warn",
+      "text": "20 noticias recientes de BTC-USD (temas: macro). La última: «Wall Street Futures Lean Lower Amid Higher Bond Yields». Ojo: la empresa presenta su balance pronto y el precio puede saltar fuerte para cualquier lado mientras la operación está abierta.",
       "items": [
        {
-        "title": "Underdog coin outperforms Bitcoin in 2026",
-        "link": "https://www.thestreet.com/crypto/markets/underdog-coin-outperforms-bitcoin-in-2026?.tsrc=rss",
-        "time": "2026-12-28T22:29:30+00:00",
+        "title": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
+        "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss",
+        "time": "2026-12-29T12:16:51+00:00",
+        "tags": [
+         "macro"
+        ]
+       },
+       {
+        "title": "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax",
+        "link": "https://www.trefis.com/stock/gbtc/articles/639486/100-000-in-bitcoin-fund-gbtc-costs-1-250-a-year-extra-leaving-may-now-be-free-of-tax/2026-12-29?.tsrc=rss",
+        "time": "2026-12-29T12:05:41+00:00",
         "tags": []
        },
        {
-        "title": "Stock Market Today, Dec. 28: Stocks Slip as Tensions with Cuba and New AI Chip Export Curbs Weigh on Tech",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/stock-market-today-dec-28-stocks-slip-as-tensions-with-cuba-and-new-ai-chip-export-curbs-weigh-on-tech/?.tsrc=rss",
-        "time": "2026-12-28T22:16:55+00:00",
+        "title": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk",
+        "link": "https://www.ccn.com/news/crypto/bitcoin-benjamin-cowen-lost-decade-already-half-over/?.tsrc=rss",
+        "time": "2026-12-29T11:52:16+00:00",
         "tags": []
        },
        {
-        "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/?.tsrc=rss",
-        "time": "2026-12-28T21:33:36+00:00",
-        "tags": []
-       },
-       {
-        "title": "Economist who called 2008 crash says 'ride Bitcoin down to zero'",
-        "link": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero?.tsrc=rss",
-        "time": "2026-12-28T21:10:00+00:00",
+        "title": "AI could bust the encryption that guards bank accounts within 5 years, experts say. Protect your money now",
+        "link": "https://finance.yahoo.com/technology/ai/articles/ai-could-bust-encryption-guards-113000054.html?.tsrc=rss",
+        "time": "2026-12-29T11:30:00+00:00",
         "tags": []
        }
       ]
+     },
+     {
+      "key": "plan",
+      "name": "Plan",
+      "status": "ok",
+      "text": "Si el precio llega a US$ 48.965, compra. Después vende con pérdida si baja a US$ 47.682 (stop) o con ganancia si sube a US$ 51.532 (objetivo)",
+      "plan": {
+       "entry": 48965.03,
+       "stop": 47681.77,
+       "target": 51531.55
+      }
+     },
+     {
+      "key": "timemachine",
+      "name": "Time Machine",
+      "status": "warn",
+      "text": "En contra: el precio llegó primero al objetivo en el 19,5 % de las simulaciones y al stop en el 62,0 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 24 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 17 veces en este activo: 2 llegaron al objetivo, 11 al stop y 4 a ninguno (resultado medio -0,41 veces lo arriesgado).",
+      "data": {
+       "ok": true,
+       "kind": "diario",
+       "mc": {
+        "replays": 5000,
+        "seed": 19,
+        "bars_left": 5,
+        "p_target": 0.195,
+        "p_stop": 0.6204,
+        "p_neither": 0.1846,
+        "p_green": 0.3278,
+        "median_close": 48654.32,
+        "p5_close": 44212.28,
+        "p95_close": 52927.73,
+        "avg_R": -0.152,
+        "r_at_target": 2.0,
+        "pool_sessions": 250,
+        "until": "5 ruedas",
+        "fan": [
+         [
+          48965.03,
+          48965.03,
+          48965.03
+         ],
+         [
+          47021.14,
+          48948.75,
+          50647.76
+         ],
+         [
+          46143.73,
+          48891.46,
+          51575.78
+         ],
+         [
+          45463.03,
+          48803.49,
+          52299.89
+         ],
+         [
+          44905.99,
+          48731.02,
+          52762.09
+         ],
+         [
+          44263.87,
+          48653.62,
+          53071.61
+         ]
+        ]
+       },
+       "lean": "stop",
+       "verdict": "En contra: el precio llegó primero al objetivo en el 19,5 % de las simulaciones y al stop en el 62,0 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 24 de cada 100 (contando solo las que tocaron uno de los dos).",
+       "history": {
+        "tag": "breakout_20d",
+        "label": "ruptura del máximo de 20 días",
+        "fired": 17,
+        "target": 2,
+        "stop": 11,
+        "neither": 4,
+        "avg_R": -0.41
+       },
+       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
+      }
      }
     ]
    },
@@ -3910,17 +4006,17 @@
    "kind": "cripto",
    "id": "ethereum",
    "label": "ETH",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 1557.0,
-   "day_ch": -1.33,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 1549.0,
+   "day_ch": -1.54,
    "source": "yahoo",
    "degraded": false,
    "score": 26,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 1636.0,
-   "sma200": 2035.0,
+   "sma50": 1625.0,
+   "sma200": 2034.0,
    "vcp": {
     "rating": "No VCP",
     "score": 25.6,
@@ -3928,7 +4024,7 @@
     "pattern": "Damaged",
     "pivot": 2773.52,
     "stop": 2382.09,
-    "distance_pct": -43.12,
+    "distance_pct": -43.29,
     "contractions": 1,
     "trend_score": 28.6,
     "rs_score": 70,
@@ -3943,14 +4039,14 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": -0.03,
-    "volume_ratio_20d": 0.6,
+    "day_gain_pct": -0.3,
+    "volume_ratio_20d": 0.76,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 52.3
+    "rsi": 51.8
    },
    "news_ticker": "ETH-USD",
    "pipeline": {
@@ -3961,39 +4057,41 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 52,3)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 51,8)"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "19 noticias recientes de ETH-USD (temas: riesgo). La última: «If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?»",
+      "text": "17 noticias recientes de ETH-USD (temas: macro, regulatorio). La última: «Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less»",
       "items": [
        {
-        "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/?.tsrc=rss",
-        "time": "2026-12-28T21:33:36+00:00",
+        "title": "Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less",
+        "link": "https://www.ccn.com/news/crypto/crypto-apps-revenue-ethereum-solana-blockchains/?.tsrc=rss",
+        "time": "2026-12-29T12:47:16+00:00",
         "tags": []
        },
        {
-        "title": "Could XRP Become More Valuable Than Ethereum? Claude AI Examines the Possibility",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/could-xrp-become-more-valuable-than-ethereum-claude-ai-examines-the-possibility/?.tsrc=rss",
-        "time": "2026-12-28T19:53:21+00:00",
-        "tags": []
-       },
-       {
-        "title": "Kain Warwick Says Arbitrum’s April Freeze Spurred Synthetix to Act After the Binance Hack",
-        "link": "https://unchainedcrypto.com/kain-warwick-says-arbitrums-april-freeze-spurred-synthetix-to-act-after-the-binance-hack/?.tsrc=rss",
-        "time": "2026-12-28T19:45:00+00:00",
+        "title": "Bitrue Offers 80,000 USDT on Quantum-Resistant Crypto to Watch in 2027",
+        "link": "https://beincrypto.com/bitrue-offers-80000-usdt-quantum-resistant/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "time": "2026-12-29T08:27:07+00:00",
         "tags": [
-         "risk"
+         "macro"
         ]
        },
        {
-        "title": "South Korea Wants Quantum Threats Considered When Crypto Exchanges Pick Coins to List",
-        "link": "https://unchainedcrypto.com/south-korea-wants-quantum-threats-considered-when-crypto-exchanges-pick-coins-to-list/?.tsrc=rss",
-        "time": "2026-12-28T19:05:00+00:00",
+        "title": "LlamaRisk proposes unwinding $477M of rsETH and osETH loans on Aave",
+        "link": "https://cryptonews.com/news/llamarisk-aave-rseth-oseth-unwind-477m/?.tsrc=rss",
+        "time": "2026-12-29T08:08:09+00:00",
         "tags": []
+       },
+       {
+        "title": "Aave DAO Approves Up to 39,639 ETH to Clear Remaining Kelp Exploit Debt",
+        "link": "https://www.cryptoprowl.com/releases/aave-dao-approves-up-to-39639-eth-to-clear-remaining-kelp-exploit-debt-8550?.tsrc=rss",
+        "time": "2026-12-29T01:34:00+00:00",
+        "tags": [
+         "regulatory"
+        ]
        }
       ]
      }
@@ -4006,17 +4104,17 @@
    "kind": "cripto",
    "id": "solana",
    "label": "SOL",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 59.38,
-   "day_ch": -0.61,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 59.53,
+   "day_ch": -0.8,
    "source": "yahoo",
    "degraded": false,
-   "score": 21,
+   "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 66.59,
-   "sma200": 84.92,
+   "sma50": 66.07,
+   "sma200": 84.88,
    "vcp": {
     "rating": "No VCP",
     "score": 20.6,
@@ -4024,7 +4122,7 @@
     "pattern": "Damaged",
     "pivot": 123.48,
     "stop": 104.78,
-    "distance_pct": -51.61,
+    "distance_pct": -51.4,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 60,
@@ -4032,64 +4130,148 @@
     "error": null
    },
    "burst": {
-    "state": "REJECTED",
-    "rating": "Reject",
-    "score": 0,
-    "trigger": "9m_volume",
+    "state": "WATCH_ONLY",
+    "rating": "Watch",
+    "score": 67,
+    "trigger": "range_expansion",
     "tags": [
+     "range_expansion",
      "9m_volume"
     ],
-    "day_gain_pct": -0.3,
-    "volume_ratio_20d": 0.5,
+    "day_gain_pct": 0.45,
+    "volume_ratio_20d": 0.63,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 44.9
+    "rsi": 45.7
    },
    "news_ticker": "SOL-USD",
    "pipeline": {
-    "setup": null,
-    "verdict": null,
+    "setup": "burst",
+    "verdict": "WATCH",
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 44,9)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 45,7)"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "4 noticias recientes de SOL-USD. La última: «Ethereum Is Losing Ground in the $42.7B Tokenization Boom — Which Chains Are Gaining?»",
+      "text": "5 noticias recientes de SOL-USD (temas: macro). La última: «Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less»",
       "items": [
        {
-        "title": "Ethereum Is Losing Ground in the $42.7B Tokenization Boom — Which Chains Are Gaining?",
-        "link": "https://www.ccn.com/news/crypto/ethereum-loses-market-share-tokenization-boom/?.tsrc=rss",
-        "time": "2026-12-28T14:47:16+00:00",
+        "title": "Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less",
+        "link": "https://www.ccn.com/news/crypto/crypto-apps-revenue-ethereum-solana-blockchains/?.tsrc=rss",
+        "time": "2026-12-29T12:47:16+00:00",
         "tags": []
        },
        {
-        "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
-        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/?.tsrc=rss",
-        "time": "2026-12-27T22:07:44+00:00",
+        "title": "Coinbase’s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
+        "link": "https://unchainedcrypto.com/coinbases-christmas-day-theft-followed-340-tests-at-other-exchanges-bitok-says/?.tsrc=rss",
+        "time": "2026-12-29T09:30:07+00:00",
         "tags": []
        },
        {
-        "title": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/chatgpt-identifies-the-cryptocurrency-that-could-pose-the-biggest-threat-to-xrp/?.tsrc=rss",
-        "time": "2026-12-27T16:07:54+00:00",
-        "tags": []
+        "title": "Bitrue Offers 80,000 USDT on Quantum-Resistant Crypto to Watch in 2027",
+        "link": "https://beincrypto.com/bitrue-offers-80000-usdt-quantum-resistant/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "time": "2026-12-29T08:27:07+00:00",
+        "tags": [
+         "macro"
+        ]
        },
        {
-        "title": "XRP could post worst-ever Q4 loss",
-        "link": "https://www.thestreet.com/crypto/markets/xrp-could-post-worst-ever-q4-loss?.tsrc=rss",
-        "time": "2026-12-27T15:19:37+00:00",
+        "title": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further",
+        "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/?.tsrc=rss",
+        "time": "2026-12-28T22:46:38+00:00",
         "tags": []
        }
       ]
+     },
+     {
+      "key": "plan",
+      "name": "Plan",
+      "status": "ok",
+      "text": "Si el precio llega a US$ 60,01, compra. Después vende con pérdida si baja a US$ 58,08 (stop) o con ganancia si sube a US$ 63,87 (objetivo)",
+      "plan": {
+       "entry": 60.01,
+       "stop": 58.08,
+       "target": 63.87
+      }
+     },
+     {
+      "key": "timemachine",
+      "name": "Time Machine",
+      "status": "ok",
+      "text": "Parejo: el precio llegó primero al objetivo en el 25,1 % de las simulaciones y al stop en el 62,6 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 29 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 22 veces en este activo: 10 llegaron al objetivo, 11 al stop y 1 a ninguno (resultado medio 0,41 veces lo arriesgado).",
+      "data": {
+       "ok": true,
+       "kind": "diario",
+       "mc": {
+        "replays": 5000,
+        "seed": 19,
+        "bars_left": 5,
+        "p_target": 0.2508,
+        "p_stop": 0.6256,
+        "p_neither": 0.1236,
+        "p_green": 0.3398,
+        "median_close": 59.68,
+        "p5_close": 53.03,
+        "p95_close": 66.67,
+        "avg_R": -0.066,
+        "r_at_target": 2.0,
+        "pool_sessions": 250,
+        "until": "5 ruedas",
+        "fan": [
+         [
+          60.01,
+          60.01,
+          60.01
+         ],
+         [
+          57.39,
+          60.01,
+          63.07
+         ],
+         [
+          55.76,
+          59.8,
+          64.06
+         ],
+         [
+          54.71,
+          59.78,
+          65.29
+         ],
+         [
+          54.0,
+          59.81,
+          66.21
+         ],
+         [
+          53.01,
+          59.73,
+          66.63
+         ]
+        ]
+       },
+       "lean": "even",
+       "verdict": "Parejo: el precio llegó primero al objetivo en el 25,1 % de las simulaciones y al stop en el 62,6 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 29 de cada 100 (contando solo las que tocaron uno de los dos).",
+       "history": {
+        "tag": "breakout_20d",
+        "label": "ruptura del máximo de 20 días",
+        "fired": 22,
+        "target": 10,
+        "stop": 11,
+        "neither": 1,
+        "avg_R": 0.41
+       },
+       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
+      }
      }
     ]
    },
@@ -4118,8 +4300,8 @@
        53.0034
       ],
       [
-       "2026-12-27",
-       59.7468
+       "2026-12-28",
+       60.0131
       ]
      ],
      "why": "Dos mínimos en 53,33 y 53,00 con rebote a 63,20. Entrada si cierra arriba de 63,20."
@@ -4130,17 +4312,17 @@
    "kind": "cripto",
    "id": "binancecoin",
    "label": "BNB",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 460.3,
-   "day_ch": -0.81,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 459.48,
+   "day_ch": -0.63,
    "source": "yahoo",
    "degraded": false,
-   "score": 25,
+   "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 520.07,
-   "sma200": 627.31,
+   "sma50": 515.65,
+   "sma200": 626.59,
    "vcp": {
     "rating": "No VCP",
     "score": 24.6,
@@ -4148,7 +4330,7 @@
     "pattern": "Damaged",
     "pivot": 784.63,
     "stop": 743.24,
-    "distance_pct": -40.85,
+    "distance_pct": -41.07,
     "contractions": 1,
     "trend_score": 14.3,
     "rs_score": 60,
@@ -4156,52 +4338,134 @@
     "error": null
    },
    "burst": {
-    "state": "REJECTED",
-    "rating": "Reject",
-    "score": 0,
-    "trigger": "9m_volume",
+    "state": "MANUAL_REVIEW_ONLY",
+    "rating": "B",
+    "score": 71,
+    "trigger": "range_expansion",
     "tags": [
+     "range_expansion",
      "9m_volume"
     ],
-    "day_gain_pct": -0.54,
-    "volume_ratio_20d": 0.71,
+    "day_gain_pct": -0.37,
+    "volume_ratio_20d": 0.8,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 45.4
+    "rsi": 44.8
    },
    "news_ticker": "BNB-USD",
    "pipeline": {
-    "setup": null,
-    "verdict": null,
+    "setup": "burst",
+    "verdict": "WATCH",
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 45,4)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 44,8)"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "2 noticias recientes de BNB-USD. La última: «Ethereum Is Losing Ground in the $42.7B Tokenization Boom — Which Chains Are Gaining?»",
+      "text": "2 noticias recientes de BNB-USD. La última: «CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows»",
       "items": [
+       {
+        "title": "CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows",
+        "link": "https://www.cryptoprowl.com/releases/czs-yzi-labs-buys-nearly-483000-bnb-standard-shares-sec-filing-shows-8551?.tsrc=rss",
+        "time": "2026-12-29T01:45:00+00:00",
+        "tags": []
+       },
        {
         "title": "Ethereum Is Losing Ground in the $42.7B Tokenization Boom — Which Chains Are Gaining?",
         "link": "https://www.ccn.com/news/crypto/ethereum-loses-market-share-tokenization-boom/?.tsrc=rss",
         "time": "2026-12-28T14:47:16+00:00",
         "tags": []
-       },
-       {
-        "title": "XRP could post worst-ever Q4 loss",
-        "link": "https://www.thestreet.com/crypto/markets/xrp-could-post-worst-ever-q4-loss?.tsrc=rss",
-        "time": "2026-12-27T15:19:37+00:00",
-        "tags": []
        }
       ]
+     },
+     {
+      "key": "plan",
+      "name": "Plan",
+      "status": "ok",
+      "text": "Si el precio llega a US$ 462,38, compra. Después vende con pérdida si baja a US$ 451,79 (stop) o con ganancia si sube a US$ 483,56 (objetivo)",
+      "plan": {
+       "entry": 462.38,
+       "stop": 451.79,
+       "target": 483.55999999999995
+      }
+     },
+     {
+      "key": "timemachine",
+      "name": "Time Machine",
+      "status": "warn",
+      "text": "En contra: el precio llegó primero al objetivo en el 23,6 % de las simulaciones y al stop en el 61,1 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 28 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 29 veces en este activo: 6 llegaron al objetivo, 16 al stop y 7 a ninguno (resultado medio 0,02 veces lo arriesgado).",
+      "data": {
+       "ok": true,
+       "kind": "diario",
+       "mc": {
+        "replays": 5000,
+        "seed": 19,
+        "bars_left": 5,
+        "p_target": 0.236,
+        "p_stop": 0.611,
+        "p_neither": 0.153,
+        "p_green": 0.3546,
+        "median_close": 461.4,
+        "p5_close": 418.76,
+        "p95_close": 499.05,
+        "avg_R": -0.058,
+        "r_at_target": 2.0,
+        "pool_sessions": 250,
+        "until": "5 ruedas",
+        "fan": [
+         [
+          462.38,
+          462.38,
+          462.38
+         ],
+         [
+          444.46,
+          462.65,
+          476.8
+         ],
+         [
+          435.79,
+          462.14,
+          484.28
+         ],
+         [
+          431.88,
+          461.71,
+          490.62
+         ],
+         [
+          425.88,
+          462.03,
+          495.53
+         ],
+         [
+          419.1,
+          461.61,
+          499.57
+         ]
+        ]
+       },
+       "lean": "stop",
+       "verdict": "En contra: el precio llegó primero al objetivo en el 23,6 % de las simulaciones y al stop en el 61,1 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 28 de cada 100 (contando solo las que tocaron uno de los dos).",
+       "history": {
+        "tag": "breakout_20d",
+        "label": "ruptura del máximo de 20 días",
+        "fired": 29,
+        "target": 6,
+        "stop": 16,
+        "neither": 7,
+        "avg_R": 0.02
+       },
+       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
+      }
      }
     ]
    },
@@ -4230,8 +4494,8 @@
        415.9705
       ],
       [
-       "2026-12-27",
-       464.0796
+       "2026-12-28",
+       462.3769
       ]
      ],
      "why": "Dos mínimos en 407,59 y 415,97 con rebote a 467,94. Entrada si cierra arriba de 467,94."
@@ -4242,25 +4506,25 @@
    "kind": "cripto",
    "id": "ripple",
    "label": "XRP",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 0.7669,
-   "day_ch": -2.83,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 0.7522,
+   "day_ch": -2.59,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 0.874558,
-   "sma200": 1.15203,
+   "sma50": 0.867793,
+   "sma200": 1.150183,
    "vcp": {
     "rating": "No VCP",
-    "score": 31.1,
+    "score": 30.6,
     "state": "Invalid",
     "pattern": "Damaged",
-    "pivot": 0.8013989925384521,
+    "pivot": 0.8314250111579895,
     "stop": null,
-    "distance_pct": -1.51,
+    "distance_pct": -7.12,
     "contractions": 0,
     "trend_score": 14.3,
     "rs_score": 40,
@@ -4268,64 +4532,148 @@
     "error": null
    },
    "burst": {
-    "state": "REJECTED",
-    "rating": "Reject",
-    "score": 0,
-    "trigger": "9m_volume",
+    "state": "WATCH_ONLY",
+    "rating": "Watch",
+    "score": 62,
+    "trigger": "range_expansion",
     "tags": [
+     "range_expansion",
      "9m_volume"
     ],
-    "day_gain_pct": -1.82,
-    "volume_ratio_20d": 0.56,
+    "day_gain_pct": -2.16,
+    "volume_ratio_20d": 0.82,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 44.5
+    "rsi": 41.7
    },
    "news_ticker": "XRP-USD",
    "pipeline": {
-    "setup": null,
-    "verdict": null,
+    "setup": "burst",
+    "verdict": "WATCH",
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 44,5)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 41,7)"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "14 noticias recientes de XRP-USD. La última: «If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?»",
+      "text": "13 noticias recientes de XRP-USD (temas: macro). La última: «XRP 5-Year Outlook: Is This Cryptocurrency Worth Buying Right Now?»",
       "items": [
+       {
+        "title": "XRP 5-Year Outlook: Is This Cryptocurrency Worth Buying Right Now?",
+        "link": "https://www.fool.com/investing/2026/12/29/xrp-5-year-outlook-is-this-cryptocurrency-worth-buying-right-now/?.tsrc=rss",
+        "time": "2026-12-29T12:20:02+00:00",
+        "tags": []
+       },
+       {
+        "title": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now?",
+        "link": "https://www.fool.com/investing/2026/12/29/ripple-makes-quantum-security-a-new-priority-for-the-xrp-blockchain-is-xrp-a-buy-now/?.tsrc=rss",
+        "time": "2026-12-29T09:50:02+00:00",
+        "tags": []
+       },
+       {
+        "title": "Bitrue Offers 80,000 USDT on Quantum-Resistant Crypto to Watch in 2027",
+        "link": "https://beincrypto.com/bitrue-offers-80000-usdt-quantum-resistant/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "time": "2026-12-29T08:27:07+00:00",
+        "tags": [
+         "macro"
+        ]
+       },
        {
         "title": "If the Crypto Market Doubles in Value, What Could XRP, Bitcoin and Ethereum Be Worth?",
         "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/if-the-crypto-market-doubles-in-value-what-could-xrp-bitcoin-and-ethereum-be-worth/?.tsrc=rss",
         "time": "2026-12-28T21:33:36+00:00",
         "tags": []
-       },
-       {
-        "title": "Could XRP Become More Valuable Than Ethereum? Claude AI Examines the Possibility",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/could-xrp-become-more-valuable-than-ethereum-claude-ai-examines-the-possibility/?.tsrc=rss",
-        "time": "2026-12-28T19:53:21+00:00",
-        "tags": []
-       },
-       {
-        "title": "XRP Has Lost 47% This Quarter. How Quickly Could It Recover?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/xrp-has-lost-47-this-quarter-how-quickly-could-it-recover/?.tsrc=rss",
-        "time": "2026-12-28T18:32:47+00:00",
-        "tags": []
-       },
-       {
-        "title": "South Korea’s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat",
-        "link": "https://www.cryptoprowl.com/releases/south-koreas-gopax-partially-resumes-crypto-services-52-days-after-security-threat-8544?.tsrc=rss",
-        "time": "2026-12-28T17:28:00+00:00",
-        "tags": []
        }
       ]
+     },
+     {
+      "key": "plan",
+      "name": "Plan",
+      "status": "ok",
+      "text": "Si el precio llega a US$ 0,7700, compra. Después vende con pérdida si baja a US$ 0,7600 (stop) o con ganancia si sube a US$ 0,7900 (objetivo)",
+      "plan": {
+       "entry": 0.77,
+       "stop": 0.76,
+       "target": 0.79
+      }
+     },
+     {
+      "key": "timemachine",
+      "name": "Time Machine",
+      "status": "warn",
+      "text": "En contra: el precio llegó primero al objetivo en el 24,7 % de las simulaciones y al stop en el 75,2 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 25 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 11 veces en este activo: 1 llegaron al objetivo, 10 al stop y 0 a ninguno (resultado medio -0,73 veces lo arriesgado).",
+      "data": {
+       "ok": true,
+       "kind": "diario",
+       "mc": {
+        "replays": 5000,
+        "seed": 19,
+        "bars_left": 5,
+        "p_target": 0.2468,
+        "p_stop": 0.7524,
+        "p_neither": 0.0008,
+        "p_green": 0.2474,
+        "median_close": 0.76,
+        "p5_close": 0.68,
+        "p95_close": 0.85,
+        "avg_R": -0.258,
+        "r_at_target": 2.0,
+        "pool_sessions": 250,
+        "until": "5 ruedas",
+        "fan": [
+         [
+          0.77,
+          0.77,
+          0.77
+         ],
+         [
+          0.74,
+          0.77,
+          0.8
+         ],
+         [
+          0.72,
+          0.77,
+          0.82
+         ],
+         [
+          0.7,
+          0.76,
+          0.84
+         ],
+         [
+          0.69,
+          0.76,
+          0.85
+         ],
+         [
+          0.68,
+          0.76,
+          0.86
+         ]
+        ]
+       },
+       "lean": "stop",
+       "verdict": "En contra: el precio llegó primero al objetivo en el 24,7 % de las simulaciones y al stop en el 75,2 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 25 de cada 100 (contando solo las que tocaron uno de los dos).",
+       "history": {
+        "tag": "breakout_20d",
+        "label": "ruptura del máximo de 20 días",
+        "fired": 11,
+        "target": 1,
+        "stop": 10,
+        "neither": 0,
+        "avg_R": -0.73
+       },
+       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
+      }
      }
     ]
    },
@@ -4336,25 +4684,25 @@
    "kind": "cripto",
    "id": "cardano",
    "label": "ADA",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 0.12258,
-   "day_ch": -0.95,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 0.12296,
+   "day_ch": -0.3,
    "source": "yahoo",
    "degraded": false,
-   "score": 28,
+   "score": 26,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 0.14054,
-   "sma200": 0.182934,
+   "sma50": 0.139511,
+   "sma200": 0.182699,
    "vcp": {
     "rating": "No VCP",
-    "score": 28.1,
+    "score": 25.8,
     "state": "Invalid",
     "pattern": "Damaged",
     "pivot": 0.13412000238895416,
     "stop": null,
-    "distance_pct": -7.72,
+    "distance_pct": -8.04,
     "contractions": 0,
     "trend_score": 14.3,
     "rs_score": 50,
@@ -4369,14 +4717,14 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": -2.51,
-    "volume_ratio_20d": 0.91,
+    "day_gain_pct": -0.35,
+    "volume_ratio_20d": 0.98,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 40.5
+    "rsi": 40.1
    },
    "news_ticker": "ADA-USD",
    "pipeline": {
@@ -4387,7 +4735,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 40,5)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 40,1)"
      },
      {
       "key": "news",
@@ -4412,25 +4760,25 @@
    "kind": "cripto",
    "id": "dogecoin",
    "label": "DOGE",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 0.04693,
-   "day_ch": -2.24,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 0.04624,
+   "day_ch": -2.61,
    "source": "yahoo",
    "degraded": false,
-   "score": 21,
+   "score": 23,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 0.053989,
-   "sma200": 0.073643,
+   "sma50": 0.053563,
+   "sma200": 0.073451,
    "vcp": {
     "rating": "No VCP",
-    "score": 20.8,
+    "score": 23.0,
     "state": "Invalid",
     "pattern": "Damaged",
-    "pivot": 0.05223900079727173,
+    "pivot": 0.05136600136756897,
     "stop": null,
-    "distance_pct": -8.1,
+    "distance_pct": -7.57,
     "contractions": 0,
     "trend_score": 0,
     "rs_score": 40,
@@ -4445,14 +4793,14 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": -1.71,
-    "volume_ratio_20d": 0.68,
+    "day_gain_pct": -1.1,
+    "volume_ratio_20d": 0.85,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 43.4
+    "rsi": 42.2
    },
    "news_ticker": "DOGE-USD",
    "pipeline": {
@@ -4463,24 +4811,18 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 43,4)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 42,2)"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "2 noticias recientes de DOGE-USD. La última: «South Korea’s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat»",
+      "text": "1 noticias recientes de DOGE-USD. La última: «South Korea’s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat»",
       "items": [
        {
         "title": "South Korea’s GOPAX Partially Resumes Crypto Services 52 Days After Security Threat",
         "link": "https://www.cryptoprowl.com/releases/south-koreas-gopax-partially-resumes-crypto-services-52-days-after-security-threat-8544?.tsrc=rss",
         "time": "2026-12-28T17:28:00+00:00",
-        "tags": []
-       },
-       {
-        "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/bitcoin-is-down-nearly-19-in-a-month-why-are-ethereum-and-dogecoin-holding-up-better-than-btc/?.tsrc=rss",
-        "time": "2026-12-27T13:01:05+00:00",
         "tags": []
        }
       ]
@@ -4512,8 +4854,8 @@
        0.0426
       ],
       [
-       "2026-12-27",
-       0.048
+       "2026-12-28",
+       0.0475
       ]
      ],
      "why": "Dos mínimos en 0,0418 y 0,0426 con rebote a 0,0509. Entrada si cierra arriba de 0,0509."
@@ -4524,16 +4866,16 @@
    "kind": "cripto",
    "id": "chainlink",
    "label": "LINK",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 7.45,
-   "day_ch": -3.19,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 7.54,
+   "day_ch": -0.46,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 8.42,
+   "sma50": 8.37,
    "sma200": 9.86,
    "vcp": {
     "rating": "No VCP",
@@ -4542,7 +4884,7 @@
     "pattern": "Damaged",
     "pivot": 13.64,
     "stop": 10.52,
-    "distance_pct": -43.56,
+    "distance_pct": -44.47,
     "contractions": 1,
     "trend_score": 28.6,
     "rs_score": 80,
@@ -4550,56 +4892,120 @@
     "error": null
    },
    "burst": {
-    "state": "REJECTED",
-    "rating": "Reject",
-    "score": 0,
-    "trigger": "9m_volume",
+    "state": "WATCH_ONLY",
+    "rating": "Watch",
+    "score": 66,
+    "trigger": "range_expansion",
     "tags": [
+     "range_expansion",
      "9m_volume"
     ],
-    "day_gain_pct": -1.49,
-    "volume_ratio_20d": 0.54,
+    "day_gain_pct": -1.62,
+    "volume_ratio_20d": 0.66,
     "error": null
    },
    "scanner": {
-    "tags": [
-     "bull_flag"
-    ],
-    "labels": [
-     "bandera alcista"
-    ],
-    "rsi": 45.6
+    "tags": [],
+    "labels": [],
+    "rsi": 43.4
    },
    "news_ticker": "LINK-USD",
    "pipeline": {
-    "setup": null,
-    "verdict": null,
+    "setup": "burst",
+    "verdict": "WATCH",
     "stages": [
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "ok",
-      "text": "Bandera alcista · RSI 45,6"
+      "status": "na",
+      "text": "Hoy no aparece ninguna señal técnica (RSI 43,4)"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "2 noticias recientes de LINK-USD. La última: «ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP»",
-      "items": [
-       {
-        "title": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/chatgpt-identifies-the-cryptocurrency-that-could-pose-the-biggest-threat-to-xrp/?.tsrc=rss",
-        "time": "2026-12-27T16:07:54+00:00",
-        "tags": []
+      "text": "No hubo noticias de LINK-USD en las últimas horas: nada en contra"
+     },
+     {
+      "key": "plan",
+      "name": "Plan",
+      "status": "ok",
+      "text": "Si el precio llega a US$ 7,57, compra. Después vende con pérdida si baja a US$ 7,41 (stop) o con ganancia si sube a US$ 7,89 (objetivo)",
+      "plan": {
+       "entry": 7.57,
+       "stop": 7.41,
+       "target": 7.890000000000001
+      }
+     },
+     {
+      "key": "timemachine",
+      "name": "Time Machine",
+      "status": "ok",
+      "text": "Parejo: el precio llegó primero al objetivo en el 29,5 % de las simulaciones y al stop en el 69,5 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 30 de cada 100 (contando solo las que tocaron uno de los dos). En el pasado esta señal (ruptura del máximo de 20 días) apareció 24 veces en este activo: 10 llegaron al objetivo, 14 al stop y 0 a ninguno (resultado medio 0,25 veces lo arriesgado).",
+      "data": {
+       "ok": true,
+       "kind": "diario",
+       "mc": {
+        "replays": 5000,
+        "seed": 19,
+        "bars_left": 5,
+        "p_target": 0.2952,
+        "p_stop": 0.6954,
+        "p_neither": 0.0094,
+        "p_green": 0.3022,
+        "median_close": 7.54,
+        "p5_close": 6.68,
+        "p95_close": 8.51,
+        "avg_R": -0.1,
+        "r_at_target": 2.0,
+        "pool_sessions": 250,
+        "until": "5 ruedas",
+        "fan": [
+         [
+          7.57,
+          7.57,
+          7.57
+         ],
+         [
+          7.18,
+          7.57,
+          8.01
+         ],
+         [
+          7.02,
+          7.56,
+          8.18
+         ],
+         [
+          6.9,
+          7.55,
+          8.32
+         ],
+         [
+          6.77,
+          7.56,
+          8.43
+         ],
+         [
+          6.67,
+          7.55,
+          8.55
+         ]
+        ]
        },
-       {
-        "title": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027?",
-        "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/chainlink-has-outperformed-xrp-in-2026-what-could-that-mean-for-2027/?.tsrc=rss",
-        "time": "2026-12-27T13:19:58+00:00",
-        "tags": []
-       }
-      ]
+       "lean": "even",
+       "verdict": "Parejo: el precio llegó primero al objetivo en el 29,5 % de las simulaciones y al stop en el 69,5 %. Como la ganancia es 2 veces lo que se arriesga, alcanza con ganar 33 de cada 100 para empatar, y ganó 30 de cada 100 (contando solo las que tocaron uno de los dos).",
+       "history": {
+        "tag": "breakout_20d",
+        "label": "ruptura del máximo de 20 días",
+        "fired": 24,
+        "target": 10,
+        "stop": 14,
+        "neither": 0,
+        "avg_R": 0.25
+       },
+       "note": "Simulación con las 250 velas diarias de este activo. No es una predicción: balances, noticias y feriados pueden hacer lo que el último año no hizo."
+      }
      }
     ]
    },
@@ -4610,16 +5016,16 @@
    "kind": "cripto",
    "id": "avalanche-2",
    "label": "AVAX",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
    "last": 5.58,
-   "day_ch": -2.16,
+   "day_ch": -0.98,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 6.44,
+   "sma50": 6.39,
    "sma200": 7.5,
    "vcp": {
     "rating": "No VCP",
@@ -4628,7 +5034,7 @@
     "pattern": "Damaged",
     "pivot": 6.105082988739014,
     "stop": null,
-    "distance_pct": -6.59,
+    "distance_pct": -7.76,
     "contractions": 0,
     "trend_score": 14.3,
     "rs_score": 70,
@@ -4643,14 +5049,14 @@
     "tags": [
      "9m_volume"
     ],
-    "day_gain_pct": -0.89,
-    "volume_ratio_20d": 0.45,
+    "day_gain_pct": -1.25,
+    "volume_ratio_20d": 0.6,
     "error": null
    },
    "scanner": {
     "tags": [],
     "labels": [],
-    "rsi": 41.4
+    "rsi": 39.8
    },
    "news_ticker": "AVAX-USD",
    "pipeline": {
@@ -4661,7 +5067,7 @@
       "key": "scanner",
       "name": "Escáner",
       "status": "na",
-      "text": "Hoy no aparece ninguna señal técnica (RSI 41,4)"
+      "text": "Hoy no aparece ninguna señal técnica (RSI 39,8)"
      },
      {
       "key": "news",
@@ -4678,17 +5084,17 @@
    "kind": "cripto",
    "id": "tron",
    "label": "TRX",
-   "date": "2026-12-27",
-   "live_date": "2026-12-28",
-   "last": 0.284516,
-   "day_ch": -0.64,
+   "date": "2026-12-28",
+   "live_date": "2026-12-29",
+   "last": 0.286072,
+   "day_ch": 0.61,
    "source": "yahoo",
    "degraded": false,
    "score": 30,
    "signal": "VENTA",
    "stage4": true,
-   "sma50": 0.291114,
-   "sma200": 0.320317,
+   "sma50": 0.29042,
+   "sma200": 0.320157,
    "vcp": {
     "rating": "No VCP",
     "score": 46.1,
@@ -4696,7 +5102,7 @@
     "pattern": "Damaged",
     "pivot": 0.28334298729896545,
     "stop": null,
-    "distance_pct": 1.06,
+    "distance_pct": 0.36,
     "contractions": 0,
     "trend_score": 28.6,
     "rs_score": 90,
@@ -4704,25 +5110,22 @@
     "error": null
    },
    "burst": {
-    "state": "REJECTED",
-    "rating": "Reject",
-    "score": 0,
-    "trigger": "9m_volume",
+    "state": "WATCH_ONLY",
+    "rating": "Watch",
+    "score": 69,
+    "trigger": "range_expansion",
     "tags": [
+     "range_expansion",
      "9m_volume"
     ],
-    "day_gain_pct": 0.21,
-    "volume_ratio_20d": 0.46,
+    "day_gain_pct": -0.7,
+    "volume_ratio_20d": 0.8,
     "error": null
    },
    "scanner": {
-    "tags": [
-     "breakout_20d"
-    ],
-    "labels": [
-     "ruptura del máximo de 20 días"
-    ],
-    "rsi": 53.8
+    "tags": [],
+    "labels": [],
+    "rsi": 50.8
    },
    "news_ticker": "TRX-USD",
    "pipeline": {
@@ -4732,15 +5135,21 @@
      {
       "key": "scanner",
       "name": "Escáner",
-      "status": "ok",
-      "text": "Ruptura del máximo de 20 días · RSI 53,8"
+      "status": "na",
+      "text": "Hoy no aparece ninguna señal técnica (RSI 50,8)"
      },
      {
       "key": "news",
       "name": "Noticias",
       "status": "ok",
-      "text": "1 noticias recientes de TRX-USD. La última: «Justin Sun's Father Is Selling $223M in Tron Stock, With One Catch for Everyone Else»",
+      "text": "2 noticias recientes de TRX-USD. La última: «TRON (TRX) Adds 200,000 Accounts a Day, but There's A Catch»",
       "items": [
+       {
+        "title": "TRON (TRX) Adds 200,000 Accounts a Day, but There's A Catch",
+        "link": "https://beincrypto.com/tron-adds-200000-accounts-theres-catch/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+        "time": "2026-12-29T06:00:00+00:00",
+        "tags": []
+       },
        {
         "title": "Justin Sun's Father Is Selling $223M in Tron Stock, With One Catch for Everyone Else",
         "link": "https://beincrypto.com/justin-sun-father-selling-tron-stock/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
@@ -4769,6 +5178,17 @@
    "why": "Momentum Burst B (manual review only): revisar gráfico."
   },
   {
+   "kind": "cripto",
+   "id": "binancecoin",
+   "label": "BNB",
+   "setup": "burst",
+   "score": 71,
+   "rating": "B",
+   "trigger": 462.38,
+   "stop": 451.79,
+   "why": "Momentum Burst B (manual review only): revisar gráfico."
+  },
+  {
    "kind": "byma",
    "id": "TGSU2",
    "label": "TGSU2",
@@ -4777,6 +5197,17 @@
    "rating": "Watch",
    "trigger": 8295.0,
    "stop": 8275.0,
+   "why": "Momentum Burst Watch (watch only): revisar gráfico."
+  },
+  {
+   "kind": "cripto",
+   "id": "tron",
+   "label": "TRX",
+   "setup": "burst",
+   "score": 69,
+   "rating": "Watch",
+   "trigger": 0.28,
+   "stop": 0.28,
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   },
   {
@@ -4813,6 +5244,17 @@
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   },
   {
+   "kind": "cripto",
+   "id": "bitcoin",
+   "label": "BTC",
+   "setup": "burst",
+   "score": 68,
+   "rating": "Watch",
+   "trigger": 48965.03,
+   "stop": 47681.77,
+   "why": "Momentum Burst Watch (watch only): revisar gráfico."
+  },
+  {
    "kind": "byma",
    "id": "BYMA",
    "label": "BYMA",
@@ -4821,6 +5263,17 @@
    "rating": "Watch",
    "trigger": 243.5,
    "stop": 236.0,
+   "why": "Momentum Burst Watch (watch only): revisar gráfico."
+  },
+  {
+   "kind": "cripto",
+   "id": "solana",
+   "label": "SOL",
+   "setup": "burst",
+   "score": 67,
+   "rating": "Watch",
+   "trigger": 60.01,
+   "stop": 58.08,
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   },
   {
@@ -4835,6 +5288,17 @@
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   },
   {
+   "kind": "cripto",
+   "id": "chainlink",
+   "label": "LINK",
+   "setup": "burst",
+   "score": 66,
+   "rating": "Watch",
+   "trigger": 7.57,
+   "stop": 7.41,
+   "why": "Momentum Burst Watch (watch only): revisar gráfico."
+  },
+  {
    "kind": "adr",
    "id": "PAM",
    "label": "PAM",
@@ -4843,6 +5307,17 @@
    "rating": "Watch",
    "trigger": 71.03,
    "stop": 70.72,
+   "why": "Momentum Burst Watch (watch only): revisar gráfico."
+  },
+  {
+   "kind": "cripto",
+   "id": "ripple",
+   "label": "XRP",
+   "setup": "burst",
+   "score": 62,
+   "rating": "Watch",
+   "trigger": 0.77,
+   "stop": 0.76,
    "why": "Momentum Burst Watch (watch only): revisar gráfico."
   },
   {
@@ -6026,6 +6501,445 @@
  },
  "news": [
   {
+   "ticker": "ETH-USD",
+   "touches": [
+    "ETH-USD",
+    "SOL-USD"
+   ],
+   "title": "Crypto Apps Dominate Revenue as Ethereum and Solana Base Chains Capture Less",
+   "link": "https://www.ccn.com/news/crypto/crypto-apps-revenue-ethereum-solana-blockchains/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T12:47:16+00:00",
+   "tags": [],
+   "new": true,
+   "id": "13c782f0803a8550",
+   "form": null
+  },
+  {
+   "ticker": "XRP-USD",
+   "touches": [
+    "XRP-USD"
+   ],
+   "title": "XRP 5-Year Outlook: Is This Cryptocurrency Worth Buying Right Now?",
+   "link": "https://www.fool.com/investing/2026/12/29/xrp-5-year-outlook-is-this-cryptocurrency-worth-buying-right-now/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T12:20:02+00:00",
+   "tags": [],
+   "new": true,
+   "id": "37e082910735cf2e",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
+   "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T12:16:51+00:00",
+   "tags": [
+    "macro"
+   ],
+   "new": true,
+   "id": "9ad9d43cc99f79e2",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "$100,000 In Bitcoin Fund GBTC Costs $1,250 A Year Extra. Leaving May Now Be Free Of Tax",
+   "link": "https://www.trefis.com/stock/gbtc/articles/639486/100-000-in-bitcoin-fund-gbtc-costs-1-250-a-year-extra-leaving-may-now-be-free-of-tax/2026-12-29?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T12:05:41+00:00",
+   "tags": [],
+   "new": true,
+   "id": "ed23d7ed2dcd2cf2",
+   "form": null
+  },
+  {
+   "ticker": "MELI",
+   "touches": [
+    "MELI"
+   ],
+   "title": "Can MELI's Credit Card Cohorts Unlock Stronger Lending Returns?",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/melis-credit-card-cohorts-unlock-115900405.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T11:59:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "178207fec51d0974",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin’s ‘Lost Decade’ May Already Be Half Over — Why Benjamin Cowen Is Buying Despite $35K Risk",
+   "link": "https://www.ccn.com/news/crypto/bitcoin-benjamin-cowen-lost-decade-already-half-over/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T11:52:16+00:00",
+   "tags": [],
+   "new": true,
+   "id": "d4a58b215b599691",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "AI could bust the encryption that guards bank accounts within 5 years, experts say. Protect your money now",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ai-could-bust-encryption-guards-113000054.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T11:30:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "c524abe2636732bb",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Strategy Should “Admit Its Business Model Failed,” per Peter Schiff. Adam Back Says Buy More Bitcoin. Who’s Right?",
+   "link": "https://www.tikr.com/blog/strategy-should-admit-its-business-model-failed-per-peter-schiff-adam-back-says-buy-more-bitcoin-whos-right?ref=yahoofinance&tlnk=yf-261229-36332grr&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T10:18:43+00:00",
+   "tags": [],
+   "new": true,
+   "id": "4990fb12e48949f8",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin’s 2026 Price Prediction Misses — Here’s How Its Biggest Bulls Got It Wrong",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-s-2026-price-prediction-misses-here-s-how-its-biggest-bulls-got-it-wrong/cNdwoYBRaOX?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T10:16:50+00:00",
+   "tags": [],
+   "new": true,
+   "id": "55b73b3608140f5a",
+   "form": null
+  },
+  {
+   "ticker": "XRP-USD",
+   "touches": [
+    "XRP-USD"
+   ],
+   "title": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now?",
+   "link": "https://www.fool.com/investing/2026/12/29/ripple-makes-quantum-security-a-new-priority-for-the-xrp-blockchain-is-xrp-a-buy-now/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T09:50:02+00:00",
+   "tags": [],
+   "new": true,
+   "id": "17ac635a487eb6b7",
+   "form": null
+  },
+  {
+   "ticker": "SOL-USD",
+   "touches": [
+    "SOL-USD"
+   ],
+   "title": "Coinbase’s Christmas Day Theft Followed 340 Tests at Other Exchanges, BitOK Says",
+   "link": "https://unchainedcrypto.com/coinbases-christmas-day-theft-followed-340-tests-at-other-exchanges-bitok-says/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T09:30:07+00:00",
+   "tags": [],
+   "new": true,
+   "id": "977bd833171ea483",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Kazakhstan Starts Sending Mined Bitcoin to Its State Crypto Reserve",
+   "link": "https://beincrypto.com/kazakhstan-starts-sending-mined-bitcoin-crypto-reserve/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T09:19:09+00:00",
+   "tags": [],
+   "new": true,
+   "id": "ef1035d7df51a45c",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Veteran Options Trader Tom Sosnoff Calls Bitcoin Rally A 'Contrarian Play' For 2027, Sets ‘Made Up’ Year-End Target",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/veteran-options-trader-tom-sosnoff-calls-bitcoin-rally-a-contrarian-play-for-2027-sets-made-up-year-end-target/cNdwVheRaOB?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T08:51:55+00:00",
+   "tags": [],
+   "new": true,
+   "id": "59f510d9f44a1f2d",
+   "form": null
+  },
+  {
+   "ticker": "ETH-USD",
+   "touches": [
+    "ETH-USD",
+    "SOL-USD",
+    "XRP-USD"
+   ],
+   "title": "Bitrue Offers 80,000 USDT on Quantum-Resistant Crypto to Watch in 2027",
+   "link": "https://beincrypto.com/bitrue-offers-80000-usdt-quantum-resistant/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T08:27:07+00:00",
+   "tags": [
+    "macro"
+   ],
+   "new": true,
+   "id": "c7b43722dcec835f",
+   "form": null
+  },
+  {
+   "ticker": "ETH-USD",
+   "touches": [
+    "ETH-USD"
+   ],
+   "title": "LlamaRisk proposes unwinding $477M of rsETH and osETH loans on Aave",
+   "link": "https://cryptonews.com/news/llamarisk-aave-rseth-oseth-unwind-477m/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T08:08:09+00:00",
+   "tags": [],
+   "new": true,
+   "id": "d17433b9492c21fd",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Russia's Crypto Mining Law Has a 5-Year Prison Term. Few Miners Will Ever See It",
+   "link": "https://beincrypto.com/russia-crypto-mining-law-5-year-prison/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T07:53:38+00:00",
+   "tags": [],
+   "new": true,
+   "id": "f3620ca33dc41e3f",
+   "form": null
+  },
+  {
+   "ticker": "MELI",
+   "touches": [
+    "MELI"
+   ],
+   "title": "Shopify Is Near a Record, but 100 Times Operating Profit “Makes It Tough to Own.” Time to Take Profits?",
+   "link": "https://www.tikr.com/blog/shopify-is-near-a-record-but-100-times-operating-profit-makes-it-tough-to-own-time-to-take-profits?ref=yahoofinance&tlnk=yf-261229-8mj59589&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T07:36:41+00:00",
+   "tags": [],
+   "new": true,
+   "id": "8dcd8a3ed7d086c6",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin Could Be Near The End Of Crypto Winter, But A Quantum Upgrade May Be Its Next Catalyst, Says VanEck’s Matthew Sigel",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-catalyst-2023-banking-crisis-vaneck-matthew-sigel/cNdwmgsRaO4?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T07:35:34+00:00",
+   "tags": [
+    "analyst"
+   ],
+   "new": true,
+   "id": "0c5e16c5822b73d6",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Aptos CTO says hype won't save blockchains that can't deliver on security",
+   "link": "https://www.thestreet.com/crypto/markets/aptos-cto-says-hype-wont-save-blockchains-that-cant-deliver-on-security?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T07:30:00+00:00",
+   "tags": [
+    "analyst"
+   ],
+   "new": true,
+   "id": "0f02dafab8b91044",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin Lost Nearly Half Its Value This Year —  Why Are Most ETF Investors Still Holding On?",
+   "link": "https://stocktwits.com/news-articles/markets/equity/bitcoin-lost-nearly-half-its-value-this-year-why-are-most-etf-investors-still-holding-on/cNdwjyIRaOd?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T06:41:36+00:00",
+   "tags": [],
+   "new": true,
+   "id": "4899fb7183a9f4c8",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin pinned below $49,000 as weak spot demand, ETF outflows weigh",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-above-49-000-062350613.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T06:23:50+00:00",
+   "tags": [],
+   "new": true,
+   "id": "51a886f05d4bc7a1",
+   "form": null
+  },
+  {
+   "ticker": "TRX-USD",
+   "touches": [
+    "TRX-USD"
+   ],
+   "title": "TRON (TRX) Adds 200,000 Accounts a Day, but There's A Catch",
+   "link": "https://beincrypto.com/tron-adds-200000-accounts-theres-catch/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T06:00:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "660fd95f2daa5d82",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says",
+   "link": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-futures-open-interest-hits-14-month-high-as-traders-brace-for-a-big-price-move-glassnode-says/cNdwXzzRaaq?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T02:58:05+00:00",
+   "tags": [
+    "macro"
+   ],
+   "new": true,
+   "id": "d3132e3215f78826",
+   "form": null
+  },
+  {
+   "ticker": "BNB-USD",
+   "touches": [
+    "BNB-USD"
+   ],
+   "title": "CZ's YZi Labs Buys Nearly 483,000 BNB Standard Shares, SEC Filing Shows",
+   "link": "https://www.cryptoprowl.com/releases/czs-yzi-labs-buys-nearly-483000-bnb-standard-shares-sec-filing-shows-8551?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T01:45:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "cb79481739c8b03a",
+   "form": null
+  },
+  {
+   "ticker": "ETH-USD",
+   "touches": [
+    "ETH-USD"
+   ],
+   "title": "Aave DAO Approves Up to 39,639 ETH to Clear Remaining Kelp Exploit Debt",
+   "link": "https://www.cryptoprowl.com/releases/aave-dao-approves-up-to-39639-eth-to-clear-remaining-kelp-exploit-debt-8550?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T01:34:00+00:00",
+   "tags": [
+    "regulatory"
+   ],
+   "new": true,
+   "id": "169f60c439a36e9e",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "U.S. targets crypto scheme promising 3,000% returns",
+   "link": "https://www.thestreet.com/crypto/markets/us-targets-crypto-scheme-promising-3000-returns?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T01:00:00+00:00",
+   "tags": [],
+   "new": true,
+   "id": "480af69ca7fbd7df",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD"
+   ],
+   "title": "Hive chairman says strong results get lost when Bitcoin and Nvidia fall",
+   "link": "https://www.thestreet.com/crypto/markets/hive-chairman-says-strong-results-get-lost-when-bitcoin-and-nvidia-fall?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-29T00:00:00+00:00",
+   "tags": [
+    "earnings"
+   ],
+   "new": true,
+   "id": "0d3fcb81640d15b0",
+   "form": null
+  },
+  {
+   "ticker": "BTC-USD",
+   "touches": [
+    "BTC-USD",
+    "ETH-USD",
+    "SOL-USD"
+   ],
+   "title": "Crypto Market Today, Dec. 28: Bitcoin and Ethereum Slide as U.S. Strikes on Cuba Heighten Geopolitical Tensions Further",
+   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/28/crypto-market-today-dec-28-bitcoin-and-ethereum-slide-as-u-s-strikes-on-cuba-heighten-geopolitical-tensions-further/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "kind": "headline",
+   "time": "2026-12-28T22:46:38+00:00",
+   "tags": [],
+   "new": true,
+   "id": "b5818d4ce46106da",
+   "form": null
+  },
+  {
    "ticker": "BTC-USD",
    "touches": [
     "BTC-USD"
@@ -6036,7 +6950,7 @@
    "kind": "headline",
    "time": "2026-12-28T22:29:30+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "2ddce6770d715ac3",
    "form": null
   },
@@ -6051,7 +6965,7 @@
    "kind": "headline",
    "time": "2026-12-28T22:16:55+00:00",
    "tags": [],
-   "new": true,
+   "new": false,
    "id": "cf48f1c6a99e6c8b",
    "form": null
   },
@@ -6068,23 +6982,8 @@
    "kind": "headline",
    "time": "2026-12-28T21:33:36+00:00",
    "tags": [],
-   "new": true,
-   "id": "36a35eca12635c28",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Economist who called 2008 crash says 'ride Bitcoin down to zero'",
-   "link": "https://www.thestreet.com/crypto/markets/economist-who-called-2008-crash-says-ride-bitcoin-down-to-zero?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T21:10:00+00:00",
-   "tags": [],
    "new": false,
-   "id": "f683afc771d3a44a",
+   "id": "36a35eca12635c28",
    "form": null
   },
   {
@@ -6103,36 +7002,6 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Sector Update: Financial Stocks Edge Lower Late Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-205737325.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T20:57:37+00:00",
-   "tags": [],
-   "new": false,
-   "id": "e1fd3df8f6f37b31",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T20:16:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "960f515f288811bd",
-   "form": null
-  },
-  {
    "ticker": "ETH-USD",
    "touches": [
     "ETH-USD",
@@ -6146,21 +7015,6 @@
    "tags": [],
    "new": false,
    "id": "3cb2d07fe46ec72c",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Peter Schiff Sees a Disaster Brewing at MicroStrategy After Latest Bitcoin Move",
-   "link": "https://beincrypto.com/peter-schiff-microstrategy-strc-bitcoin-warning/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T19:51:53+00:00",
-   "tags": [],
-   "new": false,
-   "id": "a13fd28d55e070f6",
    "form": null
   },
   {
@@ -6181,23 +7035,6 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
-   "link": "https://www.cryptoprowl.com/releases/strategy-pauses-bitcoin-buying-to-fund-243-million-strc-buyback-strive-adds-94-btc-8547?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T19:19:00+00:00",
-   "tags": [
-    "capital"
-   ],
-   "new": false,
-   "id": "4c98d25560069da8",
-   "form": null
-  },
-  {
    "ticker": "ETH-USD",
    "touches": [
     "ETH-USD"
@@ -6213,69 +7050,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "ETH-USD",
    "touches": [
-    "BTC-USD"
-   ],
-   "title": "Donald Trump bombed Cuba, Bitcoin and gold both fell",
-   "link": "https://www.thestreet.com/crypto/markets/donald-trump-bombed-cuba-bitcoin-and-gold-both-fell?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T18:56:30+00:00",
-   "tags": [],
-   "new": false,
-   "id": "647a720a428c76cb",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Sector Update: Financial Stocks Edge Lower Monday Afternoon",
-   "link": "https://finance.yahoo.com/markets/stocks/articles/sector-financial-stocks-edge-lower-185159109.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T18:51:59+00:00",
-   "tags": [],
-   "new": false,
-   "id": "f8c08d6397d63d03",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Is this bitcoin's Santa Claus rally?",
-   "link": "http://videos.coindesk.com/previews/k3O4qzbG?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T18:39:20+00:00",
-   "tags": [],
-   "new": false,
-   "id": "21fedbc5318ce3e0",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin’s Mining Difficulty Has Fallen 14.6% in 2026. Could the Unusual Mining Slowdown Affect BTC’s Next Recovery?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/28/bitcoins-mining-difficulty-has-fallen-14-6-in-2026-could-the-unusual-mining-slowdown-affect-btcs-next-recovery/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T18:35:30+00:00",
-   "tags": [],
-   "new": false,
-   "id": "39bab06a89ea6972",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD",
     "ETH-USD",
     "XRP-USD"
    ],
@@ -6287,21 +7063,6 @@
    "tags": [],
    "new": false,
    "id": "10684c9698eef853",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin support and resistance zones as BTC trades near $48,600",
-   "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-support-resistance-zones-btc-181632063.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T18:16:32+00:00",
-   "tags": [],
-   "new": false,
-   "id": "703c71ceea033661",
    "form": null
   },
   {
@@ -6320,54 +7081,8 @@
    "form": null
   },
   {
-   "ticker": "BTC-USD",
+   "ticker": "DOGE-USD",
    "touches": [
-    "BTC-USD"
-   ],
-   "title": "Trump Drops Bombs on Cuba, Bitcoin Drops Below $48,000",
-   "link": "https://decrypt.co/385682/trump-drops-bombs-cuba-bitcoin-drops-below?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T17:50:47+00:00",
-   "tags": [],
-   "new": false,
-   "id": "6dbd916b86c1ae0e",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor “Forced Shareholders to Sell Their Bitcoin”",
-   "link": "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-below-50k-schiff-says-saylor-forced-shareholders-to-sell-their-bitcoin?ref=yahoofinance&tlnk=yf-261228-xqfhv892&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T17:33:39+00:00",
-   "tags": [],
-   "new": false,
-   "id": "18962f67e624dce6",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Bitcoin Drives Crypto Market’s Rebound as ETF Outflows Hit $7.4B in 2026",
-   "link": "https://www.cryptoprowl.com/releases/bitcoin-drives-crypto-markets-rebound-as-etf-outflows-hit-74b-in-2026-8546?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T17:32:00+00:00",
-   "tags": [],
-   "new": false,
-   "id": "1f578fc58d108164",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD",
     "DOGE-USD",
     "ETH-USD",
     "XRP-USD"
@@ -6380,21 +7095,6 @@
    "tags": [],
    "new": false,
    "id": "fd9421604aa2c1c2",
-   "form": null
-  },
-  {
-   "ticker": "BTC-USD",
-   "touches": [
-    "BTC-USD"
-   ],
-   "title": "Coinbase Cratered 57% From Above $250 And I Still Can’t Stop Buying the Wreck",
-   "link": "https://247wallst.com/investing/2026/12/28/coinbase-cratered-57-from-above-250-and-i-still-cant-stop-buying-the-wreck/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-28T17:23:38+00:00",
-   "tags": [],
-   "new": false,
-   "id": "92ffc5b076220921",
    "form": null
   },
   {
@@ -6568,152 +7268,6 @@
    "tags": [],
    "new": false,
    "id": "c88b8d1a7cd3a02d",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD",
-    "SOL-USD"
-   ],
-   "title": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
-   "link": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T22:07:44+00:00",
-   "tags": [],
-   "new": false,
-   "id": "ab9215e54048221e",
-   "form": null
-  },
-  {
-   "ticker": "XRP-USD",
-   "touches": [
-    "XRP-USD"
-   ],
-   "title": "How High Could XRP Go Without Mass Banking Adoption? ChatGPT Gives a Surprising Answer",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/how-high-could-xrp-go-without-mass-banking-adoption-chatgpt-gives-a-surprising-answer/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T21:23:50+00:00",
-   "tags": [],
-   "new": false,
-   "id": "c662769adcc3779d",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD"
-   ],
-   "title": "Only 0.035% of Scroll’s SCR has left for Ethereum days before exchanges switch",
-   "link": "https://www.coinspeaker.com/scroll-scr-migration-ethereum-exchanges-december-31/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T20:39:17+00:00",
-   "tags": [],
-   "new": false,
-   "id": "e6182d73298917c7",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD"
-   ],
-   "title": "Ethereum Users Lost Money to a “Hi” They Say They Never Sent",
-   "link": "https://beincrypto.com/debank-hack-hi-bug-wallets-refunded/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T20:30:00+00:00",
-   "tags": [
-    "risk"
-   ],
-   "new": false,
-   "id": "9429b2eedba373bf",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD"
-   ],
-   "title": "Bybit froze 604,095 USDC tied to Coinbase exploit, investigator says",
-   "link": "https://cryptonews.com/news/bybit-freezes-coinbase-exploit-usdc/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T20:23:47+00:00",
-   "tags": [],
-   "new": false,
-   "id": "0403937056776ae5",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD",
-    "LINK-USD",
-    "SOL-USD",
-    "XRP-USD"
-   ],
-   "title": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/chatgpt-identifies-the-cryptocurrency-that-could-pose-the-biggest-threat-to-xrp/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T16:07:54+00:00",
-   "tags": [],
-   "new": false,
-   "id": "ceb0e900a54e20e5",
-   "form": null
-  },
-  {
-   "ticker": "BNB-USD",
-   "touches": [
-    "BNB-USD",
-    "ETH-USD",
-    "SOL-USD",
-    "XRP-USD"
-   ],
-   "title": "XRP could post worst-ever Q4 loss",
-   "link": "https://www.thestreet.com/crypto/markets/xrp-could-post-worst-ever-q4-loss?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T15:19:37+00:00",
-   "tags": [],
-   "new": false,
-   "id": "c21a328f204bf816",
-   "form": null
-  },
-  {
-   "ticker": "ETH-USD",
-   "touches": [
-    "ETH-USD",
-    "LINK-USD",
-    "XRP-USD"
-   ],
-   "title": "Chainlink Has Outperformed XRP in 2026. What Could That Mean for 2027?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/chainlink-has-outperformed-xrp-in-2026-what-could-that-mean-for-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T13:19:58+00:00",
-   "tags": [],
-   "new": false,
-   "id": "2f1e40cba481537e",
-   "form": null
-  },
-  {
-   "ticker": "DOGE-USD",
-   "touches": [
-    "DOGE-USD"
-   ],
-   "title": "Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC?",
-   "link": "https://247wallst.com/investing/cryptocurrency/2026/12/27/bitcoin-is-down-nearly-19-in-a-month-why-are-ethereum-and-dogecoin-holding-up-better-than-btc/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "kind": "headline",
-   "time": "2026-12-27T13:01:05+00:00",
-   "tags": [],
-   "new": false,
-   "id": "02f91aedaac9fb87",
    "form": null
   }
  ],
@@ -10028,8 +10582,8 @@
      415.9705
     ],
     [
-     "2026-12-27",
-     464.0796
+     "2026-12-28",
+     462.3769
     ]
    ],
    "why": "Dos mínimos en 407,59 y 415,97 con rebote a 467,94. Entrada si cierra arriba de 467,94."
@@ -10061,8 +10615,8 @@
      0.0426
     ],
     [
-     "2026-12-27",
-     0.048
+     "2026-12-28",
+     0.0475
     ]
    ],
    "why": "Dos mínimos en 0,0418 y 0,0426 con rebote a 0,0509. Entrada si cierra arriba de 0,0509."
@@ -10234,8 +10788,8 @@
      53.0034
     ],
     [
-     "2026-12-27",
-     59.7468
+     "2026-12-28",
+     60.0131
     ]
    ],
    "why": "Dos mínimos en 53,33 y 53,00 con rebote a 63,20. Entrada si cierra arriba de 63,20."
