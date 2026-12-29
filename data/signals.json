@@ -5347,13 +5347,13 @@
  "intraday": {
   "enabled": true,
   "date": "2026-12-29",
-  "time_ny": "09:54",
+  "time_ny": "10:14",
   "symbols": {
    "YPF": {
     "symbol": "YPF",
     "date": "2026-12-29",
-    "status": "waiting",
-    "status_es": "esperando",
+    "status": "triggered",
+    "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
      "high": 38.35,
@@ -5362,16 +5362,215 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 6327
+     "avg_volume": 6452
     },
     "level": 38.35,
     "last": {
-     "bar_start": "09:45",
-     "close": 38.12,
-     "vs_level_pct": -0.61
+     "bar_start": "10:05",
+     "close": 38.52,
+     "vs_level_pct": 0.44
     },
-    "trigger": null,
-    "reason": "last close $38.12 (9:45 bar), $0.23 under the range high $38.35 (-0.61%)"
+    "trigger": {
+     "time": "10:00 AM",
+     "close_time": "10:00",
+     "bar_start": "09:55",
+     "bar_index": 5,
+     "price": 38.44,
+     "close": 38.43989944458008,
+     "volume": 1372,
+     "volume_x": 0.21,
+     "pct_over": 0.23
+    },
+    "reason": "the 9:55 bar closed above the range high",
+    "plan": {
+     "entry": 38.44,
+     "stop": 38.14,
+     "target": 38.74,
+     "risk": 0.3,
+     "reward_risk": 1.0,
+     "flat_by": "15:55",
+     "stop_label": "medio del rango de apertura"
+    },
+    "timemachine": {
+     "ok": true,
+     "kind": "intradía",
+     "mc": {
+      "replays": 10000,
+      "seed": 19,
+      "bars_left": 71,
+      "p_target": 0.4116,
+      "p_stop": 0.5877,
+      "p_neither": 0.0007,
+      "p_green": 0.4122,
+      "median_close": 38.26,
+      "p5_close": 37.04,
+      "p95_close": 39.53,
+      "avg_R": -0.176,
+      "r_at_target": 1.0,
+      "pool_sessions": 56,
+      "until": "15:55",
+      "fan": [
+       [
+        38.44,
+        38.44,
+        38.44
+       ],
+       [
+        38.01,
+        38.39,
+        38.77
+       ],
+       [
+        37.87,
+        38.36,
+        38.89
+       ],
+       [
+        37.76,
+        38.35,
+        38.98
+       ],
+       [
+        37.68,
+        38.34,
+        39.04
+       ],
+       [
+        37.65,
+        38.38,
+        39.13
+       ],
+       [
+        37.62,
+        38.38,
+        39.13
+       ],
+       [
+        37.56,
+        38.39,
+        39.17
+       ],
+       [
+        37.52,
+        38.35,
+        39.22
+       ],
+       [
+        37.45,
+        38.33,
+        39.23
+       ],
+       [
+        37.41,
+        38.33,
+        39.27
+       ],
+       [
+        37.35,
+        38.32,
+        39.28
+       ],
+       [
+        37.33,
+        38.31,
+        39.33
+       ],
+       [
+        37.32,
+        38.3,
+        39.31
+       ],
+       [
+        37.28,
+        38.28,
+        39.33
+       ],
+       [
+        37.26,
+        38.28,
+        39.37
+       ],
+       [
+        37.24,
+        38.3,
+        39.41
+       ],
+       [
+        37.2,
+        38.32,
+        39.42
+       ],
+       [
+        37.16,
+        38.29,
+        39.42
+       ],
+       [
+        37.16,
+        38.29,
+        39.49
+       ],
+       [
+        37.17,
+        38.29,
+        39.48
+       ],
+       [
+        37.14,
+        38.29,
+        39.5
+       ],
+       [
+        37.12,
+        38.27,
+        39.49
+       ],
+       [
+        37.09,
+        38.25,
+        39.49
+       ],
+       [
+        37.06,
+        38.24,
+        39.52
+       ]
+      ]
+     },
+     "lean": "stop",
+     "verdict": "En contra: el precio llegó primero al objetivo en el 41,2 % de las simulaciones y al stop en el 58,8 %.",
+     "history": {
+      "label": "la misma ruptura en las sesiones reales",
+      "fired": 28,
+      "sessions": 56,
+      "target": 11,
+      "stop": 9,
+      "neither": 8,
+      "avg_R": 0.064
+     },
+     "note": "A simulation built from YPF's own last 56 full sessions. It is not a prediction: earnings, news and halts can do things those sessions never did. Same seed, same numbers."
+    },
+    "risk": {
+     "verdict": "BLOCK",
+     "reasons": [
+      "el mercado está flojo y el motor no compra (exposure-coach: techo 15 %, priorizar liquidez)"
+     ],
+     "units": 65.0,
+     "notional": 2498.6,
+     "max_loss": 19.5,
+     "ticket": {
+      "symbol": "YPF",
+      "side": "compra",
+      "units": 65.0,
+      "type": "bracket",
+      "entry": 38.44,
+      "stop": 38.14,
+      "target": 38.74,
+      "flat_by": "15:55",
+      "text": "Comprar 65 YPF a mercado, stop 38,14, objetivo 38,74 y cerrar a las 15:55 NY",
+      "sent": false
+     }
+    }
    },
    "GGAL": {
     "symbol": "GGAL",
@@ -5390,18 +5589,18 @@
     },
     "level": 32.19,
     "last": {
-     "bar_start": "09:45",
-     "close": 31.82,
-     "vs_level_pct": -1.16
+     "bar_start": "10:05",
+     "close": 32.09,
+     "vs_level_pct": -0.32
     },
     "trigger": null,
-    "reason": "last close $31.82 (9:45 bar), $0.38 under the range high $32.19 (-1.16%)"
+    "reason": "last close $32.09 (10:05 bar), $0.10 under the range high $32.19 (-0.32%)"
    },
    "PAM": {
     "symbol": "PAM",
     "date": "2026-12-29",
-    "status": "waiting",
-    "status_es": "esperando",
+    "status": "triggered",
+    "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
      "high": 71.54,
@@ -5410,16 +5609,60 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 1135
+     "avg_volume": 2063
     },
     "level": 71.54,
     "last": {
-     "bar_start": "09:45",
-     "close": 70.93,
-     "vs_level_pct": -0.85
+     "bar_start": "10:05",
+     "close": 71.22,
+     "vs_level_pct": -0.45
     },
-    "trigger": null,
-    "reason": "last close $70.93 (9:45 bar), $0.61 under the range high $71.54 (-0.85%)"
+    "trigger": {
+     "time": "9:55 AM",
+     "close_time": "09:55",
+     "bar_start": "09:50",
+     "bar_index": 4,
+     "price": 71.57,
+     "close": 71.56500244140625,
+     "volume": 6320,
+     "volume_x": 3.06,
+     "pct_over": 0.03
+    },
+    "reason": "the 9:50 bar closed above the range high",
+    "plan": {
+     "entry": 71.57,
+     "stop": 71.07,
+     "target": 72.07,
+     "risk": 0.5,
+     "reward_risk": 1.0,
+     "flat_by": "15:55",
+     "stop_label": "medio del rango de apertura"
+    },
+    "timemachine": {
+     "ok": false,
+     "error": "only 1 full session(s) of PAM before 2026-12-29 in the data; the time machine needs at least 20"
+    },
+    "risk": {
+     "verdict": "BLOCK",
+     "reasons": [
+      "el mercado está flojo y el motor no compra (exposure-coach: techo 15 %, priorizar liquidez)"
+     ],
+     "units": 34.0,
+     "notional": 2433.38,
+     "max_loss": 17.0,
+     "ticket": {
+      "symbol": "PAM",
+      "side": "compra",
+      "units": 34.0,
+      "type": "bracket",
+      "entry": 71.57,
+      "stop": 71.07,
+      "target": 72.07,
+      "flat_by": "15:55",
+      "text": "Comprar 34 PAM a mercado, stop 71,07, objetivo 72,07 y cerrar a las 15:55 NY",
+      "sent": false
+     }
+    }
    },
    "BMA": {
     "symbol": "BMA",
@@ -5428,37 +5671,37 @@
     "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
-     "high": 59.16,
+     "high": 59.35,
      "low": 58.19,
      "minutes": 15,
-     "bars": 1,
+     "bars": 2,
      "of": 3,
      "complete": true,
-     "avg_volume": 0
+     "avg_volume": 1278
     },
-    "level": 59.16,
+    "level": 59.35,
     "last": {
-     "bar_start": "09:45",
-     "close": 59.35,
-     "vs_level_pct": 0.32
+     "bar_start": "10:05",
+     "close": 59.5,
+     "vs_level_pct": 0.25
     },
     "trigger": {
-     "time": "9:50 AM",
-     "close_time": "09:50",
-     "bar_start": "09:45",
-     "bar_index": 3,
-     "price": 59.35,
-     "close": 59.349998474121094,
-     "volume": 535,
-     "volume_x": null,
-     "pct_over": 0.32
+     "time": "10:10 AM",
+     "close_time": "10:10",
+     "bar_start": "10:05",
+     "bar_index": 7,
+     "price": 59.5,
+     "close": 59.5,
+     "volume": 1752,
+     "volume_x": 1.37,
+     "pct_over": 0.25
     },
-    "reason": "the 9:45 bar closed above the range high",
+    "reason": "the 10:05 bar closed above the range high",
     "plan": {
-     "entry": 59.35,
-     "stop": 58.67,
-     "target": 60.03,
-     "risk": 0.68,
+     "entry": 59.5,
+     "stop": 58.77,
+     "target": 60.23,
+     "risk": 0.73,
      "reward_risk": 1.0,
      "flat_by": "15:55",
      "stop_label": "medio del rango de apertura"
@@ -5473,18 +5716,18 @@
       "el mercado está flojo y el motor no compra (exposure-coach: techo 15 %, priorizar liquidez)"
      ],
      "units": 42.0,
-     "notional": 2492.7,
-     "max_loss": 28.56,
+     "notional": 2499.0,
+     "max_loss": 30.66,
      "ticket": {
       "symbol": "BMA",
       "side": "compra",
       "units": 42.0,
       "type": "bracket",
-      "entry": 59.35,
-      "stop": 58.67,
-      "target": 60.03,
+      "entry": 59.5,
+      "stop": 58.77,
+      "target": 60.23,
       "flat_by": "15:55",
-      "text": "Comprar 42 BMA a mercado, stop 58,67, objetivo 60,03 y cerrar a las 15:55 NY",
+      "text": "Comprar 42 BMA a mercado, stop 58,77, objetivo 60,23 y cerrar a las 15:55 NY",
       "sent": false
      }
     }
@@ -5492,8 +5735,8 @@
    "VIST": {
     "symbol": "VIST",
     "date": "2026-12-29",
-    "status": "waiting",
-    "status_es": "esperando",
+    "status": "triggered",
+    "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
      "high": 53.3,
@@ -5502,16 +5745,215 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 8538
+     "avg_volume": 8687
     },
     "level": 53.3,
     "last": {
-     "bar_start": "09:45",
-     "close": 53.14,
-     "vs_level_pct": -0.3
+     "bar_start": "10:05",
+     "close": 53.63,
+     "vs_level_pct": 0.62
     },
-    "trigger": null,
-    "reason": "last close $53.14 (9:45 bar), $0.16 under the range high $53.30 (-0.30%)"
+    "trigger": {
+     "time": "9:55 AM",
+     "close_time": "09:55",
+     "bar_start": "09:50",
+     "bar_index": 4,
+     "price": 53.38,
+     "close": 53.38029861450195,
+     "volume": 7228,
+     "volume_x": 0.83,
+     "pct_over": 0.15
+    },
+    "reason": "the 9:50 bar closed above the range high",
+    "plan": {
+     "entry": 53.38,
+     "stop": 53.06,
+     "target": 53.7,
+     "risk": 0.32,
+     "reward_risk": 1.0,
+     "flat_by": "15:55",
+     "stop_label": "medio del rango de apertura"
+    },
+    "timemachine": {
+     "ok": true,
+     "kind": "intradía",
+     "mc": {
+      "replays": 10000,
+      "seed": 19,
+      "bars_left": 72,
+      "p_target": 0.4943,
+      "p_stop": 0.5056,
+      "p_neither": 0.0001,
+      "p_green": 0.4943,
+      "median_close": 53.15,
+      "p5_close": 51.4,
+      "p95_close": 54.93,
+      "avg_R": -0.011,
+      "r_at_target": 1.0,
+      "pool_sessions": 55,
+      "until": "15:55",
+      "fan": [
+       [
+        53.38,
+        53.38,
+        53.38
+       ],
+       [
+        52.71,
+        53.36,
+        54.02
+       ],
+       [
+        52.43,
+        53.31,
+        54.12
+       ],
+       [
+        52.35,
+        53.29,
+        54.26
+       ],
+       [
+        52.28,
+        53.3,
+        54.4
+       ],
+       [
+        52.23,
+        53.33,
+        54.57
+       ],
+       [
+        52.2,
+        53.34,
+        54.64
+       ],
+       [
+        52.11,
+        53.3,
+        54.62
+       ],
+       [
+        52.06,
+        53.3,
+        54.68
+       ],
+       [
+        52.04,
+        53.29,
+        54.72
+       ],
+       [
+        51.99,
+        53.29,
+        54.8
+       ],
+       [
+        51.94,
+        53.26,
+        54.8
+       ],
+       [
+        51.9,
+        53.28,
+        54.79
+       ],
+       [
+        51.86,
+        53.29,
+        54.82
+       ],
+       [
+        51.86,
+        53.28,
+        54.87
+       ],
+       [
+        51.79,
+        53.29,
+        54.87
+       ],
+       [
+        51.75,
+        53.27,
+        54.93
+       ],
+       [
+        51.74,
+        53.28,
+        54.91
+       ],
+       [
+        51.67,
+        53.25,
+        54.88
+       ],
+       [
+        51.64,
+        53.25,
+        54.92
+       ],
+       [
+        51.61,
+        53.26,
+        54.98
+       ],
+       [
+        51.66,
+        53.28,
+        54.99
+       ],
+       [
+        51.59,
+        53.26,
+        54.96
+       ],
+       [
+        51.5,
+        53.21,
+        54.94
+       ],
+       [
+        51.45,
+        53.18,
+        54.93
+       ]
+      ]
+     },
+     "lean": "even",
+     "verdict": "Casi una moneda al aire: el precio llegó primero al objetivo en el 49,4 % de las simulaciones y al stop en el 50,6 %.",
+     "history": {
+      "label": "la misma ruptura en las sesiones reales",
+      "fired": 29,
+      "sessions": 55,
+      "target": 10,
+      "stop": 12,
+      "neither": 7,
+      "avg_R": -0.039
+     },
+     "note": "A simulation built from VIST's own last 55 full sessions. It is not a prediction: earnings, news and halts can do things those sessions never did. Same seed, same numbers."
+    },
+    "risk": {
+     "verdict": "BLOCK",
+     "reasons": [
+      "el mercado está flojo y el motor no compra (exposure-coach: techo 15 %, priorizar liquidez)"
+     ],
+     "units": 46.0,
+     "notional": 2455.48,
+     "max_loss": 14.72,
+     "ticket": {
+      "symbol": "VIST",
+      "side": "compra",
+      "units": 46.0,
+      "type": "bracket",
+      "entry": 53.38,
+      "stop": 53.06,
+      "target": 53.7,
+      "flat_by": "15:55",
+      "text": "Comprar 46 VIST a mercado, stop 53,06, objetivo 53,7 y cerrar a las 15:55 NY",
+      "sent": false
+     }
+    }
    },
    "MELI": {
     "symbol": "MELI",
@@ -5530,12 +5972,12 @@
     },
     "level": 1522.93,
     "last": {
-     "bar_start": "09:45",
-     "close": 1502.58,
-     "vs_level_pct": -1.34
+     "bar_start": "10:05",
+     "close": 1496.02,
+     "vs_level_pct": -1.77
     },
     "trigger": null,
-    "reason": "last close $1502.58 (9:45 bar), $20.36 under the range high $1522.93 (-1.34%)"
+    "reason": "last close $1496.02 (10:05 bar), $26.91 under the range high $1522.93 (-1.77%)"
    },
    "TGS": {
     "symbol": "TGS",
@@ -5544,37 +5986,37 @@
     "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
-     "high": 23.96,
+     "high": 24.0,
      "low": 23.95,
      "minutes": 15,
-     "bars": 1,
+     "bars": 2,
      "of": 3,
      "complete": true,
-     "avg_volume": 1205
+     "avg_volume": 730
     },
-    "level": 23.96,
+    "level": 24.0,
     "last": {
-     "bar_start": "09:45",
-     "close": 24.0,
-     "vs_level_pct": 0.15
+     "bar_start": "10:05",
+     "close": 24.2,
+     "vs_level_pct": 0.85
     },
     "trigger": {
-     "time": "9:50 AM",
-     "close_time": "09:50",
-     "bar_start": "09:45",
-     "bar_index": 3,
-     "price": 24.0,
-     "close": 23.9950008392334,
-     "volume": 3674,
-     "volume_x": 3.05,
-     "pct_over": 0.15
+     "time": "10:00 AM",
+     "close_time": "10:00",
+     "bar_start": "09:55",
+     "bar_index": 5,
+     "price": 24.17,
+     "close": 24.170000076293945,
+     "volume": 2073,
+     "volume_x": 2.84,
+     "pct_over": 0.71
     },
-    "reason": "the 9:45 bar closed above the range high",
+    "reason": "the 9:55 bar closed above the range high",
     "plan": {
-     "entry": 24.0,
-     "stop": 23.95,
-     "target": 24.05,
-     "risk": 0.05,
+     "entry": 24.17,
+     "stop": 23.97,
+     "target": 24.37,
+     "risk": 0.2,
      "reward_risk": 1.0,
      "flat_by": "15:55",
      "stop_label": "medio del rango de apertura"
@@ -5588,19 +6030,19 @@
      "reasons": [
       "el mercado está flojo y el motor no compra (exposure-coach: techo 15 %, priorizar liquidez)"
      ],
-     "units": 104.0,
-     "notional": 2496.0,
-     "max_loss": 5.2,
+     "units": 103.0,
+     "notional": 2489.51,
+     "max_loss": 20.6,
      "ticket": {
       "symbol": "TGS",
       "side": "compra",
-      "units": 104.0,
+      "units": 103.0,
       "type": "bracket",
-      "entry": 24.0,
-      "stop": 23.95,
-      "target": 24.05,
+      "entry": 24.17,
+      "stop": 23.97,
+      "target": 24.37,
       "flat_by": "15:55",
-      "text": "Comprar 104 TGS a mercado, stop 23,95, objetivo 24,05 y cerrar a las 15:55 NY",
+      "text": "Comprar 103 TGS a mercado, stop 23,97, objetivo 24,37 y cerrar a las 15:55 NY",
       "sent": false
      }
     }
@@ -5608,8 +6050,8 @@
    "CEPU": {
     "symbol": "CEPU",
     "date": "2026-12-29",
-    "status": "waiting",
-    "status_es": "esperando",
+    "status": "triggered",
+    "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
      "high": 12.45,
@@ -5618,16 +6060,60 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 2987
+     "avg_volume": 4070
     },
     "level": 12.45,
     "last": {
-     "bar_start": "09:45",
-     "close": 12.36,
-     "vs_level_pct": -0.72
+     "bar_start": "10:05",
+     "close": 12.5,
+     "vs_level_pct": 0.4
     },
-    "trigger": null,
-    "reason": "last close $12.36 (9:45 bar), $0.09 under the range high $12.45 (-0.72%)"
+    "trigger": {
+     "time": "10:05 AM",
+     "close_time": "10:05",
+     "bar_start": "10:00",
+     "bar_index": 6,
+     "price": 12.5,
+     "close": 12.5,
+     "volume": 678,
+     "volume_x": 0.17,
+     "pct_over": 0.4
+    },
+    "reason": "the 10:00 bar closed above the range high",
+    "plan": {
+     "entry": 12.5,
+     "stop": 12.35,
+     "target": 12.65,
+     "risk": 0.15,
+     "reward_risk": 1.0,
+     "flat_by": "15:55",
+     "stop_label": "medio del rango de apertura"
+    },
+    "timemachine": {
+     "ok": false,
+     "error": "only 10 full session(s) of CEPU before 2026-12-29 in the data; the time machine needs at least 20"
+    },
+    "risk": {
+     "verdict": "BLOCK",
+     "reasons": [
+      "el mercado está flojo y el motor no compra (exposure-coach: techo 15 %, priorizar liquidez)"
+     ],
+     "units": 200.0,
+     "notional": 2500.0,
+     "max_loss": 30.0,
+     "ticket": {
+      "symbol": "CEPU",
+      "side": "compra",
+      "units": 200.0,
+      "type": "bracket",
+      "entry": 12.5,
+      "stop": 12.35,
+      "target": 12.65,
+      "flat_by": "15:55",
+      "text": "Comprar 200 CEPU a mercado, stop 12,35, objetivo 12,65 y cerrar a las 15:55 NY",
+      "sent": false
+     }
+    }
    },
    "SUPV": {
     "symbol": "SUPV",
@@ -5637,21 +6123,21 @@
     "phase": "rueda abierta",
     "opening_range": {
      "high": 5.55,
-     "low": 5.52,
+     "low": 5.49,
      "minutes": 15,
      "bars": 2,
      "of": 3,
      "complete": true,
-     "avg_volume": 148
+     "avg_volume": 331
     },
     "level": 5.55,
     "last": {
-     "bar_start": "09:45",
-     "close": 5.49,
-     "vs_level_pct": -1.08
+     "bar_start": "10:05",
+     "close": 5.52,
+     "vs_level_pct": -0.54
     },
     "trigger": null,
-    "reason": "last close $5.49 (9:45 bar), $0.06 under the range high $5.55 (-1.08%)"
+    "reason": "last close $5.52 (10:05 bar), $0.03 under the range high $5.55 (-0.54%)"
    },
    "LOMA": {
     "symbol": "LOMA",
@@ -5666,16 +6152,16 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 1229
+     "avg_volume": 1510
     },
     "level": 9.82,
     "last": {
-     "bar_start": "09:45",
-     "close": 9.67,
-     "vs_level_pct": -1.53
+     "bar_start": "10:05",
+     "close": 9.7,
+     "vs_level_pct": -1.22
     },
     "trigger": null,
-    "reason": "last close $9.67 (9:45 bar), $0.15 under the range high $9.82 (-1.53%)"
+    "reason": "last close $9.70 (10:05 bar), $0.12 under the range high $9.82 (-1.22%)"
    },
    "BBAR": {
     "symbol": "BBAR",
@@ -5690,22 +6176,22 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 4082
+     "avg_volume": 4391
     },
     "level": 10.01,
     "last": {
-     "bar_start": "09:45",
-     "close": 9.87,
-     "vs_level_pct": -1.4
+     "bar_start": "10:05",
+     "close": 9.95,
+     "vs_level_pct": -0.6
     },
     "trigger": null,
-    "reason": "last close $9.87 (9:45 bar), $0.14 under the range high $10.01 (-1.40%)"
+    "reason": "last close $9.95 (10:05 bar), $0.06 under the range high $10.01 (-0.60%)"
    },
    "CRESY": {
     "symbol": "CRESY",
     "date": "2026-12-29",
-    "status": "waiting",
-    "status_es": "esperando",
+    "status": "triggered",
+    "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
      "high": 8.35,
@@ -5718,12 +6204,56 @@
     },
     "level": 8.35,
     "last": {
-     "bar_start": "09:35",
-     "close": 8.32,
-     "vs_level_pct": -0.36
+     "bar_start": "10:05",
+     "close": 8.43,
+     "vs_level_pct": 0.96
     },
-    "trigger": null,
-    "reason": "last close $8.32 (9:35 bar), $0.03 under the range high $8.35 (-0.36%)"
+    "trigger": {
+     "time": "9:55 AM",
+     "close_time": "09:55",
+     "bar_start": "09:50",
+     "bar_index": 4,
+     "price": 8.36,
+     "close": 8.359999656677246,
+     "volume": 299,
+     "volume_x": 0.29,
+     "pct_over": 0.12
+    },
+    "reason": "the 9:50 bar closed above the range high",
+    "plan": {
+     "entry": 8.36,
+     "stop": 8.33,
+     "target": 8.39,
+     "risk": 0.03,
+     "reward_risk": 1.0,
+     "flat_by": "15:55",
+     "stop_label": "medio del rango de apertura"
+    },
+    "timemachine": {
+     "ok": false,
+     "error": "only 1 full session(s) of CRESY before 2026-12-29 in the data; the time machine needs at least 20"
+    },
+    "risk": {
+     "verdict": "BLOCK",
+     "reasons": [
+      "el mercado está flojo y el motor no compra (exposure-coach: techo 15 %, priorizar liquidez)"
+     ],
+     "units": 299.0,
+     "notional": 2499.64,
+     "max_loss": 8.97,
+     "ticket": {
+      "symbol": "CRESY",
+      "side": "compra",
+      "units": 299.0,
+      "type": "bracket",
+      "entry": 8.36,
+      "stop": 8.33,
+      "target": 8.39,
+      "flat_by": "15:55",
+      "text": "Comprar 299 CRESY a mercado, stop 8,33, objetivo 8,39 y cerrar a las 15:55 NY",
+      "sent": false
+     }
+    }
    },
    "EDN": {
     "symbol": "EDN",
@@ -5733,21 +6263,21 @@
     "phase": "rueda abierta",
     "opening_range": {
      "high": 14.82,
-     "low": 14.58,
+     "low": 14.54,
      "minutes": 15,
      "bars": 2,
      "of": 3,
      "complete": true,
-     "avg_volume": 169
+     "avg_volume": 496
     },
     "level": 14.82,
     "last": {
-     "bar_start": "09:45",
-     "close": 14.55,
-     "vs_level_pct": -1.82
+     "bar_start": "10:05",
+     "close": 14.8,
+     "vs_level_pct": -0.13
     },
     "trigger": null,
-    "reason": "last close $14.55 (9:45 bar), $0.27 under the range high $14.82 (-1.82%)"
+    "reason": "last close $14.80 (10:05 bar), $0.02 under the range high $14.82 (-0.13%)"
    },
    "TEO": {
     "symbol": "TEO",
@@ -5756,39 +6286,72 @@
     "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
-     "high": 11.13,
+     "high": 11.26,
      "low": 11.13,
      "minutes": 15,
-     "bars": 1,
+     "bars": 2,
      "of": 3,
      "complete": true,
-     "avg_volume": 0
+     "avg_volume": 3960
     },
-    "level": 11.13,
+    "level": 11.26,
     "last": {
-     "bar_start": "09:45",
-     "close": 11.18,
-     "vs_level_pct": 0.41
+     "bar_start": "10:05",
+     "close": 11.33,
+     "vs_level_pct": 0.62
     },
     "trigger": {
-     "time": "9:50 AM",
-     "close_time": "09:50",
-     "bar_start": "09:45",
-     "bar_index": 3,
-     "price": 11.18,
-     "close": 11.180000305175781,
-     "volume": 9485,
-     "volume_x": null,
-     "pct_over": 0.41
+     "time": "10:05 AM",
+     "close_time": "10:05",
+     "bar_start": "10:00",
+     "bar_index": 6,
+     "price": 11.35,
+     "close": 11.350000381469727,
+     "volume": 3438,
+     "volume_x": 0.87,
+     "pct_over": 0.8
     },
-    "reason": "the 9:45 bar closed above the range high",
-    "plan_error": "the opening-range high $11.13 must be above its low $11.13"
+    "reason": "the 10:00 bar closed above the range high",
+    "plan": {
+     "entry": 11.35,
+     "stop": 11.19,
+     "target": 11.51,
+     "risk": 0.16,
+     "reward_risk": 1.0,
+     "flat_by": "15:55",
+     "stop_label": "medio del rango de apertura"
+    },
+    "timemachine": {
+     "ok": false,
+     "error": "only 1 full session(s) of TEO before 2026-12-29 in the data; the time machine needs at least 20"
+    },
+    "risk": {
+     "verdict": "BLOCK",
+     "reasons": [
+      "el mercado está flojo y el motor no compra (exposure-coach: techo 15 %, priorizar liquidez)"
+     ],
+     "units": 220.0,
+     "notional": 2497.0,
+     "max_loss": 35.2,
+     "ticket": {
+      "symbol": "TEO",
+      "side": "compra",
+      "units": 220.0,
+      "type": "bracket",
+      "entry": 11.35,
+      "stop": 11.19,
+      "target": 11.51,
+      "flat_by": "15:55",
+      "text": "Comprar 220 TEO a mercado, stop 11,19, objetivo 11,51 y cerrar a las 15:55 NY",
+      "sent": false
+     }
+    }
    },
    "IRS": {
     "symbol": "IRS",
     "date": "2026-12-29",
-    "status": "waiting",
-    "status_es": "esperando",
+    "status": "triggered",
+    "status_es": "disparó",
     "phase": "rueda abierta",
     "opening_range": {
      "high": 11.64,
@@ -5801,12 +6364,23 @@
     },
     "level": 11.64,
     "last": {
-     "bar_start": "09:30",
-     "close": 11.64,
-     "vs_level_pct": 0.0
+     "bar_start": "10:05",
+     "close": 11.74,
+     "vs_level_pct": 0.9
     },
-    "trigger": null,
-    "reason": "last close $11.64 (9:30 bar), $0.00 under the range high $11.64 (+0.00%)"
+    "trigger": {
+     "time": "10:05 AM",
+     "close_time": "10:05",
+     "bar_start": "10:00",
+     "bar_index": 6,
+     "price": 11.7,
+     "close": 11.699999809265137,
+     "volume": 681,
+     "volume_x": null,
+     "pct_over": 0.52
+    },
+    "reason": "the 10:00 bar closed above the range high",
+    "plan_error": "the opening-range high $11.64 must be above its low $11.64"
    },
    "GLOB": {
     "symbol": "GLOB",
@@ -5821,16 +6395,16 @@
      "bars": 3,
      "of": 3,
      "complete": true,
-     "avg_volume": 1341
+     "avg_volume": 1485
     },
     "level": 40.58,
     "last": {
-     "bar_start": "09:45",
-     "close": 40.5,
-     "vs_level_pct": -0.18
+     "bar_start": "10:05",
+     "close": 40.25,
+     "vs_level_pct": -0.8
     },
     "trigger": null,
-    "reason": "last close $40.50 (9:45 bar), $0.08 under the range high $40.58 (-0.18%)"
+    "reason": "last close $40.25 (10:05 bar), $0.33 under the range high $40.58 (-0.80%)"
    }
   }
  },
@@ -10437,5 +11011,5 @@
  "errors": {
   "news": "no SEC CIK for ADA-USD; no SEC CIK for AVAX-USD; SEC 8-K for BBAR: HTTP 400 for https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000913059&type=8-K&dateb=&owner=include&count=8&output=atom"
  },
- "intraday_at": "2026-12-29T14:54:17.772777+00:00"
+ "intraday_at": "2026-12-29T15:14:09.999170+00:00"
 }
