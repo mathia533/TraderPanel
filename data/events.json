@@ -4,6 +4,136 @@
    "type": "info",
    "info": "report",
    "kind": "adr",
+   "id": "report:2026-12-31",
+   "label": "Cierre",
+   "why": "Informe del cierre",
+   "report": {
+    "date": "2026-12-31",
+    "gates": {
+     "adr": "defensivo",
+     "byma": "defensivo",
+     "cripto": "defensivo"
+    },
+    "movers": {
+     "adr": {
+      "up": [
+       [
+        "VIST",
+        1.45
+       ],
+       [
+        "YPF",
+        1.0
+       ],
+       [
+        "MELI",
+        0.94
+       ]
+      ],
+      "down": [
+       [
+        "GGAL",
+        -1.3
+       ],
+       [
+        "EDN",
+        -1.13
+       ],
+       [
+        "SUPV",
+        -1.11
+       ]
+      ],
+      "breadth": [
+       8,
+       16
+      ]
+     },
+     "byma": {
+      "up": [
+       [
+        "BBAR",
+        1.67
+       ],
+       [
+        "BYMA",
+        1.34
+       ],
+       [
+        "VALO",
+        1.13
+       ]
+      ],
+      "down": [
+       [
+        "METR",
+        -2.61
+       ],
+       [
+        "CRES",
+        -1.23
+       ],
+       [
+        "EDN",
+        -1.2
+       ]
+      ],
+      "breadth": [
+       10,
+       20
+      ]
+     },
+     "cripto": {
+      "up": [],
+      "down": [
+       [
+        "LINK",
+        -2.41
+       ],
+       [
+        "ADA",
+        -1.95
+       ],
+       [
+        "XRP",
+        -1.94
+       ]
+      ],
+      "breadth": [
+       0,
+       10
+      ]
+     }
+    },
+    "entries": [],
+    "exits": [],
+    "positions": [],
+    "patterns": [
+     [
+      "TECO2",
+      "Hombro-cabeza-hombro",
+      "bajista"
+     ]
+    ],
+    "sectors": {
+     "best": [
+      "Servicios e infraestructura",
+      1.34
+     ],
+     "worst": [
+      "Electricidad y gas",
+      -1.049
+     ]
+    }
+   },
+   "ts": "2026-12-31T21:37:09.392345+00:00",
+   "text": "🌙 <b>INFORME DEL CIERRE</b> · 31/12\n<b>ADRs</b> (8/16 suben): ▲ VIST +1,4 %, YPF +1,0 % · ▼ GGAL −1,3 %, EDN −1,1 %\n<b>BYMA</b> (10/20 suben): ▲ BBAR +1,7 %, BYMA +1,3 % · ▼ METR −2,6 %, CRES −1,2 %\n<b>Cripto</b> (0/10 suben): ▲ — · ▼ LINK −2,4 %, ADA −1,9 %\nSectores BYMA: mejor Servicios e infraestructura +1,3 %, peor Electricidad y gas −1,0 %\nMotor hoy: sin entradas ni salidas.\nPosiciones abiertas: 0\nPatrones que rompieron: TECO2 (hombro-cabeza-hombro)\nMercado: ADRs defensivo · BYMA defensivo · Cripto defensivo",
+   "asset": "adr:Cierre"
+  },
+  {
+   "type": "info",
+   "info": "report",
+   "kind": "adr",
    "id": "report:2026-12-30",
    "label": "Cierre",
    "why": "Informe del cierre",
